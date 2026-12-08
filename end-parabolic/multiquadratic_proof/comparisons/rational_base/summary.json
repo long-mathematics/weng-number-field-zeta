@@ -1,0 +1,11 @@
+{
+  "fields": 1,
+  "field_rank_pairs": 26,
+  "method_counts": {
+    "unresolved": 17,
+    "grouped": 9
+  },
+  "unresolved_fields": 1,
+  "unresolved_pairs": 17,
+  "quadratic_characters_evaluated": 0
+}

@@ -1,0 +1,430 @@
+\section{Uniform control of the composition tail and a sign change}
+\label{sec:analytic}
+
+This section proves Theorem~\ref{thm:main} from the exact identity
+\eqref{eq:width-two-composition}. All constants used here follow from
+elementary inequalities. In particular, no finite table of composition
+masses and no numerical evaluations of $\zeta$ enter the proof.
+
+\subsection{A real completed-factor comparison}
+
+\begin{lemma}\label{lem:real-X-shift}
+Let $h\ge1$ be real. For real $y\ge(h+1)/2$,
+\[
+ 0<X(y-h)\le X(y).
+\]
+The assertion with $h=0$ is equality.
+\end{lemma}
+
+\begin{proof}
+We use the classical unconditional facts that $X$ is entire of order
+one, has real coefficients, satisfies $X(s)=X(1-s)$, and has its zeros
+in $0<\operatorname{Re}s<1$. It has no real zeros: on $(0,1)$,
+the alternating-series expression for $\zeta$ gives $\zeta(s)<0$,
+and the remaining real intervals follow from the functional equation
+and the positive Dirichlet series. Also $X(1/2)>0$.
+
+Put $\Xi(w)=X(1/2+w)$. The centered Hadamard product, pairing the
+zeros at $\alpha$ and $-\alpha$, has factors
+$1-w^2/\alpha^2$ and no linear exponential, since $\Xi$ is even.
+The paired product converges locally absolutely, because
+$\sum_\alpha|\alpha|^{-2}<\infty$. A zero pair on the imaginary axis
+contributes
+\[
+ 1+\frac{w^2}{\gamma^2}.
+\]
+A quadruple at $\pm b\pm i\gamma$, where $0<b<1/2$ and $\gamma>0$,
+contributes
+\[
+ Q_{b,\gamma}(w)=
+ \frac{((w-b)^2+\gamma^2)((w+b)^2+\gamma^2)}
+      {(b^2+\gamma^2)^2}.
+\]
+Multiplicities are retained. All these factors are positive for real
+$w$.
+
+Write $c=h/2\ge1/2$ and $u=y-(h+1)/2\ge0$. The centered arguments
+corresponding to $y$ and $y-h$ are $u+c$ and $u-c$. For an
+imaginary-axis pair their quadratic numerators differ by $4uc\ge0$.
+For a quadruple the difference of the quartic numerators is
+\[
+ 8uc\bigl(u^2+c^2+\gamma^2-b^2\bigr)\ge0.
+\]
+Thus every positive factor at $u+c$ is at least its value at $u-c$.
+Taking the limit in the paired products proves the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:width-two-kernel-bound}
+Let $n\ge4$, $m=n-2$, $n/2\le x<n$, and
+$\operatorname{dist}(x,\mathbb Z)\ge\epsilon$, where
+$0<\epsilon\le1$. Every completed-zeta product occurring in
+\eqref{eq:width-two-composition} satisfies
+\[
+ \left|
+ \frac{\Lambda(x-u)\Lambda(x-v)}
+      {\Lambda(x-1)\Lambda(x)}
+ \right|
+ \le n^4\epsilon^{-4},
+\]
+where $u,v$ are its two shifts.
+\end{lemma}
+
+\begin{proof}
+The shift pairs are $(a,a+1)$ in the first sum and
+$(a+1,a+b)$ in the second. After sorting them, either
+$(u,v)=(0,1)$, or
+\[
+ 1\le u\le n-2,\qquad u\le v\le n-1.
+\]
+In the latter case, Lemma~\ref{lem:real-X-shift} gives
+\[
+ \frac{X(x-u)}{X(x-1)}\le1,\qquad
+ \frac{X(x-v)}{X(x)}\le1.
+\]
+For the first comparison use $h=u-1$ and $y=x-1$; if $u>1$,
+its threshold is $x\ge(u+2)/2$, which follows from $x\ge n/2$.
+The second comparison uses $h=v$ and $y=x$. The exceptional
+pair $(0,1)$ gives equality for the product.
+
+Now substitute $\Lambda(t)=X(t)/(t(t-1))$. The numerator of the
+remaining rational factor is $x(x-1)^2(x-2)$, of absolute value
+at most $n^4$. Each of its four denominator factors is the
+difference of $x$ and an integer, so has absolute value at least
+$\epsilon$. This proves the claim.
+\end{proof}
+
+\subsection{An elementary uniform bound for positive composition masses}
+
+For $j\ge1$ define
+\[
+ S_j=\sum_{D\models j}|W(D)|,\qquad M_j=\frac{S_j}{v_j}.
+\]
+The one-part composition has weight $v_j$.
+
+\begin{lemma}\label{lem:elementary-mass-bound}
+With $C=2^{181}$, one has
+\[
+ M_j\le C\quad(j\ge1),\qquad
+ M_j-1\le\frac{C(j-1)}{\Lambda(j)}\quad(j\ge32).
+\]
+Moreover $\Lambda$ is strictly increasing on $[16,\infty)$ and
+$\Lambda(j+1)>2\Lambda(j)$ for every integer $j\ge32$.
+\end{lemma}
+
+\begin{proof}
+We first collect elementary bounds for $\Lambda$. The inequalities
+$3<\pi<22/7$ imply
+\[
+ \Gamma_{\mathbb R}(j)=\pi^{-j/2}\Gamma(j/2)>\frac1{32}
+ \qquad(j\ge2,\ j\in\mathbb Z).
+ \tag{*}
+ \label{eq:gamma-lower-elementary}
+\]
+Indeed,
+$\Gamma_{\mathbb R}(j+2)/\Gamma_{\mathbb R}(j)=j/(2\pi)$,
+so the minimum over the odd integers $j\ge3$ occurs at $7$
+and that over the even integers $j\ge2$ occurs at $8$. At those
+two integers,
+\[
+ \Gamma_{\mathbb R}(7)=\frac{15}{8\pi^3}>\frac1{32},
+ \qquad
+ \Gamma_{\mathbb R}(8)=\frac6{\pi^4}>\frac1{32}.
+ \tag{**}
+\]
+These inequalities follow immediately on replacing $\pi$ by $22/7$.
+Since $\zeta(j)>1$, also $\Lambda(j)>1/32$.
+
+The function $\log\Lambda(s)$ is convex on $(1,\infty)$:
+$\log\Gamma(s/2)$ is convex, the power of $\pi$ contributes an
+affine term, and convexity of $\log\zeta(s)$ follows from its
+positive Dirichlet series (or its Euler product). At the endpoints
+of $[2,15]$,
+\[
+ \Lambda(2)=\frac{\pi}{6}<1,\qquad
+ \Lambda(15)<
+ \frac{2\,14!}{4^7\,7!\,3^7}
+ =\frac{5005}{5184}<1.
+\]
+Here we used $\zeta(15)<2$ and $\pi>3$.
+Consequently $\Lambda(s)<1$ on $[2,15]$ and $v_j\le1$ for
+$1\le j\le15$.
+
+For a composition of $j\le31$, choose a largest part $\ell$.
+Every other part is at most $15$. On dropping the seam
+denominators in $|W(D)|$ and using (*) we obtain
+\[
+ \frac{|W(D)|}{v_j}
+ \le\frac{v_\ell}{v_j}
+ \le32^{j-\ell}\le32^{j-1}.
+\]
+There are $2^{j-1}$ ordered compositions of $j$, whence
+\begin{equation}\label{eq:small-mass-elementary}
+ M_j\le64^{j-1}\le2^{180}<C
+ \qquad(1\le j\le31).
+\end{equation}
+
+Next,
+\[
+ \Lambda(16)>7!\left(\frac7{22}\right)^8
+ >\frac{11}{21}>\Lambda(2).
+\]
+Log-convexity therefore makes $\Lambda$ strictly increasing from
+$16$ onward. It also shows that, for $u\ge16$ and $2\le t\le u$,
+$\Lambda(t)\le\Lambda(u)$: the maximum of a convex function on
+$[2,u]$ is at an endpoint, and the right endpoint is larger.
+
+Put $r(d,j-d)=v_dv_{j-d}/v_j$. If $j\ge32$ and
+$1\le d<\lfloor j/2\rfloor$, then
+\[
+ \frac{r(d+1,j-d-1)}{r(d,j-d)}
+ =\frac{\Lambda(d+1)}{\Lambda(j-d)}\le1.
+\]
+Here $j-d\ge16$ and $2\le d+1\le j-d$. By symmetry in the
+two parts,
+\begin{equation}\label{eq:split-ratio-elementary}
+ r(d,j-d)\le r(1,j-1)=\frac1{\Lambda(j)}
+ \qquad(1\le d\le j-1,\ j\ge32).
+\end{equation}
+
+We also need explicit growth. Log-convexity of $\Gamma$ at
+$(j-1)/2,j/2,(j+1)/2$, together with its recurrence, gives
+\[
+ \frac{\Gamma((j+1)/2)}{\Gamma(j/2)}
+ \ge\sqrt{\frac{j-1}{2}}.
+\]
+For $j\ge32$ the integral comparison for the Dirichlet series
+gives $\zeta(j)<1+1/(j-1)\le32/31$, whereas
+$\zeta(j+1)>1$. Therefore
+\begin{equation}\label{eq:lambda-doubling-elementary}
+ \frac{\Lambda(j+1)}{\Lambda(j)}
+ >\frac{31}{32}\sqrt{\frac{217}{44}}>2.
+\end{equation}
+The final inequality is verified by squaring rational numbers.
+Since
+\[
+ \Lambda(32)>\frac{15!}{4^{16}}>64,
+\]
+it follows that $j/\Lambda(j)<1/2$ for every integer $j\ge32$.
+
+Finally, let $L_{j,d}$ denote the contribution to $M_j$ of
+compositions whose last part is $d$. Deleting that part gives
+\[
+ L_{j,j}=1,\qquad
+ L_{j,d}=r(d,j-d)
+       \sum_{b=1}^{j-d}\frac{L_{j-d,b}}{d+b}
+       \quad(1\le d<j),\qquad
+ M_j=\sum_{d=1}^jL_{j,d}.
+\]
+Suppose inductively that $M_k\le C$ for $k<j$, where $j\ge32$.
+Then \eqref{eq:split-ratio-elementary} gives
+\[
+ M_j-1
+ \le\frac C{\Lambda(j)}
+       \sum_{d=1}^{j-1}\frac1{d+1}
+ \le\frac{C(j-1)}{\Lambda(j)}
+ <\frac C2.
+\]
+Thus $M_j<1+C/2\le C$. Together with
+\eqref{eq:small-mass-elementary}, this proves the induction and
+both stated bounds.
+\end{proof}
+
+\subsection{A single global estimate for every remaining composition}
+
+Keep the notation $\mathcal Z_n$ and $V_n$ of
+\eqref{eq:one-run-identity}, and put
+\[
+ \mathcal R_n(x)=\mathcal Z_n(x)-V_n(x).
+\]
+
+\begin{lemma}\label{lem:width-two-tail}
+Suppose $n\ge34$, $m=n-2$, $n/2\le x<n$, and
+$\operatorname{dist}(x,\mathbb Z)\ge\epsilon$, with
+$0<\epsilon\le1$. Then
+\begin{equation}\label{eq:width-two-tail-bound}
+ |\mathcal R_n(x)|
+ \le\frac{C\,n^6m^3\epsilon^{-8}}{\Lambda(m)},
+ \qquad C=2^{181}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Expand the $B$ and $C$ factors into their defining composition
+sums. As in Section~\ref{subsec:one-run}, concatenate the nonempty
+block compositions in positional order, reversing the bottom
+composition where appropriate. Reversal preserves $|W|$.
+The terms of $\mathcal R_n$ are precisely those whose resulting
+global composition $D$ has at least two parts.
+
+For a fixed global composition, the product of the absolute
+block weights differs from $|W(D)|$ by deleting at most two
+seam denominators. Each deleted seam is the sum of adjacent
+parts of a composition of $m$, and is at most $m$.
+Thus the product of block weights is at most $m^2|W(D)|$.
+If $D$ has $r$ parts, it can be split into two possibly empty
+blocks in $r+1$ ways, and into three possibly empty blocks in
+$\binom{r+2}{2}$ ways. The total is at most
+\[
+ (r+1)+\binom{r+2}{2}
+ =\frac{(r+1)(r+4)}2\le(m+2)^2=n^2.
+\]
+This count includes the cases with an empty middle block.
+The extra scalar factors $\Lambda(2)$ and $|C_0|=1/2$ are at
+most one.
+
+There are at most four remaining rational denominator factors.
+Each is $\pm x$ plus an integer and hence has absolute value at
+least $\epsilon$. Their product contributes at most
+$\epsilon^{-4}$. Lemma~\ref{lem:width-two-kernel-bound} bounds the
+normalized completed-zeta product by $n^4\epsilon^{-4}$.
+Consequently
+\[
+ |\mathcal R_n(x)|
+ \le n^2m^2n^4\epsilon^{-8}
+       \sum_{\substack{D\models m\\\#D\ge2}}\frac{|W(D)|}{v_m}
+ =n^6m^2\epsilon^{-8}(M_m-1).
+\]
+Apply Lemma~\ref{lem:elementary-mass-bound} and use $m-1<m$.
+\end{proof}
+
+\subsection{Uniform endpoint signs}
+
+For $\delta\in I=[177/8,89/4]$ put $x=n-\delta$ and
+\[
+ T_n(\delta)=
+ \frac{Z_n(n-\delta)}
+      {v_{n-2}\Lambda(n-\delta)\Lambda(n-\delta-1)}
+ =\mathcal Z_n(x).
+\]
+The exact five-term identity \eqref{eq:one-run-identity} becomes
+\begin{equation}\label{eq:normalized-large-rank-decomposition}
+ T_n(\delta)=g(\delta)
+ +g(x)\frac{\Lambda(\delta)\Lambda(\delta-1)}
+              {\Lambda(x)\Lambda(x-1)}
+ +\frac{\Lambda(\delta-1)}{x\delta\Lambda(x)}
+ +\mathcal R_n(x),
+\end{equation}
+where $g(t)=-\Lambda(2)/t+1/(2(t-1))$ is
+\eqref{eq:g-definition}. The main term is $g(\delta)$.
+
+\begin{lemma}\label{lem:universal-endpoint-error}
+For every integer $n\ge256$ and every $\delta\in I$,
+\begin{equation}\label{eq:uniform-elementary-error}
+ |T_n(\delta)-g(\delta)|
+ <2^{-105}+2^{-306}+2^{-612}<10^{-6}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The corresponding interval for $x$ lies in $(n-23,n-22)$ and
+has distance at least $\epsilon=1/8$ from the integers.
+Also $x>n/2$ for $n\ge256$.
+At $n=256$, $m=254$, the numerator on the right of
+\eqref{eq:width-two-tail-bound} is strictly less than
+\[
+ 2^{181}2^{48}2^{24}2^{24}=2^{277}.
+\]
+On the other hand,
+\[
+ \Lambda(254)>
+ \frac{126!}{4^{127}}>2^{382}.
+\]
+For the last inequality, multiply the elementary bounds
+$j\ge2^{\lfloor\log_2j\rfloor}$ for $1\le j\le126$:
+\[
+ \sum_{j=1}^{126}\lfloor\log_2j\rfloor=636,\qquad
+ 126!>2^{636}.
+\]
+At least one of the factors is strictly larger than its dyadic
+lower bound. Dividing by $4^{127}=2^{254}$ proves the assertion.
+Thus $|\mathcal R_{256}(x)|<2^{-105}$ throughout this interval.
+
+This tail bound decreases as $n$ increases. Indeed, the ratio
+of successive numerators $n^6(n-2)^3$ is at most
+\[
+ \left(\frac{257}{256}\right)^6
+ \left(\frac{255}{254}\right)^3<2,
+\]
+whereas the ratio of the successive denominators $\Lambda(n-2)$
+exceeds two by \eqref{eq:lambda-doubling-elementary}.
+The inequality $|\mathcal R_n(x)|<2^{-105}$ is therefore valid
+for every $n\ge256$.
+
+For the two remaining terms, first observe that
+$\delta,\delta-1\in[20,24]$. Log-convexity and the endpoint
+bounds
+\[
+ \Lambda(20)<2\cdot9!<2^{32},\qquad
+ \Lambda(24)<2\cdot11!<2^{32}
+\]
+give $\Lambda(\delta),\Lambda(\delta-1)<2^{32}$.
+Here $\zeta(s)<2$ and $\pi>1$ suffice for the displayed endpoint
+bounds. Since $x-1>232$, Lemma~\ref{lem:elementary-mass-bound}
+and the same dyadic argument give
+\[
+ \Lambda(x),\Lambda(x-1)>
+ \Lambda(232)>
+ \frac{115!}{4^{116}}>2^{338};
+ \qquad
+ \sum_{j=1}^{115}\lfloor\log_2j\rfloor=570.
+\]
+Finally, $|g(x)|<1$ for $x>2$, because $\Lambda(2)<1$,
+and $x\delta>1$. Thus the reflected one-run term in
+\eqref{eq:normalized-large-rank-decomposition} has absolute value
+less than $2^{-612}$, and the middle one-run term is less than
+$2^{-306}$. This proves the first inequality in
+\eqref{eq:uniform-elementary-error}; the second is an elementary
+integer comparison.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The elementary rational enclosure
+\begin{equation}\label{eq:elementary-pi-enclosure}
+ \frac{314159}{100000}<\pi<\frac{3927}{1250}
+\end{equation}
+gives the exact sign margins
+\[
+ g(89/4)<-\frac{703}{226950000}<-3\cdot10^{-6},
+ \qquad
+ g(177/8)>\frac{58}{18695625}>3\cdot10^{-6}.
+\]
+For completeness, \eqref{eq:elementary-pi-enclosure} follows
+using twelve terms of the alternating arctangent series in
+Machin's identity
+\[
+ \pi=16\arctan(1/5)-4\arctan(1/239).
+\]
+The first omitted term bounds the error in each series.
+The identity itself follows by applying the tangent addition
+formula: $\tan(4\arctan(1/5))=120/119$ and
+$\tan(4\arctan(1/5)-\arctan(1/239))=1$, with the latter
+angle in $(0,\pi/2)$. All resulting comparisons are rational.
+
+By Lemma~\ref{lem:universal-endpoint-error},
+\[
+ T_n(89/4)<-2\cdot10^{-6},\qquad
+ T_n(177/8)>2\cdot10^{-6}
+ \qquad(n\ge256).
+\]
+The normalizing factor $v_{n-2}\Lambda(x)\Lambda(x-1)$ is
+strictly positive on the interval in question. By
+Proposition~\ref{prop:width-two-composition}, $Z_n$ is real
+analytic on the whole interval $(n-23,n-22)$.
+The intermediate value theorem therefore gives a real zero
+in $(n-89/4,n-177/8)$. Its reflected zero lies in
+$(177/8,89/4)$ by \eqref{eq:width-two-reflection}. Both
+intervals are disjoint from $x=n/2$ when $n\ge256$.
+\end{proof}
+
+\begin{remark}[Exact arithmetic certificate]
+The standard-library Python program
+\path{self_contained_sign_certificate.py} independently checks
+every displayed rational constant used in this section, including
+the alternating-series enclosure of $\pi$, the two dyadic
+factorial bounds, the growth comparisons, and the final endpoint
+signs. It uses only integers and rational numbers. Its output is
+\path{self_contained_sign_certificate.json}. The proof above
+derives the analytic inequalities and the combinatorial
+multiplicity bound; the program supplies a reproducible check
+of the finite arithmetic in those inequalities.
+\end{remark}

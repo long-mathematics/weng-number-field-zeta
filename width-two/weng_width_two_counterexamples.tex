@@ -1,0 +1,1091 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,longtable}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Res}{\operatorname*{Res}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Repart}{\operatorname{Re}}
+\DeclareMathOperator{\dist}{dist}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\title{Real off-line zeros of Weng zeta functions\protect\\
+for $(\mathrm{SL}_n,P_{n-2,2})/\mathbb Q$}
+\author{Research manuscript}
+\date{5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the zero-truncation Weyl-period zeta function for
+$(\mathrm{SL}_n,P_{n-2,2})/\mathbb Q$, with the minimal completed-zeta
+normalizer of Ki--Komori--Suzuki. In the coordinate $x=s+n$, its
+functional equation is $Z_n(x)=Z_n(n-x)$. We derive an exact formula
+indexed by compositions and prove that, for every $n\ge256$, $Z_n$ has
+a real zero in $(n-89/4,n-177/8)$ and another in $(177/8,89/4)$.
+Both intervals are disjoint from the critical line $\Repart x=n/2$.
+This disproves the all-rank Riemann hypothesis for this family in the
+specified normalization. The proof for $n\ge256$ uses elementary
+inequalities and does not depend on numerical evaluation of zeta
+functions. A separate full-sum Arb certificate gives a counterexample
+already at $n=64$. Exact symbolic Weyl-residue enumeration in
+$n=4,\ldots,8$ checks the composition identity independently.
+\end{abstract}
+
+\section{Statement and scope}
+
+Write
+\[
+ \Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad
+ X(s)=s(s-1)\Lambda(s).
+\]
+The completed function $\Lambda$ has simple poles only at $0$ and $1$,
+with residues $-1$ and $1$, respectively. The function $X$ is real
+entire, is symmetric under $s\mapsto1-s$, and has its zeros in
+$0<\Repart s<1$. No Riemann hypothesis for $\zeta$ is assumed.
+
+Let $\widehat\zeta_n(s)$ denote the minimally completed $T=0$ Weng
+zeta function for the pair $(\SL_n,P_{n-2,2})/\Q$. We use
+\[
+ Z_n(x)=\widehat\zeta_n(x-n).
+\]
+The exact definition, including its positive constant normalizer, is
+given in Section~\ref{sec:algebra}. This coordinate places the
+functional equation at
+\[
+ Z_n(x)=Z_n(n-x),\qquad \text{critical line }\Repart x=n/2.
+\]
+It is equivalent to the $s\mapsto-n-s$ convention of
+\cite{KKS}. An affine coordinate with symmetry $u\mapsto1-u$ does not
+change whether a zero is on the symmetry line.
+
+\begin{theorem}[Real counterexamples in all sufficiently large ranks]
+\label{thm:main}
+For every integer $n\ge256$, there is a real number $r_n$ such that
+\[
+ n-\frac{89}{4}<r_n<n-\frac{177}{8},\qquad Z_n(r_n)=0.
+\]
+There is also a zero at $n-r_n\in(177/8,89/4)$. In particular, both
+zeros are off the critical line. The theorem concerns the
+meromorphic zeta function itself, without multiplying by any
+polynomial to clear poles.
+\end{theorem}
+
+\begin{theorem}[A smaller certified counterexample]
+\label{thm:rank64}
+The function $Z_{64}$ has a real zero in
+\[
+ \left(\frac{167}{4},\frac{335}{8}\right)
+ =(41.75,41.875),
+\]
+and its reflected zero is in $(22.125,22.25)$. The critical line is
+$\Repart x=32$.
+\end{theorem}
+
+The proof of Theorem~\ref{thm:main} is independent of the computation
+used for Theorem~\ref{thm:rank64}. The latter follows from two
+rigorous ball evaluations of the complete, finite composition sum
+and the absence of poles on the interval between them.
+
+The small-group results of Ki \cite{Ki} and the fixed-group weak
+Riemann hypothesis of Ki--Komori--Suzuki \cite{KKS} remain compatible
+with these counterexamples: a finite pair of exceptional real zeros
+at each fixed rank does not contradict a theorem placing all but
+finitely many zeros on the line. This paper makes no claim about
+different truncation parameters or the original lattice-integral
+zeta functions. Its object is exactly the $T=0$ group-period family
+specified above.
+
+\subsection{The mechanism}
+
+Put $m=n-2$ and $v_j=\prod_{h=2}^{j}\Lambda(h)$, with
+$v_0=v_1=1$. The two Weyl configurations in which the final two
+values are adjacent contribute, at the right endpoint,
+\begin{equation}\label{eq:intro-endpoint}
+ v_m\left(\frac{\Lambda(2)}{x-n}
+       -\frac{1}{2(x-n+1)}\right)\Lambda(x-1)\Lambda(x).
+\end{equation}
+The coefficient $-1/2$ comes from an actual rational denominator
+$-2$ in the descending adjacent configuration. It is not a choice
+of normalization.
+
+At $x=n-\delta$, division by the positive factor
+$v_m\Lambda(x-1)\Lambda(x)$ turns \eqref{eq:intro-endpoint} into
+\begin{equation}\label{eq:g-definition}
+ g(\delta)
+ =-\frac{\pi}{6\delta}+\frac{1}{2(\delta-1)}
+ =\frac{\pi-(\pi-3)\delta}{6\delta(\delta-1)}.
+\end{equation}
+Its zero is
+\[
+ \delta_0=\frac{\pi}{\pi-3}
+ =22.187539917793137\ldots.
+\]
+All other configurations can be bounded uniformly near this number.
+Sections~\ref{sec:algebra} and \ref{sec:analytic} supply the exact
+identity and the error estimate; they show that the sign change of
+$g$ persists in $Z_n$ for every $n\ge256$.
+
+\section{The zero-truncation period and its exact composition formula}
+\label{sec:width-two-algebra}
+\label{sec:algebra}
+
+Put
+\[
+ \Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad
+ v_0=v_1=1,\qquad v_j=\prod_{h=2}^{j}\Lambda(h)\quad(j\ge2).
+\]
+Thus $\operatorname*{Res}_{s=1}\Lambda(s)=1$ and
+$\Lambda(s)=\Lambda(1-s)$. Throughout this section $n\ge4$ and
+$m=n-2$. We use the type-$A_{n-1}$ roots
+$\alpha_i=e_i-e_{i+1}$ and fundamental weights $\varpi_i$.
+The parabolic $P_{n-2,2}$ corresponds to $\alpha_m$.
+
+Here is the precise convention for the period. If
+$\ell=(\ell_1,\ldots,\ell_n)$ is in the sum-zero hyperplane, let
+\begin{equation}\label{eq:defining-weyl-period}
+ \omega_n(\ell)=
+ \sum_{w\in S_n}
+ \frac{\displaystyle
+  \prod_{\substack{1\le i<j\le n\\w(i)>w(j)}}
+  \frac{\Lambda(\ell_i-\ell_j)}{\Lambda(\ell_i-\ell_j+1)}}
+ {\displaystyle
+  \prod_{r=1}^{n-1}
+   \bigl(\ell_{w^{-1}(r)}-\ell_{w^{-1}(r+1)}-1\bigr)}.
+\end{equation}
+This is the Weyl period of Weng and Ki--Komori--Suzuki at truncation
+parameter $T=0$; in particular there is no truncation exponential in
+\eqref{eq:defining-weyl-period}. See \cite[Definition~2.1]{Komori}
+and \cite[\S\S1--2]{KKS}.
+Set
+\begin{equation}\label{eq:width-two-coordinates}
+ \ell=\rho+(x-n)\varpi_m+
+             \sum_{i\ne m}z_i\varpi_i,
+ \qquad
+ \omega_{n,2}(x)=\operatorname*{Res}_{z_i=0\ (i\ne m)}
+                  \omega_n(\ell).
+\end{equation}
+The residue is the coefficient of $\prod_{i\ne m}z_i^{-1}$, initially
+for $\operatorname{Re}x$ large. The coordinate called $s$ in the
+root-system definition of Ki--Komori--Suzuki is $s=x-n$.
+Our completed period is
+\begin{equation}\label{eq:width-two-completion}
+ Z_n(x)=v_m\Lambda(2)\Lambda(x-1)\Lambda(x)\omega_{n,2}(x).
+\end{equation}
+Below we verify that this is exactly their termwise minimal
+denominator-clearing completion, including the constant factors.
+In particular any nonintegral real zero obtained below is a zero of
+the stated completed group-period zeta function, not a zero created
+by a polynomial used to clear poles.
+
+For a nonempty ordered composition $D=(d_1,\ldots,d_r)$ put
+\begin{equation}\label{eq:composition-weight}
+ W(D)=\frac{(-1)^{r-1}\prod_{i=1}^{r}v_{d_i}}
+                 {\prod_{i=1}^{r-1}(d_i+d_{i+1})}.
+\end{equation}
+The weight is invariant under reversal. An empty block has weight
+$1$. Define
+\begin{align}
+ B_0(u)&=1,
+ &B_j(u)&=\sum_{D\models j}\frac{W(D)}{u-d_r}\quad(j\ge1),
+ \label{eq:B-definition}\\
+ C_0(U,V)&=-\frac12,
+ &C_j(U,V)&=\sum_{D\models j}
+       \frac{W(D)}{(U-d_1)(V-d_r)}\quad(j\ge1).
+ \label{eq:C-definition}
+\end{align}
+In particular $C_j(U,V)=C_j(V,U)$. Deleting the last part gives
+the convenient recurrence
+\begin{equation}\label{eq:B-recurrence}
+ B_j(u)=\sum_{d=1}^{j}\frac{v_dB_{j-d}(-d)}{u-d}.
+\end{equation}
+The exceptional definition $C_0=-1/2$ will follow directly from a
+Weyl denominator; it is essential to the relative signs.
+
+\begin{proposition}[Exact width-two composition identity]
+\label{prop:width-two-composition}
+For every $n\ge4$, the function \eqref{eq:width-two-completion} is
+given meromorphically by
+\begin{equation}\label{eq:width-two-composition}
+\begin{split}
+ Z_n(x)={}&\Lambda(2)\sum_{a+c=m}
+ B_a(a-x)B_c(x-a-2)
+ \Lambda(x-a-1)\Lambda(x-a)\\
+ &+\sum_{a+b+c=m}
+ B_a(a+1-x)C_b(x-a-2,a+b-x)B_c(x-a-b-1)\\
+ &\hspace{44mm}\cdot
+ \Lambda(x-a-1)\Lambda(x-a-b).
+\end{split}
+\end{equation}
+The sums are over nonnegative integers. It satisfies
+\begin{equation}\label{eq:width-two-reflection}
+ Z_n(x)=Z_n(n-x).
+\end{equation}
+Every pole of the expression in \eqref{eq:width-two-composition}
+lies at an integer. Consequently $Z_n$ is real-valued and real
+analytic on each open interval between consecutive integers.
+\end{proposition}
+
+\begin{proof}
+At $z_i=0$ the root differences within the first block are $j-i$,
+the difference between the last two positions is $1$, and the cross
+differences are
+\begin{equation}\label{eq:cross-root-differences}
+ \ell_i-\ell_{n-1}=x-i-1,\qquad
+ \ell_i-\ell_n=x-i\qquad(1\le i\le m).
+\end{equation}
+For a fixed generic $x$ with large real part, all factors other than
+the coordinate poles discussed next are regular at $z=0$.
+A Weyl summand has a pole at the coordinate $z_i=0$, $i\ne m$, in
+exactly one of the following two ways. If $w(i)>w(i+1)$, its
+inversion product contains
+$\Lambda(1+z_i)/\Lambda(2+z_i)$, whose residue is $1/\Lambda(2)$.
+If $w(i+1)=w(i)+1$, its rational denominator contains $z_i$, whose
+reciprocal has residue $1$.
+These alternatives are disjoint. There is no other factor singular
+at this coordinate, because the other Levi root heights exceed $1$.
+Thus the summand survives the full residue exactly when
+\begin{equation}\label{eq:survival-condition}
+ w(i)>w(i+1)\quad\hbox{or}\quad w(i+1)=w(i)+1
+ \qquad(i=1,\ldots,m-1,n-1).
+\end{equation}
+This also shows that the indicated residues commute: locally the
+only singular hyperplanes are the coordinate hyperplanes, and each
+appears with order at most one in a Weyl summand.
+
+The first $m$ entries of a surviving permutation are therefore
+consecutive ascending runs, arranged in descending order of their
+values. Each run is an interval of integers. Distinct such
+intervals are disjoint, so a descent between two runs puts every
+value in the earlier run above every value in the later run.
+The final two entries are either a descent or a consecutive ascent.
+These are the two sums in \eqref{eq:width-two-composition}.
+
+First suppose that the final two values are in descending order,
+say $w(n-1)=v>w(n)=u$. Put
+\[
+ a=n-v,\qquad b=v-u-1,\qquad c=u-1;
+ \qquad a+b+c=m.
+\]
+The first block consists, in order, of the $a$ values above $v$,
+the $b$ values between $v$ and $u$, and the $c$ values below $u$.
+Within each nonempty region its ascending-run lengths form an
+arbitrary ordered composition of the size of that region. The
+inversions with the final two positions are exactly the first $a$
+positions against $n-1$, and the first $a+b$ positions against $n$.
+By \eqref{eq:cross-root-differences} their factors telescope to
+\begin{equation}\label{eq:descending-telescope}
+ \frac{\Lambda(x-a-1)}{\Lambda(x-1)}
+ \frac{\Lambda(x-a-b)}{\Lambda(x)}.
+\end{equation}
+
+Here are the remaining factors. If all of the first $m$ positions
+were descending, their regularized inversion product would be
+\[
+ \prod_{h=1}^{m-1}
+    \left(\frac{\Lambda(h)}{\Lambda(h+1)}\right)^{m-h}
+       =\frac1{v_m},
+\]
+where a factor $\Lambda(1)$ means its residue $1$.
+Removing the internal inversions of a consecutive run of length
+$d$ multiplies this by $v_d$. Hence the actual first-block factor is
+$\prod_dv_d/v_m$, the product extending over all runs.
+For neighboring runs of lengths $d,e$ within the same region, the
+adjacent values at the boundary have the rational denominator
+$-(d+e)$. Together these factors give the weights $W$ in
+\eqref{eq:composition-weight}. The descending final pair contributes
+the further residue factor $1/\Lambda(2)$. The constant normalizer
+$v_m\Lambda(2)$ cancels precisely these two factors.
+
+It remains to record the denominators involving the two distinguished
+final positions. The following table gives them directly from
+$\ell_{w^{-1}(r)}-\ell_{w^{-1}(r+1)}-1$. A boundary is present only
+when the corresponding region is nonempty.
+\begin{center}
+\begin{tabular}{lll}
+Final pair & Boundary and adjacent run length & Denominator\\ \hline
+Descending & Top region, last run $d$ & $a+1-x-d$\\
+Descending & Middle region, first run $d$ & $x-a-2-d$\\
+Descending & Middle region, last run $e$ & $a+b-x-e$\\
+Descending & Bottom region, first run $e$ & $x-a-b-1-e$\\
+Descending, $b=0$ & Adjacent distinguished values & $-2$\\
+Ascending & Top region, last run $d$ & $a-x-d$\\
+Ascending & Bottom region, first run $e$ & $x-a-2-e$
+\end{tabular}
+\end{center}
+For example, in the descending case with $b=0$, the preimages of
+the adjacent values $u,u+1=v$ are $n,n-1$, respectively. Their
+denominator is $\ell_n-\ell_{n-1}-1=-2$, which proves $C_0=-1/2$.
+The first four rows, with reversal of the bottom composition, give
+\[
+ B_a(a+1-x)C_b(x-a-2,a+b-x)B_c(x-a-b-1).
+\]
+Together with \eqref{eq:descending-telescope}, this proves the second
+sum of \eqref{eq:width-two-composition}.
+
+For a final consecutive ascent write $w(n-1)=u$ and $w(n)=u+1$.
+Then $a=n-u-1$, $c=u-1$, and $a+c=m$. The same telescoping calculation
+gives
+\[
+ \frac{\Lambda(x-a-1)\Lambda(x-a)}
+      {\Lambda(x-1)\Lambda(x)}.
+\]
+The final simple-root residue is now the rational residue $1$,
+instead of $1/\Lambda(2)$, so the constant factor $\Lambda(2)$
+remains. The last two rows of the table give
+$B_a(a-x)B_c(x-a-2)$, proving the first sum.
+
+This proves the identity initially in a right half-plane and hence
+meromorphically everywhere. For the first sum, replacing $x$ by
+$n-x$ and exchanging $a,c$ interchanges the $B$ factors and the two
+$\Lambda$ factors, by $\Lambda(s)=\Lambda(1-s)$. For the second
+sum, the substitution
+\[
+ (x,a,b,c)\longmapsto(n-x,c,b,a)
+\]
+exchanges the two $B$ factors, exchanges the arguments of $C_b$,
+and exchanges the two $\Lambda$ factors after the same functional
+equation. The symmetry of $C_b$ proves
+\eqref{eq:width-two-reflection}.
+
+Finally, the rational functions $B_j,C_j$ in the displayed formula
+have integer poles, and $\Lambda$ has poles only at $0,1$.
+Thus every summand is meromorphic with integer poles only. Its
+values are real at real nonsingular arguments. This proves the
+last assertion without needing any claim that the internal integer
+poles all cancel.
+\end{proof}
+
+\subsection{Minimal completion and the critical line}
+
+The preceding calculation also verifies the denominator clearing in
+\eqref{eq:width-two-completion}. Before multiplication by the
+normalizer, every surviving term has precisely the common possible
+variable denominator $\Lambda(x-1)\Lambda(x)$. The longest
+permutation has both of these factors in its denominator, with
+numerator $\Lambda(x-m-1)\Lambda(x-m)$, so each is necessary in
+the termwise minimal prescription of \cite[Definition~2.5]{KKS}.
+For the constant factors, the longest permutation has denominator
+$v_m\Lambda(2)$; every other surviving term is cleared by this same
+factor, as the proof shows. These are exactly the constant exponents
+in that prescription. Equivalently the roots crossing the cut have
+weight coefficient $1$ and height multiplicities
+\[
+ N(1,h)=\min\{h,2,n-h\}\qquad(1\le h\le n-1),
+\]
+whose descending differences give the two variable completion factors
+$\Lambda(s+n-1)\Lambda(s+n)$, where $s=x-n$.
+The reflection in $x$ is consequently $x\mapsto n-x$, with critical
+line $\operatorname{Re}x=n/2$. In the affine normalization with
+functional equation $u\mapsto1-u$, one can take $u=x/n$.
+
+\subsection{The five contributions from a single global run}
+\label{subsec:one-run}
+
+Expand each $B$ and $C$ in
+\eqref{eq:width-two-composition} as a composition sum, using the
+reversal of the bottom block made in its proof, and concatenate the
+nonempty top, middle, and bottom compositions in their positional
+order. This gives a global composition of $m$. A global composition
+with a single part $(m)$ occurs in exactly five ways: in the first
+sum, $a=m$ or $c=m$; in the second sum, $a=m$, $b=m$, or $c=m$.
+Write $L=\Lambda(2)$, $\delta=n-x$, and
+\[
+ \mathcal Z_n(x)=\frac{Z_n(x)}{v_m\Lambda(x)\Lambda(x-1)}.
+\]
+The sum of these five terms is exactly
+\begin{equation}\label{eq:one-run-identity}
+\begin{split}
+ V_n(x)={}&-\frac{L}{\delta}+\frac1{2(\delta-1)}\\
+ &+\left(-\frac{L}{x}+\frac1{2(x-1)}\right)
+   \frac{\Lambda(\delta)\Lambda(\delta-1)}
+        {\Lambda(x)\Lambda(x-1)}\\
+ &+\frac{\Lambda(\delta-1)}{x\delta\Lambda(x)}.
+\end{split}
+\end{equation}
+For clarity, the last term comes from $a=c=0,b=m$ and the one-part
+summand
+\[
+ C_m(x-2,m-x)\supset
+ \frac{v_m}{(x-n)(-x)}=\frac{v_m}{x\delta}.
+\]
+The first line of \eqref{eq:one-run-identity} is the sum of the
+ascending and adjacent-descending right endpoint contributions.
+Its zero occurs at
+\begin{equation}\label{eq:dominant-real-root}
+ \delta=\frac{L}{L-1/2}=\frac{\pi}{\pi-3}.
+\end{equation}
+Every term of $\mathcal Z_n-V_n$ belongs to a global composition
+with at least two parts. This is an exact algebraic decomposition,
+before any estimate is made.
+
+\subsection{Independent algebraic checks}
+
+For reproducibility, the accompanying script
+\texttt{weyl\_width\_two.py} independently enumerates Weyl permutations
+and computes their residues using the defining expression
+\eqref{eq:defining-weyl-period}. It then compares these coefficients
+with \eqref{eq:width-two-composition}, treating the constants
+$\Lambda(2),\ldots,\Lambda(n-2)$ as independent formal symbols.
+For $n=4,5,6,7,8$, respectively, there are
+$14,37,94,232,560$ surviving Weyl terms. All completed-factor
+coefficients agree identically, and the reflection identity holds
+coefficient by coefficient. These computations audit the
+implementation; the proof above establishes the formula for all
+$n$ without relying on those finite checks.
+
+For example, with $n=4$ and $L=\Lambda(2)$, put
+\[
+ R(x)=\frac{L^2}{x-4}-\frac{L}{x-3}+\frac1{4(x-2)}.
+\]
+The formula specializes to
+\begin{align*}
+ Z_4(x)={}&R(x)\Lambda(x-1)\Lambda(x)
+       +R(4-x)\Lambda(x-3)\Lambda(x-2)\\
+ &-\frac{\Lambda(x-1)^2}{x(x-3)^2}
+       +\frac{\Lambda(x-2)^2}{(x-4)(x-1)^2}\\
+ &+\left(-\frac{2L}{x(x-4)}
+             +\frac1{(x-1)(x-3)}\right)
+             \Lambda(x-2)\Lambda(x-1).
+\end{align*}
+Its five completed-factor monomials agree with the
+$\mathrm{SL}_4/P_{2,2}$ example in \cite[\S1]{KKS}.
+
+\section{Uniform control of the composition tail and a sign change}
+\label{sec:analytic}
+
+This section proves Theorem~\ref{thm:main} from the exact identity
+\eqref{eq:width-two-composition}. All constants used here follow from
+elementary inequalities. In particular, no finite table of composition
+masses and no numerical evaluations of $\zeta$ enter the proof.
+
+\subsection{A real completed-factor comparison}
+
+\begin{lemma}\label{lem:real-X-shift}
+Let $h\ge1$ be real. For real $y\ge(h+1)/2$,
+\[
+ 0<X(y-h)\le X(y).
+\]
+The assertion with $h=0$ is equality.
+\end{lemma}
+
+\begin{proof}
+We use the classical unconditional facts that $X$ is entire of order
+one, has real coefficients, satisfies $X(s)=X(1-s)$, and has its zeros
+in $0<\operatorname{Re}s<1$. It has no real zeros: on $(0,1)$,
+the alternating-series expression for $\zeta$ gives $\zeta(s)<0$,
+and the remaining real intervals follow from the functional equation
+and the positive Dirichlet series. Also $X(1/2)>0$.
+
+Put $\Xi(w)=X(1/2+w)$. The centered Hadamard product, pairing the
+zeros at $\alpha$ and $-\alpha$, has factors
+$1-w^2/\alpha^2$ and no linear exponential, since $\Xi$ is even.
+The paired product converges locally absolutely, because
+$\sum_\alpha|\alpha|^{-2}<\infty$. A zero pair on the imaginary axis
+contributes
+\[
+ 1+\frac{w^2}{\gamma^2}.
+\]
+A quadruple at $\pm b\pm i\gamma$, where $0<b<1/2$ and $\gamma>0$,
+contributes
+\[
+ Q_{b,\gamma}(w)=
+ \frac{((w-b)^2+\gamma^2)((w+b)^2+\gamma^2)}
+      {(b^2+\gamma^2)^2}.
+\]
+Multiplicities are retained. All these factors are positive for real
+$w$.
+
+Write $c=h/2\ge1/2$ and $u=y-(h+1)/2\ge0$. The centered arguments
+corresponding to $y$ and $y-h$ are $u+c$ and $u-c$. For an
+imaginary-axis pair their quadratic numerators differ by $4uc\ge0$.
+For a quadruple the difference of the quartic numerators is
+\[
+ 8uc\bigl(u^2+c^2+\gamma^2-b^2\bigr)\ge0.
+\]
+Thus every positive factor at $u+c$ is at least its value at $u-c$.
+Taking the limit in the paired products proves the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:width-two-kernel-bound}
+Let $n\ge4$, $m=n-2$, $n/2\le x<n$, and
+$\operatorname{dist}(x,\mathbb Z)\ge\epsilon$, where
+$0<\epsilon\le1$. Every completed-zeta product occurring in
+\eqref{eq:width-two-composition} satisfies
+\[
+ \left|
+ \frac{\Lambda(x-u)\Lambda(x-v)}
+      {\Lambda(x-1)\Lambda(x)}
+ \right|
+ \le n^4\epsilon^{-4},
+\]
+where $u,v$ are its two shifts.
+\end{lemma}
+
+\begin{proof}
+The shift pairs are $(a,a+1)$ in the first sum and
+$(a+1,a+b)$ in the second. After sorting them, either
+$(u,v)=(0,1)$, or
+\[
+ 1\le u\le n-2,\qquad u\le v\le n-1.
+\]
+In the latter case, Lemma~\ref{lem:real-X-shift} gives
+\[
+ \frac{X(x-u)}{X(x-1)}\le1,\qquad
+ \frac{X(x-v)}{X(x)}\le1.
+\]
+For the first comparison use $h=u-1$ and $y=x-1$; if $u>1$,
+its threshold is $x\ge(u+2)/2$, which follows from $x\ge n/2$.
+The second comparison uses $h=v$ and $y=x$. The exceptional
+pair $(0,1)$ gives equality for the product.
+
+Now substitute $\Lambda(t)=X(t)/(t(t-1))$. The numerator of the
+remaining rational factor is $x(x-1)^2(x-2)$, of absolute value
+at most $n^4$. Each of its four denominator factors is the
+difference of $x$ and an integer, so has absolute value at least
+$\epsilon$. This proves the claim.
+\end{proof}
+
+\subsection{An elementary uniform bound for positive composition masses}
+
+For $j\ge1$ define
+\[
+ S_j=\sum_{D\models j}|W(D)|,\qquad M_j=\frac{S_j}{v_j}.
+\]
+The one-part composition has weight $v_j$.
+
+\begin{lemma}\label{lem:elementary-mass-bound}
+With $C=2^{181}$, one has
+\[
+ M_j\le C\quad(j\ge1),\qquad
+ M_j-1\le\frac{C(j-1)}{\Lambda(j)}\quad(j\ge32).
+\]
+Moreover $\Lambda$ is strictly increasing on $[16,\infty)$ and
+$\Lambda(j+1)>2\Lambda(j)$ for every integer $j\ge32$.
+\end{lemma}
+
+\begin{proof}
+We first collect elementary bounds for $\Lambda$. The inequalities
+$3<\pi<22/7$ imply
+\[
+ \Gamma_{\mathbb R}(j)=\pi^{-j/2}\Gamma(j/2)>\frac1{32}
+ \qquad(j\ge2,\ j\in\mathbb Z).
+ \tag{*}
+ \label{eq:gamma-lower-elementary}
+\]
+Indeed,
+$\Gamma_{\mathbb R}(j+2)/\Gamma_{\mathbb R}(j)=j/(2\pi)$,
+so the minimum over the odd integers $j\ge3$ occurs at $7$
+and that over the even integers $j\ge2$ occurs at $8$. At those
+two integers,
+\[
+ \Gamma_{\mathbb R}(7)=\frac{15}{8\pi^3}>\frac1{32},
+ \qquad
+ \Gamma_{\mathbb R}(8)=\frac6{\pi^4}>\frac1{32}.
+ \tag{**}
+\]
+These inequalities follow immediately on replacing $\pi$ by $22/7$.
+Since $\zeta(j)>1$, also $\Lambda(j)>1/32$.
+
+The function $\log\Lambda(s)$ is convex on $(1,\infty)$:
+$\log\Gamma(s/2)$ is convex, the power of $\pi$ contributes an
+affine term, and convexity of $\log\zeta(s)$ follows from its
+positive Dirichlet series (or its Euler product). At the endpoints
+of $[2,15]$,
+\[
+ \Lambda(2)=\frac{\pi}{6}<1,\qquad
+ \Lambda(15)<
+ \frac{2\,14!}{4^7\,7!\,3^7}
+ =\frac{5005}{5184}<1.
+\]
+Here we used $\zeta(15)<2$ and $\pi>3$.
+Consequently $\Lambda(s)<1$ on $[2,15]$ and $v_j\le1$ for
+$1\le j\le15$.
+
+For a composition of $j\le31$, choose a largest part $\ell$.
+Every other part is at most $15$. On dropping the seam
+denominators in $|W(D)|$ and using (*) we obtain
+\[
+ \frac{|W(D)|}{v_j}
+ \le\frac{v_\ell}{v_j}
+ \le32^{j-\ell}\le32^{j-1}.
+\]
+There are $2^{j-1}$ ordered compositions of $j$, whence
+\begin{equation}\label{eq:small-mass-elementary}
+ M_j\le64^{j-1}\le2^{180}<C
+ \qquad(1\le j\le31).
+\end{equation}
+
+Next,
+\[
+ \Lambda(16)>7!\left(\frac7{22}\right)^8
+ >\frac{11}{21}>\Lambda(2).
+\]
+Log-convexity therefore makes $\Lambda$ strictly increasing from
+$16$ onward. It also shows that, for $u\ge16$ and $2\le t\le u$,
+$\Lambda(t)\le\Lambda(u)$: the maximum of a convex function on
+$[2,u]$ is at an endpoint, and the right endpoint is larger.
+
+Put $r(d,j-d)=v_dv_{j-d}/v_j$. If $j\ge32$ and
+$1\le d<\lfloor j/2\rfloor$, then
+\[
+ \frac{r(d+1,j-d-1)}{r(d,j-d)}
+ =\frac{\Lambda(d+1)}{\Lambda(j-d)}\le1.
+\]
+Here $j-d\ge16$ and $2\le d+1\le j-d$. By symmetry in the
+two parts,
+\begin{equation}\label{eq:split-ratio-elementary}
+ r(d,j-d)\le r(1,j-1)=\frac1{\Lambda(j)}
+ \qquad(1\le d\le j-1,\ j\ge32).
+\end{equation}
+
+We also need explicit growth. Log-convexity of $\Gamma$ at
+$(j-1)/2,j/2,(j+1)/2$, together with its recurrence, gives
+\[
+ \frac{\Gamma((j+1)/2)}{\Gamma(j/2)}
+ \ge\sqrt{\frac{j-1}{2}}.
+\]
+For $j\ge32$ the integral comparison for the Dirichlet series
+gives $\zeta(j)<1+1/(j-1)\le32/31$, whereas
+$\zeta(j+1)>1$. Therefore
+\begin{equation}\label{eq:lambda-doubling-elementary}
+ \frac{\Lambda(j+1)}{\Lambda(j)}
+ >\frac{31}{32}\sqrt{\frac{217}{44}}>2.
+\end{equation}
+The final inequality is verified by squaring rational numbers.
+Since
+\[
+ \Lambda(32)>\frac{15!}{4^{16}}>64,
+\]
+it follows that $j/\Lambda(j)<1/2$ for every integer $j\ge32$.
+
+Finally, let $L_{j,d}$ denote the contribution to $M_j$ of
+compositions whose last part is $d$. Deleting that part gives
+\[
+ L_{j,j}=1,\qquad
+ L_{j,d}=r(d,j-d)
+       \sum_{b=1}^{j-d}\frac{L_{j-d,b}}{d+b}
+       \quad(1\le d<j),\qquad
+ M_j=\sum_{d=1}^jL_{j,d}.
+\]
+Suppose inductively that $M_k\le C$ for $k<j$, where $j\ge32$.
+Then \eqref{eq:split-ratio-elementary} gives
+\[
+ M_j-1
+ \le\frac C{\Lambda(j)}
+       \sum_{d=1}^{j-1}\frac1{d+1}
+ \le\frac{C(j-1)}{\Lambda(j)}
+ <\frac C2.
+\]
+Thus $M_j<1+C/2\le C$. Together with
+\eqref{eq:small-mass-elementary}, this proves the induction and
+both stated bounds.
+\end{proof}
+
+\subsection{A single global estimate for every remaining composition}
+
+Keep the notation $\mathcal Z_n$ and $V_n$ of
+\eqref{eq:one-run-identity}, and put
+\[
+ \mathcal R_n(x)=\mathcal Z_n(x)-V_n(x).
+\]
+
+\begin{lemma}\label{lem:width-two-tail}
+Suppose $n\ge34$, $m=n-2$, $n/2\le x<n$, and
+$\operatorname{dist}(x,\mathbb Z)\ge\epsilon$, with
+$0<\epsilon\le1$. Then
+\begin{equation}\label{eq:width-two-tail-bound}
+ |\mathcal R_n(x)|
+ \le\frac{C\,n^6m^3\epsilon^{-8}}{\Lambda(m)},
+ \qquad C=2^{181}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Expand the $B$ and $C$ factors into their defining composition
+sums. As in Section~\ref{subsec:one-run}, concatenate the nonempty
+block compositions in positional order, reversing the bottom
+composition where appropriate. Reversal preserves $|W|$.
+The terms of $\mathcal R_n$ are precisely those whose resulting
+global composition $D$ has at least two parts.
+
+For a fixed global composition, the product of the absolute
+block weights differs from $|W(D)|$ by deleting at most two
+seam denominators. Each deleted seam is the sum of adjacent
+parts of a composition of $m$, and is at most $m$.
+Thus the product of block weights is at most $m^2|W(D)|$.
+If $D$ has $r$ parts, it can be split into two possibly empty
+blocks in $r+1$ ways, and into three possibly empty blocks in
+$\binom{r+2}{2}$ ways. The total is at most
+\[
+ (r+1)+\binom{r+2}{2}
+ =\frac{(r+1)(r+4)}2\le(m+2)^2=n^2.
+\]
+This count includes the cases with an empty middle block.
+The extra scalar factors $\Lambda(2)$ and $|C_0|=1/2$ are at
+most one.
+
+There are at most four remaining rational denominator factors.
+Each is $\pm x$ plus an integer and hence has absolute value at
+least $\epsilon$. Their product contributes at most
+$\epsilon^{-4}$. Lemma~\ref{lem:width-two-kernel-bound} bounds the
+normalized completed-zeta product by $n^4\epsilon^{-4}$.
+Consequently
+\[
+ |\mathcal R_n(x)|
+ \le n^2m^2n^4\epsilon^{-8}
+       \sum_{\substack{D\models m\\\#D\ge2}}\frac{|W(D)|}{v_m}
+ =n^6m^2\epsilon^{-8}(M_m-1).
+\]
+Apply Lemma~\ref{lem:elementary-mass-bound} and use $m-1<m$.
+\end{proof}
+
+\subsection{Uniform endpoint signs}
+
+For $\delta\in I=[177/8,89/4]$ put $x=n-\delta$ and
+\[
+ T_n(\delta)=
+ \frac{Z_n(n-\delta)}
+      {v_{n-2}\Lambda(n-\delta)\Lambda(n-\delta-1)}
+ =\mathcal Z_n(x).
+\]
+The exact five-term identity \eqref{eq:one-run-identity} becomes
+\begin{equation}\label{eq:normalized-large-rank-decomposition}
+ T_n(\delta)=g(\delta)
+ +g(x)\frac{\Lambda(\delta)\Lambda(\delta-1)}
+              {\Lambda(x)\Lambda(x-1)}
+ +\frac{\Lambda(\delta-1)}{x\delta\Lambda(x)}
+ +\mathcal R_n(x),
+\end{equation}
+where $g(t)=-\Lambda(2)/t+1/(2(t-1))$ is
+\eqref{eq:g-definition}. The main term is $g(\delta)$.
+
+\begin{lemma}\label{lem:universal-endpoint-error}
+For every integer $n\ge256$ and every $\delta\in I$,
+\begin{equation}\label{eq:uniform-elementary-error}
+ |T_n(\delta)-g(\delta)|
+ <2^{-105}+2^{-306}+2^{-612}<10^{-6}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The corresponding interval for $x$ lies in $(n-23,n-22)$ and
+has distance at least $\epsilon=1/8$ from the integers.
+Also $x>n/2$ for $n\ge256$.
+At $n=256$, $m=254$, the numerator on the right of
+\eqref{eq:width-two-tail-bound} is strictly less than
+\[
+ 2^{181}2^{48}2^{24}2^{24}=2^{277}.
+\]
+On the other hand,
+\[
+ \Lambda(254)>
+ \frac{126!}{4^{127}}>2^{382}.
+\]
+For the last inequality, multiply the elementary bounds
+$j\ge2^{\lfloor\log_2j\rfloor}$ for $1\le j\le126$:
+\[
+ \sum_{j=1}^{126}\lfloor\log_2j\rfloor=636,\qquad
+ 126!>2^{636}.
+\]
+At least one of the factors is strictly larger than its dyadic
+lower bound. Dividing by $4^{127}=2^{254}$ proves the assertion.
+Thus $|\mathcal R_{256}(x)|<2^{-105}$ throughout this interval.
+
+This tail bound decreases as $n$ increases. Indeed, the ratio
+of successive numerators $n^6(n-2)^3$ is at most
+\[
+ \left(\frac{257}{256}\right)^6
+ \left(\frac{255}{254}\right)^3<2,
+\]
+whereas the ratio of the successive denominators $\Lambda(n-2)$
+exceeds two by \eqref{eq:lambda-doubling-elementary}.
+The inequality $|\mathcal R_n(x)|<2^{-105}$ is therefore valid
+for every $n\ge256$.
+
+For the two remaining terms, first observe that
+$\delta,\delta-1\in[20,24]$. Log-convexity and the endpoint
+bounds
+\[
+ \Lambda(20)<2\cdot9!<2^{32},\qquad
+ \Lambda(24)<2\cdot11!<2^{32}
+\]
+give $\Lambda(\delta),\Lambda(\delta-1)<2^{32}$.
+Here $\zeta(s)<2$ and $\pi>1$ suffice for the displayed endpoint
+bounds. Since $x-1>232$, Lemma~\ref{lem:elementary-mass-bound}
+and the same dyadic argument give
+\[
+ \Lambda(x),\Lambda(x-1)>
+ \Lambda(232)>
+ \frac{115!}{4^{116}}>2^{338};
+ \qquad
+ \sum_{j=1}^{115}\lfloor\log_2j\rfloor=570.
+\]
+Finally, $|g(x)|<1$ for $x>2$, because $\Lambda(2)<1$,
+and $x\delta>1$. Thus the reflected one-run term in
+\eqref{eq:normalized-large-rank-decomposition} has absolute value
+less than $2^{-612}$, and the middle one-run term is less than
+$2^{-306}$. This proves the first inequality in
+\eqref{eq:uniform-elementary-error}; the second is an elementary
+integer comparison.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The elementary rational enclosure
+\begin{equation}\label{eq:elementary-pi-enclosure}
+ \frac{314159}{100000}<\pi<\frac{3927}{1250}
+\end{equation}
+gives the exact sign margins
+\[
+ g(89/4)<-\frac{703}{226950000}<-3\cdot10^{-6},
+ \qquad
+ g(177/8)>\frac{58}{18695625}>3\cdot10^{-6}.
+\]
+For completeness, \eqref{eq:elementary-pi-enclosure} follows
+using twelve terms of the alternating arctangent series in
+Machin's identity
+\[
+ \pi=16\arctan(1/5)-4\arctan(1/239).
+\]
+The first omitted term bounds the error in each series.
+The identity itself follows by applying the tangent addition
+formula: $\tan(4\arctan(1/5))=120/119$ and
+$\tan(4\arctan(1/5)-\arctan(1/239))=1$, with the latter
+angle in $(0,\pi/2)$. All resulting comparisons are rational.
+
+By Lemma~\ref{lem:universal-endpoint-error},
+\[
+ T_n(89/4)<-2\cdot10^{-6},\qquad
+ T_n(177/8)>2\cdot10^{-6}
+ \qquad(n\ge256).
+\]
+The normalizing factor $v_{n-2}\Lambda(x)\Lambda(x-1)$ is
+strictly positive on the interval in question. By
+Proposition~\ref{prop:width-two-composition}, $Z_n$ is real
+analytic on the whole interval $(n-23,n-22)$.
+The intermediate value theorem therefore gives a real zero
+in $(n-89/4,n-177/8)$. Its reflected zero lies in
+$(177/8,89/4)$ by \eqref{eq:width-two-reflection}. Both
+intervals are disjoint from $x=n/2$ when $n\ge256$.
+\end{proof}
+
+\begin{remark}[Exact arithmetic certificate]
+The standard-library Python program
+\path{self_contained_sign_certificate.py} independently checks
+every displayed rational constant used in this section, including
+the alternating-series enclosure of $\pi$, the two dyadic
+factorial bounds, the growth comparisons, and the final endpoint
+signs. It uses only integers and rational numbers. Its output is
+\path{self_contained_sign_certificate.json}. The proof above
+derives the analytic inequalities and the combinatorial
+multiplicity bound; the program supplies a reproducible check
+of the finite arithmetic in those inequalities.
+\end{remark}
+
+\section{A certified counterexample at \texorpdfstring{$n=64$}{n=64}}
+\label{sec:rank64-certificate}
+
+The asymptotic mechanism also occurs at a concrete finite rank.  We retain
+the coordinate $x=s_{\mathrm{KKS}}+n$, in which the functional equation is
+$Z_n(x)=Z_n(n-x)$ and the critical line is $\Re x=n/2$.  Put
+\[
+ F_n(x)=\frac{Z_n(x)}{v_{n-2}\Lambda(x-1)\Lambda(x)},
+ \qquad
+ \Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad
+ v_j=\prod_{h=2}^{j}\Lambda(h),\quad v_0=v_1=1.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:rank64}]
+The full composition identity gives the following strict enclosures:
+\[
+\begin{array}{c|c}
+ x & 10^9 F_{64}(x)\\ \hline
+ 167/4 & (-3118,-3117)\\
+ 335/8 & (3157,3158).
+\end{array}
+\]
+They were certified using real Arb ball arithmetic, first at $384$ bits
+and independently rerun at $768$ bits.  Both runs verify the displayed
+strict rational bounds.  No terms of the full composition identity are
+omitted or replaced by asymptotic approximations.
+
+The interval $[167/4,335/8]$ contains no integer.  Every denominator in the
+composition coefficients is an integer translate of $x$, and every
+completed-zeta factor is an integer translate of $\Lambda$, whose only
+poles are at $0$ and $1$.  Thus $Z_{64}$ is holomorphic on a neighborhood
+of this interval.  Its normalizing factor
+$v_{62}\Lambda(x-1)\Lambda(x)$ is positive there, so $F_{64}$ is real and
+continuous there and has the same zeros.  The intermediate value theorem
+proves the first assertion.  The second follows by reflection under
+$x\mapsto64-x$.  Both intervals are disjoint from $x=32$.
+\end{proof}
+
+For reproducibility, the numerical evaluator uses a finite matrix
+recurrence for the composition weights.  For a composition
+$C=(d_1,\ldots,d_\ell)$ define
+\[
+ W(C)=(-1)^{\ell-1}
+ \frac{\prod_{i=1}^{\ell}v_{d_i}}
+      {\prod_{i=1}^{\ell-1}(d_i+d_{i+1})}.
+\]
+Let $T_b(d,e)$ be the sum of $W(C)$ over compositions of $b$ whose first
+and last parts are $d,e$, and put $t_b(d,e)=T_b(d,e)/v_b$.  Then
+\[
+ t_b(b,b)=1,\qquad
+ t_b(d,e)=-\frac{v_dv_{b-d}}{v_b}
+       \sum_{f=1}^{b-d}\frac{t_{b-d}(f,e)}{d+f}
+       \quad(d<b),
+\]
+with impossible index pairs interpreted as zero.  Composition reversal
+gives $t_b(d,e)=t_b(e,d)$.  The functions in the full identity are evaluated
+through
+\[
+ \frac{B_b(u)}{v_b}
+   =\sum_{d,e}\frac{t_b(d,e)}{u-d},\qquad
+ \frac{C_b(u,v)}{v_b}
+   =\sum_{d,e}\frac{t_b(d,e)}{(u-d)(v-e)},
+ \qquad C_0=-\frac12,
+\]
+and the normalizing mass ratios are computed directly as positive Arb
+balls.  At arguments below $1/2$, the evaluator uses
+$\Lambda(s)=\Lambda(1-s)$; all endpoint arguments are nonintegral real
+numbers.  The verifier checks positivity of the normalizer and the
+strict rational sign bounds explicitly.
+
+The numerical recurrence was checked against an independent exact
+enumeration of the defining Weyl residues.  In that calculation the
+special values $\Lambda(2),\ldots,\Lambda(n-2)$ are independent formal
+symbols.  Each coefficient of each product of two shifted completed
+zeta functions agrees exactly with the composition identity, and the
+functional equation holds coefficient by coefficient:
+\[
+\begin{array}{c|r|r}
+ n & \text{surviving Weyl summands} & \text{completed-factor monomials}\\ \hline
+ 4&14&5\\
+ 5&37&8\\
+ 6&94&12\\
+ 7&232&17\\
+ 8&560&23.
+\end{array}
+\]
+These finite symbolic checks are implementation audits of the separately
+proved all-rank identity.  A further ten interval checks evaluate the
+independent Weyl coefficient formulas at two real points for each of
+these five ranks and compare them with the matrix evaluator.
+
+The certificate files record the signed intervals, precision, dependency
+versions, and SHA--256 hashes of the source programs.  The numerical
+dependency versions used were Python~3.12.16, python-flint~0.9.0, and
+FLINT~3.6.0.  The exact symbolic checks use SymPy.  Replaying
+\texttt{certify\_counterexample.py} at $384$ and $768$ bits reproduces
+the two sign certificates.
+
+
+\section{Location of the exceptional zeros as rank grows}
+\label{sec:asymptotic}
+
+The bounds used above also explain why the obstruction persists.
+Set
+\[
+ I=\left[\frac{177}{8},\frac{89}{4}\right],\qquad
+ T_n(\delta)=
+ \frac{Z_n(n-\delta)}
+ {v_{n-2}\Lambda(n-\delta)\Lambda(n-\delta-1)}.
+\]
+The composition-tail bound in Section~\ref{sec:analytic} tends to
+zero uniformly for $\delta\in I$. The remaining one-run terms do
+as well, because their numerator factors range over a fixed
+compact interval while the denominator factors tend to infinity.
+Consequently,
+\begin{equation}\label{eq:uniform-limit}
+ T_n(\delta)\longrightarrow g(\delta)
+ \quad\text{uniformly on }I.
+\end{equation}
+
+\begin{corollary}\label{cor:location}
+Choose any zero $r_n$ in the interval of
+Theorem~\ref{thm:main}. Then
+\[
+ n-r_n\longrightarrow\frac{\pi}{\pi-3}.
+\]
+Equivalently, in the original KKS coordinate, the corresponding
+zero $s_n=r_n-n$ tends to $-\pi/(\pi-3)$, and its reflected zero is
+$-n-s_n$.
+\end{corollary}
+\begin{proof}
+Put $\delta_n=n-r_n\in I$. Equation~\eqref{eq:uniform-limit} gives
+$g(\delta_n)\to0$. The continuous function $g$ has exactly one zero
+in the compact interval $I$, namely $\delta_0$. Thus
+$\delta_n\to\delta_0$.
+\end{proof}
+
+No assertion of uniqueness or simplicity is needed for either
+counterexample theorem or this corollary. We have not determined
+the smallest rank with an off-line zero, nor the complete set of
+exceptional zeros in any new rank.
+
+\section{Verification and reproducibility}
+\label{sec:reproducibility}
+
+The accompanying source package contains the complete manuscript,
+an exact-integer certificate for the elementary inequalities, a
+full Arb evaluator, the rank-$64$ sign certificate, and independent
+symbolic Weyl enumeration. The main theorem can be checked by
+reading its proof; the integer certificate checks the stated
+numerical inequalities with Python's standard library alone.
+
+The rank-$64$ computation uses python-flint/Arb, with outward-rounded
+real balls throughout. Both endpoints and all rational operations
+are exact at input. The full sum is evaluated at two working
+precisions, and each resulting ball is strictly of the asserted
+sign. The supplied verifier also compares the independently
+enumerated low-rank Weyl sums with the numerical evaluator.
+
+The algebraic identity has a proof for arbitrary $n$. Enumeration
+in finitely many ranks is an independent implementation check and
+does not substitute for that proof. Likewise, numerical sampling
+of a graph is not used to establish a zero: the two certified signs
+and holomorphy on the real interval invoke the intermediate value
+theorem.
+
+These results were derived and checked within this research session.
+The manuscript is not externally refereed or formally verified in
+a proof assistant. The exact normalization, all-rank combinatorial
+identity, and explicit error bounds are included to permit an
+independent mathematical audit.
+
+\begin{thebibliography}{9}
+\bibitem{Ki}
+H.~Ki, \emph{On the zeros of Weng's zeta functions},
+International Mathematics Research Notices 2010, no.~13,
+2367--2393.
+\href{https://doi.org/10.1093/imrn/rnp220}{doi:10.1093/imrn/rnp220}.
+
+\bibitem{KKS}
+H.~Ki, Y.~Komori and M.~Suzuki,
+\emph{On the zeros of Weng zeta functions for Chevalley groups},
+\href{https://arxiv.org/abs/1011.4583}{arXiv:1011.4583}, version~3
+(2018). In particular, the definition of the $T=0$ period and
+minimal completion is in Section~1, and the fixed-group weak
+Riemann hypothesis is Theorem~1.1.
+
+\bibitem{Komori}
+Y.~Komori, \emph{Functional equations of Weng's zeta functions for
+$(G,P)/\mathbb Q$},
+\href{https://arxiv.org/abs/1011.4582}{arXiv:1011.4582}.
+See Proposition~2.2 and Theorems~2.3--2.4 for the residue,
+completion, and functional-equation conventions.
+\end{thebibliography}
+\end{document}

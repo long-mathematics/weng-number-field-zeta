@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "full": true,
+  "distributed_hashes_checked": 0,
+  "executed": [
+    {
+      "check": "elementary_all_large_ranks",
+      "exit_code": 0
+    },
+    {
+      "check": "rank64_384",
+      "exit_code": 0
+    },
+    {
+      "check": "rank64_768",
+      "exit_code": 0
+    },
+    {
+      "check": "exact_weyl_4_to_8",
+      "exit_code": 0
+    },
+    {
+      "check": "numeric_against_exact_weyl",
+      "exit_code": 0
+    }
+  ]
+}

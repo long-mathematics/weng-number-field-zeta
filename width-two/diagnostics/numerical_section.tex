@@ -1,0 +1,97 @@
+\section{A certified counterexample at \texorpdfstring{$n=64$}{n=64}}
+\label{sec:rank64-certificate}
+
+The asymptotic mechanism also occurs at a concrete finite rank.  We retain
+the coordinate $x=s_{\mathrm{KKS}}+n$, in which the functional equation is
+$Z_n(x)=Z_n(n-x)$ and the critical line is $\Re x=n/2$.  Put
+\[
+ F_n(x)=\frac{Z_n(x)}{v_{n-2}\Lambda(x-1)\Lambda(x)},
+ \qquad
+ \Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad
+ v_j=\prod_{h=2}^{j}\Lambda(h),\quad v_0=v_1=1.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:rank64}]
+The full composition identity gives the following strict enclosures:
+\[
+\begin{array}{c|c}
+ x & 10^9 F_{64}(x)\\ \hline
+ 167/4 & (-3118,-3117)\\
+ 335/8 & (3157,3158).
+\end{array}
+\]
+They were certified using real Arb ball arithmetic, first at $384$ bits
+and independently rerun at $768$ bits.  Both runs verify the displayed
+strict rational bounds.  No terms of the full composition identity are
+omitted or replaced by asymptotic approximations.
+
+The interval $[167/4,335/8]$ contains no integer.  Every denominator in the
+composition coefficients is an integer translate of $x$, and every
+completed-zeta factor is an integer translate of $\Lambda$, whose only
+poles are at $0$ and $1$.  Thus $Z_{64}$ is holomorphic on a neighborhood
+of this interval.  Its normalizing factor
+$v_{62}\Lambda(x-1)\Lambda(x)$ is positive there, so $F_{64}$ is real and
+continuous there and has the same zeros.  The intermediate value theorem
+proves the first assertion.  The second follows by reflection under
+$x\mapsto64-x$.  Both intervals are disjoint from $x=32$.
+\end{proof}
+
+For reproducibility, the numerical evaluator uses a finite matrix
+recurrence for the composition weights.  For a composition
+$C=(d_1,\ldots,d_\ell)$ define
+\[
+ W(C)=(-1)^{\ell-1}
+ \frac{\prod_{i=1}^{\ell}v_{d_i}}
+      {\prod_{i=1}^{\ell-1}(d_i+d_{i+1})}.
+\]
+Let $T_b(d,e)$ be the sum of $W(C)$ over compositions of $b$ whose first
+and last parts are $d,e$, and put $t_b(d,e)=T_b(d,e)/v_b$.  Then
+\[
+ t_b(b,b)=1,\qquad
+ t_b(d,e)=-\frac{v_dv_{b-d}}{v_b}
+       \sum_{f=1}^{b-d}\frac{t_{b-d}(f,e)}{d+f}
+       \quad(d<b),
+\]
+with impossible index pairs interpreted as zero.  Composition reversal
+gives $t_b(d,e)=t_b(e,d)$.  The functions in the full identity are evaluated
+through
+\[
+ \frac{B_b(u)}{v_b}
+   =\sum_{d,e}\frac{t_b(d,e)}{u-d},\qquad
+ \frac{C_b(u,v)}{v_b}
+   =\sum_{d,e}\frac{t_b(d,e)}{(u-d)(v-e)},
+ \qquad C_0=-\frac12,
+\]
+and the normalizing mass ratios are computed directly as positive Arb
+balls.  At arguments below $1/2$, the evaluator uses
+$\Lambda(s)=\Lambda(1-s)$; all endpoint arguments are nonintegral real
+numbers.  The verifier checks positivity of the normalizer and the
+strict rational sign bounds explicitly.
+
+The numerical recurrence was checked against an independent exact
+enumeration of the defining Weyl residues.  In that calculation the
+special values $\Lambda(2),\ldots,\Lambda(n-2)$ are independent formal
+symbols.  Each coefficient of each product of two shifted completed
+zeta functions agrees exactly with the composition identity, and the
+functional equation holds coefficient by coefficient:
+\[
+\begin{array}{c|r|r}
+ n & \text{surviving Weyl summands} & \text{completed-factor monomials}\\ \hline
+ 4&14&5\\
+ 5&37&8\\
+ 6&94&12\\
+ 7&232&17\\
+ 8&560&23.
+\end{array}
+\]
+These finite symbolic checks are implementation audits of the separately
+proved all-rank identity.  A further ten interval checks evaluate the
+independent Weyl coefficient formulas at two real points for each of
+these five ranks and compare them with the matrix evaluator.
+
+The certificate files record the signed intervals, precision, dependency
+versions, and SHA--256 hashes of the source programs.  The numerical
+dependency versions used were Python~3.12.16, python-flint~0.9.0, and
+FLINT~3.6.0.  The exact symbolic checks use SymPy.  Replaying
+\texttt{certify\_counterexample.py} at $384$ and $768$ bits reproduces
+the two sign certificates.

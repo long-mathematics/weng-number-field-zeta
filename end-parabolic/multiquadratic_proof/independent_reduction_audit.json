@@ -1,0 +1,16 @@
+{
+  "field_records": 1873,
+  "transferable_quadratic_fields": 1735,
+  "transferable_bound_strings_checked_as_exact_rationals": 67665,
+  "exceptional_quadratic_fields": 138,
+  "maximum_exceptional_absolute_discriminant": 721,
+  "independent_bit_vector_space_counts": {
+    "1": 138,
+    "2": 266,
+    "3": 40,
+    "4": 0
+  },
+  "all_candidate_spaces_match": true,
+  "new_nonquadratic_fields": 306,
+  "no_four_dimensional_exceptional_space": true
+}

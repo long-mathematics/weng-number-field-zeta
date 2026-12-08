@@ -1,0 +1,13 @@
+{
+  "fields": 306,
+  "field_rank_pairs": 7956,
+  "method_counts": {
+    "rank_three_line_one": 297,
+    "positive": 7627,
+    "grouped": 9,
+    "unresolved": 23
+  },
+  "unresolved_fields": 11,
+  "unresolved_pairs": 23,
+  "quadratic_characters_evaluated": 104
+}

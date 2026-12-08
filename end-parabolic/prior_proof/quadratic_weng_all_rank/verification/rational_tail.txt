@@ -1,0 +1,4 @@
+Exact rational certificate: M_j < 2^37 for all 1 <= j <= 31.
+Largest certified upper bound occurs at j = 16
+That upper bound is < 68380320434
+Exact rational certificate: uniform error at rank 128 is < 10^-22.

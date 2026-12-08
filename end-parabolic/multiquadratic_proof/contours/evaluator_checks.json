@@ -1,0 +1,105 @@
+{
+  "precision_bits": 256,
+  "checks": 40,
+  "description": "Rising-factorial signature formula versus independent completed quadratic products",
+  "records": [
+    {
+      "quadratic_discriminants": [],
+      "degree": 1,
+      "signature": [
+        1,
+        0
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        -3
+      ],
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        -4
+      ],
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        5
+      ],
+      "degree": 2,
+      "signature": [
+        2,
+        0
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        -4,
+        -3,
+        12
+      ],
+      "degree": 4,
+      "signature": [
+        0,
+        2
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        -8,
+        -4,
+        8
+      ],
+      "degree": 4,
+      "signature": [
+        0,
+        2
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        5,
+        8,
+        40
+      ],
+      "degree": 4,
+      "signature": [
+        4,
+        0
+      ],
+      "arguments_checked": 5
+    },
+    {
+      "quadratic_discriminants": [
+        -4,
+        -3,
+        5,
+        12,
+        -15,
+        -20,
+        60
+      ],
+      "degree": 8,
+      "signature": [
+        0,
+        4
+      ],
+      "arguments_checked": 5
+    }
+  ]
+}

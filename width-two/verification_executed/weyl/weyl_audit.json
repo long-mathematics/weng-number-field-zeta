@@ -1,0 +1,42 @@
+[
+  {
+    "n": 4,
+    "surviving_weyl_terms": 14,
+    "completed_factor_monomials": 5,
+    "formal_composition_identity": true,
+    "functional_equation_identity": true,
+    "seconds": 0.2168586090001554
+  },
+  {
+    "n": 5,
+    "surviving_weyl_terms": 37,
+    "completed_factor_monomials": 8,
+    "formal_composition_identity": true,
+    "functional_equation_identity": true,
+    "seconds": 0.8704342750006617
+  },
+  {
+    "n": 6,
+    "surviving_weyl_terms": 94,
+    "completed_factor_monomials": 12,
+    "formal_composition_identity": true,
+    "functional_equation_identity": true,
+    "seconds": 3.2365405630007444
+  },
+  {
+    "n": 7,
+    "surviving_weyl_terms": 232,
+    "completed_factor_monomials": 17,
+    "formal_composition_identity": true,
+    "functional_equation_identity": true,
+    "seconds": 11.682902135999939
+  },
+  {
+    "n": 8,
+    "surviving_weyl_terms": 560,
+    "completed_factor_monomials": 23,
+    "formal_composition_identity": true,
+    "functional_equation_identity": true,
+    "seconds": 42.08828070100026
+  }
+]

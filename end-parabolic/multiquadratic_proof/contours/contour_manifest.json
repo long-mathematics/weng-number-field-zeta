@@ -1,0 +1,42 @@
+{
+  "status": "All requested residual contour cases certified; analytical implications rely on the accompanying general half-sum lemmas.",
+  "python_version": "3.13.18",
+  "arithmetic_library": "python-flint 0.9.0 (FLINT/Arb)",
+  "multiquadratic": {
+    "cases": 23,
+    "accepted_continuous_upper_segments": 17177,
+    "evaluated_boxes": 34285,
+    "maximum_depth": 13,
+    "maximum_radius": 4,
+    "comparison_input_sha256": "603f400bbd9d29f34d2d323f6b755abf2796d259575c4203abd656e681991ac6",
+    "output_sha256": "cda072065862e0b79849a35f7d4c6158e4902a7967ecb1bddb08f32d49b31e2f",
+    "every_expected_case_present_once": true,
+    "every_stored_winding_interval_has_correct_unique_integer": true,
+    "every_leading_coefficient_strictly_positive": true
+  },
+  "rational_base": {
+    "cases": 17,
+    "accepted_continuous_upper_segments": 38967,
+    "evaluated_boxes": 77883,
+    "maximum_depth": 22,
+    "maximum_radius": 64,
+    "comparison_input_sha256": "d7b2c49d9e3234aae8bb03f37a57e6c321863ab356e3bee90bdef940cb1aa7e3",
+    "output_sha256": "628203a0b0c09dca7f37c99753cfddb07f817864b24eff71db958e6e44adde8c",
+    "every_expected_case_present_once": true,
+    "every_stored_winding_interval_has_correct_unique_integer": true,
+    "every_leading_coefficient_strictly_positive": true
+  },
+  "replay_commands_from_workspace_root": [
+    "python multiquadratic_proof/contours/multiquadratic_contour.py --comparisons multiquadratic_proof/comparisons/comparisons.jsonl --output /path/to/new-multiquadratic-contours.jsonl --workers 4",
+    "python multiquadratic_proof/contours/multiquadratic_contour.py --comparisons multiquadratic_proof/comparisons/rational_base/comparisons.jsonl --output /path/to/new-rational-contours.jsonl --workers 4"
+  ],
+  "source_sha256": {
+    "multiquadratic_proof/contours/multiquadratic_contour.py": "782f57ee5bb6bcf63112f8355ea0e2ea0c809b65d5bc4cb86de9f483cc6b06cf",
+    "multiquadratic_proof/contours/verify_evaluator.py": "8e1fc443ab7ca707b913c5bafaf528c279bf7ae3820dd6658e66987a99391619",
+    "multiquadratic_proof/contours/verify_contour_outputs.py": "0e76c1bc302bc0ac5f13b6e64300511a40debda92cce66cbe49e29541d4569ac",
+    "multiquadratic_proof/comparisons/multiquadratic_compare.py": "ca48d9e3bdaae3adfc7d4d6515cf2087b4debdd60af5dd3e62b1bb7ac0e90375",
+    "prior_proof/quadratic_weng_all_rank/quadratic_lfunction.py": "cbd8dc4ff690e414f0af53f335215cdbe2e3280abdb2c647902f8baf9485e057",
+    "prior_proof/quadratic_weng_all_rank/weng_certify.py": "6b94606954b6d505dbd8c332c2bfc4b017bae9a6fbff93e3f2bd99a27dfb08a9",
+    "prior_proof/quadratic_weng_all_rank/quadratic_certify.py": "782a8e68b3b2809775edaa52f6f5fe2c333766fb6a8d05c90c615f21137c4cbf"
+  }
+}

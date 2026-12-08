@@ -1,0 +1,6025 @@
+{
+  "candidate_file_sha256": "ea5e3fa90ea0de85f32f2fdb5579d34876e142954e37a6ea2b4533919584c24a",
+  "precision_bits": 256,
+  "fields": [
+    {
+      "field_id": "mq4_001",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        -43
+      ],
+      "quadratic_discriminants": [
+        -215,
+        -43,
+        5
+      ],
+      "absolute_discriminant": 46225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_002",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        86
+      ],
+      "quadratic_discriminants": [
+        -215,
+        -40,
+        344
+      ],
+      "absolute_discriminant": 2958400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_003",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        43
+      ],
+      "quadratic_discriminants": [
+        -215,
+        -20,
+        172
+      ],
+      "absolute_discriminant": 739600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_004",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        129
+      ],
+      "quadratic_discriminants": [
+        -215,
+        -15,
+        129
+      ],
+      "absolute_discriminant": 416025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_005",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -17,
+        -41
+      ],
+      "quadratic_discriminants": [
+        -164,
+        -68,
+        697
+      ],
+      "absolute_discriminant": 7772944,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_006",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -41
+      ],
+      "quadratic_discriminants": [
+        -164,
+        -20,
+        205
+      ],
+      "absolute_discriminant": 672400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_007",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -41
+      ],
+      "quadratic_discriminants": [
+        -164,
+        -4,
+        41
+      ],
+      "absolute_discriminant": 26896,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_008",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -159
+      ],
+      "quadratic_discriminants": [
+        -159,
+        -15,
+        265
+      ],
+      "absolute_discriminant": 632025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_009",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        53
+      ],
+      "quadratic_discriminants": [
+        -159,
+        -3,
+        53
+      ],
+      "absolute_discriminant": 25281,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_010",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -35,
+        -155
+      ],
+      "quadratic_discriminants": [
+        -155,
+        -35,
+        217
+      ],
+      "absolute_discriminant": 1177225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_011",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        -31
+      ],
+      "quadratic_discriminants": [
+        -155,
+        -31,
+        5
+      ],
+      "absolute_discriminant": 24025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_012",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        31
+      ],
+      "quadratic_discriminants": [
+        -155,
+        -20,
+        124
+      ],
+      "absolute_discriminant": 384400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_013",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        93
+      ],
+      "quadratic_discriminants": [
+        -155,
+        -15,
+        93
+      ],
+      "absolute_discriminant": 216225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_014",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        22,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -143,
+        -104,
+        88
+      ],
+      "absolute_discriminant": 1308736,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_015",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -55,
+        65
+      ],
+      "quadratic_discriminants": [
+        -143,
+        -55,
+        65
+      ],
+      "absolute_discriminant": 511225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_016",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        11,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -143,
+        -52,
+        44
+      ],
+      "absolute_discriminant": 327184,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_017",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        33,
+        -39
+      ],
+      "quadratic_discriminants": [
+        -143,
+        -39,
+        33
+      ],
+      "absolute_discriminant": 184041,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_018",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -11,
+        13
+      ],
+      "quadratic_discriminants": [
+        -143,
+        -11,
+        13
+      ],
+      "absolute_discriminant": 20449,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_019",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -21,
+        51
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -84,
+        204
+      ],
+      "absolute_discriminant": 2039184,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_020",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -68,
+        28
+      ],
+      "absolute_discriminant": 226576,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_021",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -14,
+        34
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -56,
+        136
+      ],
+      "absolute_discriminant": 906304,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_022",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        -51
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -51,
+        21
+      ],
+      "absolute_discriminant": 127449,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_023",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -35,
+        85
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -35,
+        85
+      ],
+      "absolute_discriminant": 354025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_024",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        17
+      ],
+      "quadratic_discriminants": [
+        -119,
+        -7,
+        17
+      ],
+      "absolute_discriminant": 14161,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_025",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        -29
+      ],
+      "quadratic_discriminants": [
+        -116,
+        -87,
+        12
+      ],
+      "absolute_discriminant": 121104,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_026",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -21,
+        -29
+      ],
+      "quadratic_discriminants": [
+        -116,
+        -84,
+        609
+      ],
+      "absolute_discriminant": 5934096,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_027",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -29
+      ],
+      "quadratic_discriminants": [
+        -116,
+        -20,
+        145
+      ],
+      "absolute_discriminant": 336400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_028",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -29
+      ],
+      "quadratic_discriminants": [
+        -116,
+        -8,
+        232
+      ],
+      "absolute_discriminant": 215296,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_029",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -29
+      ],
+      "quadratic_discriminants": [
+        -116,
+        -4,
+        29
+      ],
+      "absolute_discriminant": 13456,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_030",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        74
+      ],
+      "quadratic_discriminants": [
+        -111,
+        -24,
+        296
+      ],
+      "absolute_discriminant": 788544,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_031",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -111
+      ],
+      "quadratic_discriminants": [
+        -111,
+        -15,
+        185
+      ],
+      "absolute_discriminant": 308025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_032",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        37
+      ],
+      "quadratic_discriminants": [
+        -111,
+        -3,
+        37
+      ],
+      "absolute_discriminant": 12321,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_033",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -52,
+        8
+      ],
+      "absolute_discriminant": 43264,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_034",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -40,
+        65
+      ],
+      "absolute_discriminant": 270400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_035",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -39,
+        24
+      ],
+      "absolute_discriminant": 97344,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_036",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -24,
+        156
+      ],
+      "absolute_discriminant": 389376,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_037",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -20,
+        520
+      ],
+      "absolute_discriminant": 1081600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_038",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -8,
+        13
+      ],
+      "absolute_discriminant": 10816,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_039",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -4,
+        104
+      ],
+      "absolute_discriminant": 43264,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_040",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -3,
+        312
+      ],
+      "absolute_discriminant": 97344,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_041",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -103
+      ],
+      "quadratic_discriminants": [
+        -103,
+        -7,
+        721
+      ],
+      "absolute_discriminant": 519841,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_042",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -103
+      ],
+      "quadratic_discriminants": [
+        -103,
+        -3,
+        309
+      ],
+      "absolute_discriminant": 95481,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_043",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -55,
+        -95
+      ],
+      "quadratic_discriminants": [
+        -95,
+        -55,
+        209
+      ],
+      "absolute_discriminant": 1092025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_044",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -35,
+        -95
+      ],
+      "quadratic_discriminants": [
+        -95,
+        -35,
+        133
+      ],
+      "absolute_discriminant": 442225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_045",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        19
+      ],
+      "quadratic_discriminants": [
+        -95,
+        -20,
+        76
+      ],
+      "absolute_discriminant": 144400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_046",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -95,
+        -19,
+        5
+      ],
+      "absolute_discriminant": 9025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_047",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        57
+      ],
+      "quadratic_discriminants": [
+        -95,
+        -15,
+        57
+      ],
+      "absolute_discriminant": 81225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_048",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        58
+      ],
+      "quadratic_discriminants": [
+        -87,
+        -24,
+        232
+      ],
+      "absolute_discriminant": 484416,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_049",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -87
+      ],
+      "quadratic_discriminants": [
+        -87,
+        -15,
+        145
+      ],
+      "absolute_discriminant": 189225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_050",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -87
+      ],
+      "quadratic_discriminants": [
+        -87,
+        -7,
+        609
+      ],
+      "absolute_discriminant": 370881,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_051",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        29
+      ],
+      "quadratic_discriminants": [
+        -87,
+        -3,
+        29
+      ],
+      "absolute_discriminant": 7569,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_052",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -56,
+        24
+      ],
+      "absolute_discriminant": 112896,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_053",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -13,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -52,
+        273
+      ],
+      "absolute_discriminant": 1192464,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_054",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -35,
+        60
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_055",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        14
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -24,
+        56
+      ],
+      "absolute_discriminant": 112896,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_056",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -20,
+        105
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_057",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -15,
+        140
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_058",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -8,
+        168
+      ],
+      "absolute_discriminant": 112896,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_059",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -7,
+        12
+      ],
+      "absolute_discriminant": 7056,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_060",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -4,
+        21
+      ],
+      "absolute_discriminant": 7056,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_061",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -3,
+        28
+      ],
+      "absolute_discriminant": 7056,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_062",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -83
+      ],
+      "quadratic_discriminants": [
+        -83,
+        -3,
+        249
+      ],
+      "absolute_discriminant": 62001,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_063",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -79
+      ],
+      "quadratic_discriminants": [
+        -79,
+        -4,
+        316
+      ],
+      "absolute_discriminant": 99856,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_064",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -51,
+        12
+      ],
+      "absolute_discriminant": 41616,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_065",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -20,
+        85
+      ],
+      "absolute_discriminant": 115600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_066",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -8,
+        136
+      ],
+      "absolute_discriminant": 73984,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_067",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -4,
+        17
+      ],
+      "absolute_discriminant": 4624,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_068",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -3,
+        204
+      ],
+      "absolute_discriminant": 41616,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_069",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -67
+      ],
+      "quadratic_discriminants": [
+        -67,
+        -3,
+        201
+      ],
+      "absolute_discriminant": 40401,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_070",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -59
+      ],
+      "quadratic_discriminants": [
+        -59,
+        -3,
+        177
+      ],
+      "absolute_discriminant": 31329,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_071",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -40,
+        140
+      ],
+      "absolute_discriminant": 313600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_072",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -35,
+        40
+      ],
+      "absolute_discriminant": 78400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_073",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -24,
+        21
+      ],
+      "absolute_discriminant": 28224,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_074",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        7
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -8,
+        28
+      ],
+      "absolute_discriminant": 12544,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_075",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -7,
+        8
+      ],
+      "absolute_discriminant": 3136,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_076",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -4,
+        56
+      ],
+      "absolute_discriminant": 12544,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_077",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -3,
+        168
+      ],
+      "absolute_discriminant": 28224,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_078",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        22
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -40,
+        88
+      ],
+      "absolute_discriminant": 193600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_079",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -35,
+        -55
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -35,
+        77
+      ],
+      "absolute_discriminant": 148225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_080",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        11
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -20,
+        44
+      ],
+      "absolute_discriminant": 48400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_081",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        33
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -15,
+        33
+      ],
+      "absolute_discriminant": 27225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_082",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -11,
+        5
+      ],
+      "absolute_discriminant": 3025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_083",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -55
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -7,
+        385
+      ],
+      "absolute_discriminant": 148225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_084",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -55
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -4,
+        220
+      ],
+      "absolute_discriminant": 48400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_085",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -55
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -3,
+        165
+      ],
+      "absolute_discriminant": 27225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_086",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -40,
+        520
+      ],
+      "absolute_discriminant": 1081600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_087",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -39,
+        12
+      ],
+      "absolute_discriminant": 24336,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_088",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -24,
+        312
+      ],
+      "absolute_discriminant": 389376,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_089",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -20,
+        65
+      ],
+      "absolute_discriminant": 67600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_090",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -8,
+        104
+      ],
+      "absolute_discriminant": 43264,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_091",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -4,
+        13
+      ],
+      "absolute_discriminant": 2704,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_092",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -3,
+        156
+      ],
+      "absolute_discriminant": 24336,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_093",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        34
+      ],
+      "quadratic_discriminants": [
+        -51,
+        -24,
+        136
+      ],
+      "absolute_discriminant": 166464,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_094",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -51
+      ],
+      "quadratic_discriminants": [
+        -51,
+        -15,
+        85
+      ],
+      "absolute_discriminant": 65025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_095",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -51
+      ],
+      "quadratic_discriminants": [
+        -51,
+        -4,
+        204
+      ],
+      "absolute_discriminant": 41616,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_096",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        17
+      ],
+      "quadratic_discriminants": [
+        -51,
+        -3,
+        17
+      ],
+      "absolute_discriminant": 2601,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_097",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -47
+      ],
+      "quadratic_discriminants": [
+        -47,
+        -3,
+        141
+      ],
+      "absolute_discriminant": 19881,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_098",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -43
+      ],
+      "quadratic_discriminants": [
+        -43,
+        -8,
+        344
+      ],
+      "absolute_discriminant": 118336,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_099",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -43
+      ],
+      "quadratic_discriminants": [
+        -43,
+        -4,
+        172
+      ],
+      "absolute_discriminant": 29584,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_100",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -43
+      ],
+      "quadratic_discriminants": [
+        -43,
+        -3,
+        129
+      ],
+      "absolute_discriminant": 16641,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_101",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -10,
+        14
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -35,
+        56
+      ],
+      "absolute_discriminant": 78400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_102",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -10
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -24,
+        60
+      ],
+      "absolute_discriminant": 57600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_103",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -20,
+        8
+      ],
+      "absolute_discriminant": 6400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_104",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        -10
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -15,
+        24
+      ],
+      "absolute_discriminant": 14400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_105",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        5
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -8,
+        5
+      ],
+      "absolute_discriminant": 1600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_106",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -10
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -4,
+        40
+      ],
+      "absolute_discriminant": 6400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_107",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -10
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -3,
+        120
+      ],
+      "absolute_discriminant": 14400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_108",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        26
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -24,
+        104
+      ],
+      "absolute_discriminant": 97344,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_109",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -39
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -15,
+        65
+      ],
+      "absolute_discriminant": 38025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_110",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -39
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -8,
+        312
+      ],
+      "absolute_discriminant": 97344,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_111",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -39
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -7,
+        273
+      ],
+      "absolute_discriminant": 74529,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_112",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -39
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -4,
+        156
+      ],
+      "absolute_discriminant": 24336,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_113",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        13
+      ],
+      "quadratic_discriminants": [
+        -39,
+        -3,
+        13
+      ],
+      "absolute_discriminant": 1521,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_114",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        7
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -20,
+        28
+      ],
+      "absolute_discriminant": 19600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_115",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        21
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -15,
+        21
+      ],
+      "absolute_discriminant": 11025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_116",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -11,
+        -35
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -11,
+        385
+      ],
+      "absolute_discriminant": 148225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_117",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -7,
+        5
+      ],
+      "absolute_discriminant": 1225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_118",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -35
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -4,
+        140
+      ],
+      "absolute_discriminant": 19600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_119",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -35
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -3,
+        105
+      ],
+      "absolute_discriminant": 11025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_120",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -31
+      ],
+      "quadratic_discriminants": [
+        -31,
+        -7,
+        217
+      ],
+      "absolute_discriminant": 47089,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_121",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -31
+      ],
+      "quadratic_discriminants": [
+        -31,
+        -4,
+        124
+      ],
+      "absolute_discriminant": 15376,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_122",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -31
+      ],
+      "quadratic_discriminants": [
+        -31,
+        -3,
+        93
+      ],
+      "absolute_discriminant": 8649,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_123",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -6
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -20,
+        120
+      ],
+      "absolute_discriminant": 57600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_124",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -19,
+        456
+      ],
+      "absolute_discriminant": 207936,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_125",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        10
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -15,
+        40
+      ],
+      "absolute_discriminant": 14400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_126",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        3
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -8,
+        12
+      ],
+      "absolute_discriminant": 2304,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_127",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -6,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -7,
+        168
+      ],
+      "absolute_discriminant": 28224,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_128",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -6
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -4,
+        24
+      ],
+      "absolute_discriminant": 2304,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_129",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        -3
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -3,
+        8
+      ],
+      "absolute_discriminant": 576,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_130",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -15,
+        -23
+      ],
+      "quadratic_discriminants": [
+        -23,
+        -15,
+        345
+      ],
+      "absolute_discriminant": 119025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_131",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -23
+      ],
+      "quadratic_discriminants": [
+        -23,
+        -8,
+        184
+      ],
+      "absolute_discriminant": 33856,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_132",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -23
+      ],
+      "quadratic_discriminants": [
+        -23,
+        -7,
+        161
+      ],
+      "absolute_discriminant": 25921,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_133",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -23
+      ],
+      "quadratic_discriminants": [
+        -23,
+        -4,
+        92
+      ],
+      "absolute_discriminant": 8464,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_134",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -23
+      ],
+      "quadratic_discriminants": [
+        -23,
+        -3,
+        69
+      ],
+      "absolute_discriminant": 4761,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_135",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -15,
+        12
+      ],
+      "absolute_discriminant": 3600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_136",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -11,
+        220
+      ],
+      "absolute_discriminant": 48400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_137",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -8,
+        40
+      ],
+      "absolute_discriminant": 6400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_138",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -5,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -7,
+        140
+      ],
+      "absolute_discriminant": 19600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_139",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -4,
+        5
+      ],
+      "absolute_discriminant": 400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_140",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -3,
+        60
+      ],
+      "absolute_discriminant": 3600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_141",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -11,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -19,
+        -11,
+        209
+      ],
+      "absolute_discriminant": 43681,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_142",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -19,
+        -7,
+        133
+      ],
+      "absolute_discriminant": 17689,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_143",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -19,
+        -4,
+        76
+      ],
+      "absolute_discriminant": 5776,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_144",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -19
+      ],
+      "quadratic_discriminants": [
+        -19,
+        -3,
+        57
+      ],
+      "absolute_discriminant": 3249,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_145",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -11,
+        -15
+      ],
+      "quadratic_discriminants": [
+        -15,
+        -11,
+        165
+      ],
+      "absolute_discriminant": 27225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_146",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -15
+      ],
+      "quadratic_discriminants": [
+        -15,
+        -8,
+        120
+      ],
+      "absolute_discriminant": 14400,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_147",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -15
+      ],
+      "quadratic_discriminants": [
+        -15,
+        -7,
+        105
+      ],
+      "absolute_discriminant": 11025,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_148",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -15
+      ],
+      "quadratic_discriminants": [
+        -15,
+        -4,
+        60
+      ],
+      "absolute_discriminant": 3600,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_149",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        5
+      ],
+      "quadratic_discriminants": [
+        -15,
+        -3,
+        5
+      ],
+      "absolute_discriminant": 225,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_150",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -11,
+        -8,
+        88
+      ],
+      "absolute_discriminant": 7744,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_151",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -7,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -11,
+        -7,
+        77
+      ],
+      "absolute_discriminant": 5929,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_152",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -11,
+        -4,
+        44
+      ],
+      "absolute_discriminant": 1936,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_153",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -11,
+        -3,
+        33
+      ],
+      "absolute_discriminant": 1089,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_154",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -8,
+        -7,
+        56
+      ],
+      "absolute_discriminant": 3136,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_155",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -2
+      ],
+      "quadratic_discriminants": [
+        -8,
+        -4,
+        8
+      ],
+      "absolute_discriminant": 256,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_156",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -2,
+        -3
+      ],
+      "quadratic_discriminants": [
+        -8,
+        -3,
+        24
+      ],
+      "absolute_discriminant": 576,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_157",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -7,
+        -4,
+        28
+      ],
+      "absolute_discriminant": 784,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_158",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -3,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -7,
+        -3,
+        21
+      ],
+      "absolute_discriminant": 441,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_159",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        -1,
+        -3
+      ],
+      "quadratic_discriminants": [
+        -4,
+        -3,
+        12
+      ],
+      "absolute_discriminant": 144,
+      "signature": [
+        0,
+        2
+      ]
+    },
+    {
+      "field_id": "mq4_160",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        5
+      ],
+      "quadratic_discriminants": [
+        5,
+        8,
+        40
+      ],
+      "absolute_discriminant": 1600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_161",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        5
+      ],
+      "quadratic_discriminants": [
+        5,
+        12,
+        60
+      ],
+      "absolute_discriminant": 3600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_162",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        13
+      ],
+      "quadratic_discriminants": [
+        5,
+        13,
+        65
+      ],
+      "absolute_discriminant": 4225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_163",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        17
+      ],
+      "quadratic_discriminants": [
+        5,
+        17,
+        85
+      ],
+      "absolute_discriminant": 7225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_164",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        21
+      ],
+      "quadratic_discriminants": [
+        5,
+        21,
+        105
+      ],
+      "absolute_discriminant": 11025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_165",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        6
+      ],
+      "quadratic_discriminants": [
+        5,
+        24,
+        120
+      ],
+      "absolute_discriminant": 14400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_166",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        7
+      ],
+      "quadratic_discriminants": [
+        5,
+        28,
+        140
+      ],
+      "absolute_discriminant": 19600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_167",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        29
+      ],
+      "quadratic_discriminants": [
+        5,
+        29,
+        145
+      ],
+      "absolute_discriminant": 21025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_168",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        33
+      ],
+      "quadratic_discriminants": [
+        5,
+        33,
+        165
+      ],
+      "absolute_discriminant": 27225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_169",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        37
+      ],
+      "quadratic_discriminants": [
+        5,
+        37,
+        185
+      ],
+      "absolute_discriminant": 34225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_170",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        41
+      ],
+      "quadratic_discriminants": [
+        5,
+        41,
+        205
+      ],
+      "absolute_discriminant": 42025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_171",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        11
+      ],
+      "quadratic_discriminants": [
+        5,
+        44,
+        220
+      ],
+      "absolute_discriminant": 48400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_172",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        53
+      ],
+      "quadratic_discriminants": [
+        5,
+        53,
+        265
+      ],
+      "absolute_discriminant": 70225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_173",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        69
+      ],
+      "quadratic_discriminants": [
+        5,
+        69,
+        345
+      ],
+      "absolute_discriminant": 119025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_174",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        77
+      ],
+      "quadratic_discriminants": [
+        5,
+        77,
+        385
+      ],
+      "absolute_discriminant": 148225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_175",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        5,
+        26
+      ],
+      "quadratic_discriminants": [
+        5,
+        104,
+        520
+      ],
+      "absolute_discriminant": 270400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_176",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        3
+      ],
+      "quadratic_discriminants": [
+        8,
+        12,
+        24
+      ],
+      "absolute_discriminant": 2304,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_177",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        13
+      ],
+      "quadratic_discriminants": [
+        8,
+        13,
+        104
+      ],
+      "absolute_discriminant": 10816,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_178",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        17
+      ],
+      "quadratic_discriminants": [
+        8,
+        17,
+        136
+      ],
+      "absolute_discriminant": 18496,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_179",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        21
+      ],
+      "quadratic_discriminants": [
+        8,
+        21,
+        168
+      ],
+      "absolute_discriminant": 28224,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_180",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        7
+      ],
+      "quadratic_discriminants": [
+        8,
+        28,
+        56
+      ],
+      "absolute_discriminant": 12544,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_181",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        29
+      ],
+      "quadratic_discriminants": [
+        8,
+        29,
+        232
+      ],
+      "absolute_discriminant": 53824,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_182",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        37
+      ],
+      "quadratic_discriminants": [
+        8,
+        37,
+        296
+      ],
+      "absolute_discriminant": 87616,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_183",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        11
+      ],
+      "quadratic_discriminants": [
+        8,
+        44,
+        88
+      ],
+      "absolute_discriminant": 30976,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_184",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        57
+      ],
+      "quadratic_discriminants": [
+        8,
+        57,
+        456
+      ],
+      "absolute_discriminant": 207936,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_185",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        15
+      ],
+      "quadratic_discriminants": [
+        8,
+        60,
+        120
+      ],
+      "absolute_discriminant": 57600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_186",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        65
+      ],
+      "quadratic_discriminants": [
+        8,
+        65,
+        520
+      ],
+      "absolute_discriminant": 270400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_187",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        23
+      ],
+      "quadratic_discriminants": [
+        8,
+        92,
+        184
+      ],
+      "absolute_discriminant": 135424,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_188",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        39
+      ],
+      "quadratic_discriminants": [
+        8,
+        156,
+        312
+      ],
+      "absolute_discriminant": 389376,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_189",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        2,
+        43
+      ],
+      "quadratic_discriminants": [
+        8,
+        172,
+        344
+      ],
+      "absolute_discriminant": 473344,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_190",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        13
+      ],
+      "quadratic_discriminants": [
+        12,
+        13,
+        156
+      ],
+      "absolute_discriminant": 24336,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_191",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        17
+      ],
+      "quadratic_discriminants": [
+        12,
+        17,
+        204
+      ],
+      "absolute_discriminant": 41616,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_192",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        7
+      ],
+      "quadratic_discriminants": [
+        12,
+        21,
+        28
+      ],
+      "absolute_discriminant": 7056,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_193",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        11
+      ],
+      "quadratic_discriminants": [
+        12,
+        33,
+        44
+      ],
+      "absolute_discriminant": 17424,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_194",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        10
+      ],
+      "quadratic_discriminants": [
+        12,
+        40,
+        120
+      ],
+      "absolute_discriminant": 57600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_195",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        14
+      ],
+      "quadratic_discriminants": [
+        12,
+        56,
+        168
+      ],
+      "absolute_discriminant": 112896,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_196",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        19
+      ],
+      "quadratic_discriminants": [
+        12,
+        57,
+        76
+      ],
+      "absolute_discriminant": 51984,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_197",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        23
+      ],
+      "quadratic_discriminants": [
+        12,
+        69,
+        92
+      ],
+      "absolute_discriminant": 76176,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_198",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        31
+      ],
+      "quadratic_discriminants": [
+        12,
+        93,
+        124
+      ],
+      "absolute_discriminant": 138384,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_199",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        26
+      ],
+      "quadratic_discriminants": [
+        12,
+        104,
+        312
+      ],
+      "absolute_discriminant": 389376,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_200",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        35
+      ],
+      "quadratic_discriminants": [
+        12,
+        105,
+        140
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_201",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        43
+      ],
+      "quadratic_discriminants": [
+        12,
+        129,
+        172
+      ],
+      "absolute_discriminant": 266256,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_202",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        3,
+        55
+      ],
+      "quadratic_discriminants": [
+        12,
+        165,
+        220
+      ],
+      "absolute_discriminant": 435600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_203",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        13,
+        21
+      ],
+      "quadratic_discriminants": [
+        13,
+        21,
+        273
+      ],
+      "absolute_discriminant": 74529,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_204",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        13
+      ],
+      "quadratic_discriminants": [
+        13,
+        24,
+        312
+      ],
+      "absolute_discriminant": 97344,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_205",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        13
+      ],
+      "quadratic_discriminants": [
+        13,
+        40,
+        520
+      ],
+      "absolute_discriminant": 270400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_206",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        17,
+        41
+      ],
+      "quadratic_discriminants": [
+        17,
+        41,
+        697
+      ],
+      "absolute_discriminant": 485809,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_207",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        14
+      ],
+      "quadratic_discriminants": [
+        21,
+        24,
+        56
+      ],
+      "absolute_discriminant": 28224,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_208",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        29
+      ],
+      "quadratic_discriminants": [
+        21,
+        29,
+        609
+      ],
+      "absolute_discriminant": 370881,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_209",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        33
+      ],
+      "quadratic_discriminants": [
+        21,
+        33,
+        77
+      ],
+      "absolute_discriminant": 53361,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_210",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        57
+      ],
+      "quadratic_discriminants": [
+        21,
+        57,
+        133
+      ],
+      "absolute_discriminant": 159201,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_211",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        21
+      ],
+      "quadratic_discriminants": [
+        21,
+        60,
+        140
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_212",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        69
+      ],
+      "quadratic_discriminants": [
+        21,
+        69,
+        161
+      ],
+      "absolute_discriminant": 233289,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_213",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        93
+      ],
+      "quadratic_discriminants": [
+        21,
+        93,
+        217
+      ],
+      "absolute_discriminant": 423801,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_214",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        165
+      ],
+      "quadratic_discriminants": [
+        21,
+        165,
+        385
+      ],
+      "absolute_discriminant": 1334025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_215",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        21,
+        309
+      ],
+      "quadratic_discriminants": [
+        21,
+        309,
+        721
+      ],
+      "absolute_discriminant": 4678569,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_216",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        7
+      ],
+      "quadratic_discriminants": [
+        24,
+        28,
+        168
+      ],
+      "absolute_discriminant": 112896,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_217",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        22
+      ],
+      "quadratic_discriminants": [
+        24,
+        33,
+        88
+      ],
+      "absolute_discriminant": 69696,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_218",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        10
+      ],
+      "quadratic_discriminants": [
+        24,
+        40,
+        60
+      ],
+      "absolute_discriminant": 57600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_219",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        46
+      ],
+      "quadratic_discriminants": [
+        24,
+        69,
+        184
+      ],
+      "absolute_discriminant": 304704,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_220",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        19
+      ],
+      "quadratic_discriminants": [
+        24,
+        76,
+        456
+      ],
+      "absolute_discriminant": 831744,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_221",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        26
+      ],
+      "quadratic_discriminants": [
+        24,
+        104,
+        156
+      ],
+      "absolute_discriminant": 389376,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_222",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        86
+      ],
+      "quadratic_discriminants": [
+        24,
+        129,
+        344
+      ],
+      "absolute_discriminant": 1065024,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_223",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        6,
+        34
+      ],
+      "quadratic_discriminants": [
+        24,
+        136,
+        204
+      ],
+      "absolute_discriminant": 665856,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_224",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        11
+      ],
+      "quadratic_discriminants": [
+        28,
+        44,
+        77
+      ],
+      "absolute_discriminant": 94864,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_225",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        15
+      ],
+      "quadratic_discriminants": [
+        28,
+        60,
+        105
+      ],
+      "absolute_discriminant": 176400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_226",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        19
+      ],
+      "quadratic_discriminants": [
+        28,
+        76,
+        133
+      ],
+      "absolute_discriminant": 283024,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_227",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        23
+      ],
+      "quadratic_discriminants": [
+        28,
+        92,
+        161
+      ],
+      "absolute_discriminant": 414736,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_228",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        31
+      ],
+      "quadratic_discriminants": [
+        28,
+        124,
+        217
+      ],
+      "absolute_discriminant": 753424,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_229",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        39
+      ],
+      "quadratic_discriminants": [
+        28,
+        156,
+        273
+      ],
+      "absolute_discriminant": 1192464,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_230",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        7,
+        55
+      ],
+      "quadratic_discriminants": [
+        28,
+        220,
+        385
+      ],
+      "absolute_discriminant": 2371600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_231",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        33,
+        57
+      ],
+      "quadratic_discriminants": [
+        33,
+        57,
+        209
+      ],
+      "absolute_discriminant": 393129,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_232",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        33
+      ],
+      "quadratic_discriminants": [
+        33,
+        60,
+        220
+      ],
+      "absolute_discriminant": 435600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_233",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        33,
+        105
+      ],
+      "quadratic_discriminants": [
+        33,
+        105,
+        385
+      ],
+      "absolute_discriminant": 1334025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_234",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        14
+      ],
+      "quadratic_discriminants": [
+        40,
+        56,
+        140
+      ],
+      "absolute_discriminant": 313600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_235",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        26
+      ],
+      "quadratic_discriminants": [
+        40,
+        65,
+        104
+      ],
+      "absolute_discriminant": 270400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_236",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        34
+      ],
+      "quadratic_discriminants": [
+        40,
+        85,
+        136
+      ],
+      "absolute_discriminant": 462400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_237",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        22
+      ],
+      "quadratic_discriminants": [
+        40,
+        88,
+        220
+      ],
+      "absolute_discriminant": 774400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_238",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        42
+      ],
+      "quadratic_discriminants": [
+        40,
+        105,
+        168
+      ],
+      "absolute_discriminant": 705600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_239",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        58
+      ],
+      "quadratic_discriminants": [
+        40,
+        145,
+        232
+      ],
+      "absolute_discriminant": 1345600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_240",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        10,
+        74
+      ],
+      "quadratic_discriminants": [
+        40,
+        185,
+        296
+      ],
+      "absolute_discriminant": 2190400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_241",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        11,
+        15
+      ],
+      "quadratic_discriminants": [
+        44,
+        60,
+        165
+      ],
+      "absolute_discriminant": 435600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_242",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        11,
+        19
+      ],
+      "quadratic_discriminants": [
+        44,
+        76,
+        209
+      ],
+      "absolute_discriminant": 698896,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_243",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        11,
+        35
+      ],
+      "quadratic_discriminants": [
+        44,
+        140,
+        385
+      ],
+      "absolute_discriminant": 2371600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_244",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        14,
+        22
+      ],
+      "quadratic_discriminants": [
+        56,
+        77,
+        88
+      ],
+      "absolute_discriminant": 379456,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_245",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        14,
+        30
+      ],
+      "quadratic_discriminants": [
+        56,
+        105,
+        120
+      ],
+      "absolute_discriminant": 705600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_246",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        14,
+        46
+      ],
+      "quadratic_discriminants": [
+        56,
+        161,
+        184
+      ],
+      "absolute_discriminant": 1658944,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_247",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        14,
+        78
+      ],
+      "quadratic_discriminants": [
+        56,
+        273,
+        312
+      ],
+      "absolute_discriminant": 4769856,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_248",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        39
+      ],
+      "quadratic_discriminants": [
+        60,
+        65,
+        156
+      ],
+      "absolute_discriminant": 608400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_249",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        51
+      ],
+      "quadratic_discriminants": [
+        60,
+        85,
+        204
+      ],
+      "absolute_discriminant": 1040400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_250",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        23
+      ],
+      "quadratic_discriminants": [
+        60,
+        92,
+        345
+      ],
+      "absolute_discriminant": 1904400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_251",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        15,
+        78
+      ],
+      "quadratic_discriminants": [
+        60,
+        312,
+        520
+      ],
+      "absolute_discriminant": 9734400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_252",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        65,
+        105
+      ],
+      "quadratic_discriminants": [
+        65,
+        105,
+        273
+      ],
+      "absolute_discriminant": 1863225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_253",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        30,
+        65
+      ],
+      "quadratic_discriminants": [
+        65,
+        120,
+        312
+      ],
+      "absolute_discriminant": 2433600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_254",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        77,
+        105
+      ],
+      "quadratic_discriminants": [
+        77,
+        105,
+        165
+      ],
+      "absolute_discriminant": 1334025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_255",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        77,
+        133
+      ],
+      "quadratic_discriminants": [
+        77,
+        133,
+        209
+      ],
+      "absolute_discriminant": 2140369,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_256",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        35,
+        55
+      ],
+      "quadratic_discriminants": [
+        77,
+        140,
+        220
+      ],
+      "absolute_discriminant": 2371600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_257",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        85,
+        205
+      ],
+      "quadratic_discriminants": [
+        85,
+        205,
+        697
+      ],
+      "absolute_discriminant": 12145225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_258",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        22,
+        30
+      ],
+      "quadratic_discriminants": [
+        88,
+        120,
+        165
+      ],
+      "absolute_discriminant": 1742400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_259",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        26,
+        42
+      ],
+      "quadratic_discriminants": [
+        104,
+        168,
+        273
+      ],
+      "absolute_discriminant": 4769856,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_260",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        105,
+        145
+      ],
+      "quadratic_discriminants": [
+        105,
+        145,
+        609
+      ],
+      "absolute_discriminant": 9272025,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_261",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        105,
+        161
+      ],
+      "quadratic_discriminants": [
+        105,
+        161,
+        345
+      ],
+      "absolute_discriminant": 5832225,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_262",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        30,
+        35
+      ],
+      "quadratic_discriminants": [
+        120,
+        140,
+        168
+      ],
+      "absolute_discriminant": 2822400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_263",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        30,
+        39
+      ],
+      "quadratic_discriminants": [
+        120,
+        156,
+        520
+      ],
+      "absolute_discriminant": 9734400,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_264",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        30,
+        46
+      ],
+      "quadratic_discriminants": [
+        120,
+        184,
+        345
+      ],
+      "absolute_discriminant": 7617600,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_265",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        42,
+        114
+      ],
+      "quadratic_discriminants": [
+        133,
+        168,
+        456
+      ],
+      "absolute_discriminant": 10188864,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq4_266",
+      "degree": 4,
+      "squareclass_dimension": 2,
+      "squareclass_basis": [
+        42,
+        58
+      ],
+      "quadratic_discriminants": [
+        168,
+        232,
+        609
+      ],
+      "absolute_discriminant": 23736384,
+      "signature": [
+        4,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_001",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        -5,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -52,
+        -40,
+        -20,
+        8,
+        65,
+        520
+      ],
+      "absolute_discriminant": 1169858560000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_002",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        -3,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -52,
+        -24,
+        -3,
+        8,
+        156,
+        312
+      ],
+      "absolute_discriminant": 151613669376,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_003",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -2,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -52,
+        -8,
+        -4,
+        8,
+        13,
+        104
+      ],
+      "absolute_discriminant": 1871773696,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_004",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -6,
+        -26
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -39,
+        -24,
+        -4,
+        24,
+        104,
+        156
+      ],
+      "absolute_discriminant": 151613669376,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_005",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        -3,
+        13
+      ],
+      "quadratic_discriminants": [
+        -104,
+        -39,
+        -8,
+        -3,
+        13,
+        24,
+        312
+      ],
+      "absolute_discriminant": 9475854336,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_006",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -6,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -56,
+        -24,
+        -4,
+        21,
+        24,
+        56
+      ],
+      "absolute_discriminant": 12745506816,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_007",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        -3,
+        7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -56,
+        -8,
+        -3,
+        24,
+        28,
+        168
+      ],
+      "absolute_discriminant": 12745506816,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_008",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -3,
+        -5,
+        7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -35,
+        -20,
+        -3,
+        28,
+        60,
+        105
+      ],
+      "absolute_discriminant": 31116960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_009",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -15,
+        -21
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -35,
+        -15,
+        -4,
+        21,
+        60,
+        140
+      ],
+      "absolute_discriminant": 31116960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_010",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        3,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -24,
+        -8,
+        -7,
+        12,
+        56,
+        168
+      ],
+      "absolute_discriminant": 12745506816,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_011",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        3,
+        -5,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -20,
+        -15,
+        -7,
+        12,
+        105,
+        140
+      ],
+      "absolute_discriminant": 31116960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_012",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -3,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -84,
+        -7,
+        -4,
+        -3,
+        12,
+        21,
+        28
+      ],
+      "absolute_discriminant": 49787136,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_013",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -3,
+        -17
+      ],
+      "quadratic_discriminants": [
+        -68,
+        -51,
+        -4,
+        -3,
+        12,
+        17,
+        204
+      ],
+      "absolute_discriminant": 1731891456,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_014",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -10,
+        -14
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -40,
+        -35,
+        -4,
+        40,
+        56,
+        140
+      ],
+      "absolute_discriminant": 98344960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_015",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        -3,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -24,
+        -7,
+        -3,
+        8,
+        21,
+        168
+      ],
+      "absolute_discriminant": 796594176,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_016",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -2,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -56,
+        -8,
+        -7,
+        -4,
+        8,
+        28,
+        56
+      ],
+      "absolute_discriminant": 157351936,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_017",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        5,
+        -7,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -35,
+        -11,
+        -7,
+        5,
+        77,
+        385
+      ],
+      "absolute_discriminant": 21970650625,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_018",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -5,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -20,
+        -11,
+        -4,
+        5,
+        44,
+        220
+      ],
+      "absolute_discriminant": 2342560000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_019",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -3,
+        5,
+        -11
+      ],
+      "quadratic_discriminants": [
+        -55,
+        -15,
+        -11,
+        -3,
+        5,
+        33,
+        165
+      ],
+      "absolute_discriminant": 741200625,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_020",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        3,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -39,
+        -24,
+        -8,
+        12,
+        104,
+        312
+      ],
+      "absolute_discriminant": 151613669376,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_021",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -3,
+        -13
+      ],
+      "quadratic_discriminants": [
+        -52,
+        -39,
+        -4,
+        -3,
+        12,
+        13,
+        156
+      ],
+      "absolute_discriminant": 592240896,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_022",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        -3,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -24,
+        -20,
+        -3,
+        8,
+        60,
+        120
+      ],
+      "absolute_discriminant": 3317760000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_023",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -6,
+        -10
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -24,
+        -15,
+        -4,
+        24,
+        40,
+        60
+      ],
+      "absolute_discriminant": 3317760000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_024",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -2,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -20,
+        -8,
+        -4,
+        5,
+        8,
+        40
+      ],
+      "absolute_discriminant": 40960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_025",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        -3,
+        5
+      ],
+      "quadratic_discriminants": [
+        -40,
+        -15,
+        -8,
+        -3,
+        5,
+        24,
+        120
+      ],
+      "absolute_discriminant": 207360000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_026",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -5,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -20,
+        -7,
+        -4,
+        5,
+        28,
+        140
+      ],
+      "absolute_discriminant": 384160000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_027",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -3,
+        5,
+        -7
+      ],
+      "quadratic_discriminants": [
+        -35,
+        -15,
+        -7,
+        -3,
+        5,
+        21,
+        105
+      ],
+      "absolute_discriminant": 121550625,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_028",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -2,
+        3,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -20,
+        -15,
+        -8,
+        12,
+        40,
+        120
+      ],
+      "absolute_discriminant": 3317760000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_029",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -2,
+        -3
+      ],
+      "quadratic_discriminants": [
+        -24,
+        -8,
+        -4,
+        -3,
+        8,
+        12,
+        24
+      ],
+      "absolute_discriminant": 5308416,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_030",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        -1,
+        -3,
+        -5
+      ],
+      "quadratic_discriminants": [
+        -20,
+        -15,
+        -4,
+        -3,
+        5,
+        12,
+        60
+      ],
+      "absolute_discriminant": 12960000,
+      "signature": [
+        0,
+        4
+      ]
+    },
+    {
+      "field_id": "mq8_031",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        3,
+        5
+      ],
+      "quadratic_discriminants": [
+        5,
+        8,
+        12,
+        24,
+        40,
+        60,
+        120
+      ],
+      "absolute_discriminant": 3317760000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_032",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        5,
+        13
+      ],
+      "quadratic_discriminants": [
+        5,
+        8,
+        13,
+        40,
+        65,
+        104,
+        520
+      ],
+      "absolute_discriminant": 73116160000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_033",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        3,
+        5,
+        7
+      ],
+      "quadratic_discriminants": [
+        5,
+        12,
+        21,
+        28,
+        60,
+        105,
+        140
+      ],
+      "absolute_discriminant": 31116960000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_034",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        3,
+        5,
+        11
+      ],
+      "quadratic_discriminants": [
+        5,
+        12,
+        33,
+        44,
+        60,
+        165,
+        220
+      ],
+      "absolute_discriminant": 189747360000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_035",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        5,
+        21,
+        33
+      ],
+      "quadratic_discriminants": [
+        5,
+        21,
+        33,
+        77,
+        105,
+        165,
+        385
+      ],
+      "absolute_discriminant": 1779622700625,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_036",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        5,
+        7,
+        11
+      ],
+      "quadratic_discriminants": [
+        5,
+        28,
+        44,
+        77,
+        140,
+        220,
+        385
+      ],
+      "absolute_discriminant": 5624486560000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_037",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        3,
+        13
+      ],
+      "quadratic_discriminants": [
+        8,
+        12,
+        13,
+        24,
+        104,
+        156,
+        312
+      ],
+      "absolute_discriminant": 151613669376,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_038",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        3,
+        7
+      ],
+      "quadratic_discriminants": [
+        8,
+        12,
+        21,
+        24,
+        28,
+        56,
+        168
+      ],
+      "absolute_discriminant": 12745506816,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_039",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        2,
+        15,
+        39
+      ],
+      "quadratic_discriminants": [
+        8,
+        60,
+        65,
+        120,
+        156,
+        312,
+        520
+      ],
+      "absolute_discriminant": 94758543360000,
+      "signature": [
+        8,
+        0
+      ]
+    },
+    {
+      "field_id": "mq8_040",
+      "degree": 8,
+      "squareclass_dimension": 3,
+      "squareclass_basis": [
+        3,
+        10,
+        14
+      ],
+      "quadratic_discriminants": [
+        12,
+        40,
+        56,
+        105,
+        120,
+        140,
+        168
+      ],
+      "absolute_discriminant": 7965941760000,
+      "signature": [
+        8,
+        0
+      ]
+    }
+  ],
+  "source_hashes": {
+    "weng_certify.py": "6b94606954b6d505dbd8c332c2bfc4b017bae9a6fbff93e3f2bd99a27dfb08a9",
+    "quadratic_lfunction.py": "cbd8dc4ff690e414f0af53f335215cdbe2e3280abdb2c647902f8baf9485e057",
+    "quadratic_certify.py": "782a8e68b3b2809775edaa52f6f5fe2c333766fb6a8d05c90c615f21137c4cbf"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "candidate_file_sha256": "ea5e3fa90ea0de85f32f2fdb5579d34876e142954e37a6ea2b4533919584c24a",
+  "precision_bits": 256,
+  "fields": [
+    {
+      "field_id": "mq1_Q",
+      "degree": 1,
+      "squareclass_dimension": 0,
+      "squareclass_basis": [],
+      "quadratic_discriminants": [],
+      "absolute_discriminant": 1,
+      "signature": [
+        1,
+        0
+      ]
+    }
+  ],
+  "source_hashes": {
+    "weng_certify.py": "6b94606954b6d505dbd8c332c2bfc4b017bae9a6fbff93e3f2bd99a27dfb08a9",
+    "quadratic_lfunction.py": "cbd8dc4ff690e414f0af53f335215cdbe2e3280abdb2c647902f8baf9485e057",
+    "quadratic_certify.py": "782a8e68b3b2809775edaa52f6f5fe2c333766fb6a8d05c90c615f21137c4cbf"
+  }
+}

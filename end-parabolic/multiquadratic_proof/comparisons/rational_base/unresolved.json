@@ -1,0 +1,31 @@
+[
+  {
+    "field_id": "mq1_Q",
+    "degree": 1,
+    "quadratic_discriminants": [],
+    "signature": [
+      1,
+      0
+    ],
+    "absolute_discriminant": 1,
+    "ranks": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  }
+]

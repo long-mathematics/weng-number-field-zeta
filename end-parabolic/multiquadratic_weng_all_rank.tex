@@ -1,0 +1,1633 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Res}{\operatorname*{Res}}
+\newcommand{\Nplus}{N_+}
+\setlength{\emergencystretch}{2em}
+% This flag records the successful complete certificate coverage audit.
+\newif\ifCertificatesComplete
+\CertificatesCompletetrue
+\newif\ifMultiCertificatesComplete
+\MultiCertificatesCompletetrue
+\newcommand{\ContourCases}{240}
+\newcommand{\ContourFields}{99}
+\newcommand{\ComparisonCases}{48458}
+\title{The Riemann hypothesis for all-rank end-parabolic\protect\\
+Weng zeta functions over multiquadratic fields}
+\author{Research manuscript prepared for Christopher D. Long}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a computer-assisted argument for the Riemann hypothesis for the
+zero-truncation Weyl-period zeta functions attached to
+$(\mathrm{SL}_n,P_{n-1,1})/K$, for every $n\ge2$ and every
+multiquadratic number field $K$, including $\mathbb Q$. A direct finite
+Blaschke comparison bounds the off-line zeros by the right-half-plane
+zeros of the canonical half. The exact composition formula supplies
+forced polynomial zeros and an integral of a square controlling the
+even-rank center. Positive coefficient comparisons pass through finite
+Galois extensions. Combined with the quadratic discriminant estimates,
+this reduces all degrees to 266 fields of degree four and 40 of degree
+eight: an exhaustive squareclass enumeration leaves no exceptional
+configuration in degree sixteen or above. The new finite remainder has
+23 biquadratic contour cases in ranks three through five; seventeen
+additional contours cover the rational base field. The quadratic inputs,
+their effective tails, and their finite certificates are included, making
+the proof self-contained. The argument assumes no RH for a classical
+Dedekind zeta function or Dirichlet $L$-function.
+\end{abstract}
+
+\paragraph{Verification status and provenance.}
+This is a newly generated research manuscript, developed and internally
+audited by cooperating AI agents under Christopher D. Long's direction.
+It has not been externally refereed or formalized in a proof assistant.
+\ifCertificatesComplete
+Every finite certificate required by the proof has been executed
+successfully, and a coverage audit checks that every required field and
+rank is accounted for. The rigorous arithmetic computations trust
+FLINT/Arb; the initial constants in the rational-field infinite-rank
+bound also have an independent integer/rational certificate.
+\else
+\textbf{Finite verification is pending in this draft.} The analytic
+arguments and discriminant-envelope certificates are complete, but the
+all-quadratic theorem is not asserted as established until the remaining
+finite contour certificates and their coverage audit have succeeded.
+The explicit flag in the source must be changed only after that audit.
+\fi
+
+
+\ifMultiCertificatesComplete
+The new multiquadratic and rational finite certificates and their exact
+coverage audit have also all passed. The complete bounded computation
+contains 56\,680 field/rank pairs, of which 280 use rigorous contour
+counts. Source programs, interval outputs, and internal audit notes are
+supplied with the manuscript.
+\else
+\textbf{Extension verification is pending.} The multiquadratic theorem
+in this draft is conditional on the forty new contour certificates and
+the complete extension coverage audit.
+\fi
+
+\section{Statements and scope}
+
+For a number field $K$, let $\widehat\zeta_K^{\mathrm{SL}_n/P_{n-1,1}}$
+be the zero-truncation ($T=0$) Weyl-period Weng zeta, with the exact residue normalization
+specified in Sections~\ref{quad:normalization} and~\ref{sec:composition}.
+We use the additive coordinate $x=s_{\mathrm{KKS}}+n$, so its functional
+equation is $x\leftrightarrow n-x$. Write the resulting function as
+$Z_{n,K}(x)$. A nonzero constant normalization has no effect on its zeros.
+The arbitrary-number-field Weyl-period definition appears in
+\cite[Section~1.2]{Weng2014}; the Weyl-action convention in the rational
+denominators and the truncation parameter are given explicitly in
+\cite[Definition~1 and Appendix~A.2.6]{Weng2008}. Our defining formula
+below fixes these conventions directly. Historical lattice-integral
+normalizations require a separate comparison: changing the truncation
+can introduce nonconstant discriminant factors, which cannot be
+discarded as a scalar normalization. No identification with every such
+historical convention is asserted here.
+
+
+\begin{theorem}[All multiquadratic fields, all ranks]\label{thm:multiquadratic}
+Let $K/\mathbb Q$ be a finite extension with
+$\operatorname{Gal}(K/\mathbb Q)\simeq(\mathbb Z/2\mathbb Z)^r$
+for some $r\ge0$. For every integer $n\ge2$, every zero of the
+specified end-parabolic group-period zeta $Z_{n,K}(x)$ satisfies
+$\Rea x=n/2$. Equivalently, every zero of $Z_{n,K}(ns)$ lies on
+$\Rea s=1/2$.
+\end{theorem}
+
+Here $r=0$ means $K=\mathbb Q$. Both the field degree $2^r$ and the
+matrix size $n$ are unrestricted. We first establish the quadratic and
+large-rank inputs and then prove the relative inheritance and finite
+squareclass reduction.
+
+\begin{theorem}\label{thm:quadratic}
+Let $K$ be any quadratic number field, real or imaginary. For every
+integer $n\ge2$, every zero of $Z_{n,K}(x)$ satisfies $\Rea x=n/2$.
+Equivalently, every zero of $Z_{n,K}(ns)$ lies on $\Rea s=1/2$.
+\end{theorem}
+
+\begin{theorem}\label{thm:galois}
+Let $K/\mathbb Q$ be a finite Galois extension. For every integer
+$n\ge29$, every zero of $Z_{n,K}(x)$ satisfies $\Rea x=n/2$.
+The same conclusion holds for any number field $K$ for which
+$\zeta_K(s)/\zeta(s)$ is entire.
+\end{theorem}
+
+The group and maximal parabolic remain fixed as a type-$A$ end node.
+These theorems do not assert RH for other parabolics or other root systems.
+The quadratic theorem quantifies over every quadratic field as well as
+every rank. It is not obtained by checking a collection of fields and
+then extrapolating in the discriminant.
+
+The literature establishes functional equations and weak RH in the
+broader group-period setting; Ki--Komori--Suzuki \cite{KKS} also provide
+the precedent of a reflected-half zero allowance. Our analytic lemma
+below supplies that allowance directly over any number field. The
+composition calculation is related to the special-permutation methods
+of Weng--Zagier \cite{WZ}, but is derived here from the defining Weyl
+residue, including its normalization and signs.
+
+The proof separates the two infinite parameters as follows.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Base fields&Rank range&Argument\\\midrule
+All number fields&$n=2$&Shifted completed-factor comparison\\
+All Galois fields&$n\ge29$&Rational-field coefficient majorization\\
+Real quadratic $D\ge4096$&$3\le n\le28$&Monotone discriminant envelope\\
+Imaginary quadratic $|D|\ge2048$&$3\le n\le28$&Monotone discriminant envelope\\
+1873 remaining quadratic fields&$3\le n\le28$&Finite rigorous certificates\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Residue normalization over a number field}\label{quad:normalization}
+
+Let $K$ be a number field of degree $\delta_K$, signature $(r_1,r_2)$,
+and absolute discriminant $\Delta_K$. We use
+\[
+ \Gamma_{\mathbb R}(s)=\pi^{-s/2}\Gamma(s/2),\qquad
+ \Gamma_{\mathbb C}(s)=2(2\pi)^{-s}\Gamma(s),
+\]
+\[
+ \Lambda_K(s)=\Delta_K^{s/2}
+       \Gamma_{\mathbb R}(s)^{r_1}
+       \Gamma_{\mathbb C}(s)^{r_2}\zeta_K(s),\qquad
+ \rho_K=\operatorname*{Res}_{s=1}\Lambda_K(s)>0,
+\]
+and put
+\begin{equation}
+ \lambda_K(s)=\Lambda_K(s)/\rho_K,\qquad
+ X_K(s)=s(s-1)\lambda_K(s).
+ \label{quad:kernel}
+\end{equation}
+Then $\lambda_K(1-s)=\lambda_K(s)$, with residues $1,-1$ at $1,0$.
+The function $X_K$ is entire of order one, real on the real axis,
+satisfies $X_K(1-s)=X_K(s)$, and has all its zeros in
+$0<\operatorname{Re}s<1$.
+
+All Weyl factors $\Lambda_K(u)/\Lambda_K(u+1)$ are unchanged when
+$\Lambda_K$ is replaced by $\lambda_K$. Thus the type-$A$ residue
+calculation uses the same compositions and rational denominators as
+over $\mathbb Q$, with $B_{K,0}(u)=1$ and
+\begin{equation}
+ v_{K,1}=1,\qquad v_{K,j}=\prod_{h=2}^{j}\lambda_K(h),\qquad
+ a^K_{j,d}=v_{K,d}B_{K,j-d}(-d),\qquad
+ B_{K,j}(u)=\sum_{d=1}^{j}\frac{a^K_{j,d}}{u-d}.
+ \label{quad:coefficients}
+\end{equation}
+The corresponding normalizer is
+\[
+ v_{K,n-1}\lambda_K(x)
+ =\rho_K^{-(n-1)}
+   \left(\prod_{h=2}^{n-1}\Lambda_K(h)\right)\Lambda_K(x).
+\]
+The factor $\rho_K^{-(n-1)}$ is a positive constant and does not alter
+the zeros of the group-period zeta function.
+
+For a quadratic field of fundamental discriminant $D$, write
+$q=|D|$, $\chi=\chi_D$, and $a=0$ or $1$ according as $D>0$ or $D<0$.
+The residue normalization has the explicit form
+\begin{equation}
+ \lambda_K(s)=\Lambda_{\mathbb Q}(s)
+ \left(\frac q\pi\right)^{(s-1)/2}
+ \frac{\Gamma((s+a)/2)}{\Gamma((1+a)/2)}
+ \frac{L(s,\chi)}{L(1,\chi)}.
+ \label{quad:explicitkernel}
+\end{equation}
+Indeed, the product of the completed Riemann zeta and completed quadratic
+Dirichlet $L$-function differs from $\Lambda_K$ only by a positive
+constant, which cancels when dividing by the residue at one. The
+quadratic Dirichlet root number is $+1$.
+
+\begin{lemma}[Shifted completed-factor comparison]\label{quad:shift}
+For every number field $K$, integer $b\ge1$, and
+$\operatorname{Re}x\ge(b+1)/2$,
+\begin{equation}
+ \left|\frac{X_K(x-b)}{X_K(x)}\right|\le1.
+ \label{quad:shiftbound}
+\end{equation}
+The denominator is nonzero in this region. The inequality is strict
+when $\operatorname{Re}x>(b+1)/2$. Moreover, as real $t\to+\infty$,
+\begin{equation}
+ \frac{X_K(t-b)}{X_K(t)}
+ =
+ \Delta_K^{-b/2}
+ \left(\frac{t}{2\pi}\right)^{-b\delta_K/2}
+ \bigl(1+O_{K,b}(1/t)\bigr)\longrightarrow0.
+ \label{quad:realasymptotic}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use the centered symmetric Hadamard product of $X_K$. If a zero is
+$\beta+i\gamma$, set $u=\operatorname{Re}x-1/2$, $v=u-b$,
+$e=\beta-1/2$, and $y=\operatorname{Im}x-\gamma$. The difference
+between the paired denominator and numerator squared moduli is
+\[
+ \begin{split}
+ &\bigl((u-e)^2+y^2\bigr)\bigl((u+e)^2+y^2\bigr)
+ -\bigl((v-e)^2+y^2\bigr)\bigl((v+e)^2+y^2\bigr)\\
+ &\hspace{15mm}
+ =(u^2-v^2)(u^2+v^2+2y^2-2e^2).
+ \end{split}
+\]
+The first factor is nonnegative when $u\ge b/2$, and the second is
+positive because $u^2+v^2\ge b^2/2\ge1/2>2e^2$.
+Pair conjugate factors as well and pass to the normally convergent
+product. Real zero pairs and central zeros satisfy the same comparison.
+The functional equation eliminates a linear exponential factor in the
+centered product. This proves \eqref{quad:shiftbound}. Finally,
+\eqref{quad:realasymptotic} follows from Stirling's formula and
+$\zeta_K(t)\to1$.
+\end{proof}
+
+\section{The exact additive composition formula}\label{sec:composition}
+
+Let $\Delta=\{e_i-e_{i+1}:1\le i<n\}$ and let $\Phi^+$ be the
+positive roots of type $A_{n-1}$. The Weyl group is $S_n$, $\rho$ is the
+half-sum of positive roots, and $\varpi_i$ are the fundamental weights.
+Define
+\begin{equation}\label{eq:period}
+ \Omega_{n,K}(\ell)=\sum_{w\in S_n}
+ \prod_{\alpha\in\Delta}
+       \frac1{\langle w\ell-\rho,\alpha^\vee\rangle}
+ \prod_{\substack{\alpha\in\Phi^+\\w\alpha\in\Phi^-}}
+       \frac{\lambda_K(\langle\ell,\alpha^\vee\rangle)}
+            {\lambda_K(\langle\ell,\alpha^\vee\rangle+1)}.
+\end{equation}
+The end-parabolic group-period zeta in this paper is exactly
+\begin{equation}\label{eq:Zdefinition}
+ Z_{n,K}(x)=v_{K,n-1}\lambda_K(x)
+ \Res_{z_1=\cdots=z_{n-2}=0}
+ \Omega_{n,K}\left(\rho+\sum_{i=1}^{n-2}z_i\varpi_i
+                              +(x-n)\varpi_{n-1}\right).
+\end{equation}
+For $n=2$, the residue operation is empty. As explained in
+Section~\ref{quad:normalization}, replacing $\lambda_K$ by the usual
+completed factor in the normalizer changes \eqref{eq:Zdefinition} only
+by the nonzero constant $\rho_K^{n-1}$.
+
+In this section and the next two, fix $K$ and suppress it in $v_j$,
+$a_{j,d}$, $B_j$, and $\lambda$. The coefficient recursion is
+\begin{equation}\label{eq:Brecurrence}
+ B_0(u)=1,\qquad
+ a_{j,d}=v_dB_{j-d}(-d),\qquad
+ B_j(u)=\sum_{d=1}^{j}\frac{a_{j,d}}{u-d},\qquad
+ a_{j,j}=v_j>0.
+\end{equation}
+For an ordered composition $C=(c_1,\ldots,c_r)$ of $j$, put
+\[
+ W(C)=\frac{(-1)^{r-1}\prod_{i=1}^{r}v_{c_i}}
+                  {\prod_{i=1}^{r-1}(c_i+c_{i+1})},\qquad d(C)=c_r.
+\]
+Deleting the last part of a composition shows
+\begin{equation}\label{eq:Bcomposition}
+ B_j(u)=\sum_{C\models j}\frac{W(C)}{u-d(C)}.
+\end{equation}
+
+\begin{proposition}\label{prop:composition}
+For $m=n-1$,
+\begin{equation}\label{eq:additive}
+ Z_{n,K}(x)=\sum_{k=0}^{m}S_{n,k}(x),\qquad
+ S_{n,k}(x)=B_k(k-x)\lambda(x-k)B_{m-k}(x-k-1).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Initially take $\Rea x>n+1$. At the residue point,
+$\ell_i-\ell_j=j-i$ for $i,j<n$ and $\ell_i-\ell_n=x-i$.
+The rational denominator corresponding to $e_r-e_{r+1}$ is
+$\ell_{w^{-1}(r)}-\ell_{w^{-1}(r+1)}-1$.
+Every vanishing rational denominator is then a single coordinate $z_i$.
+An internal zeta pole likewise occurs only in the simple-root factor
+$\lambda(1+z_i)$. Other factors are regular, since their arguments at
+the residue point are positive integers greater than one, or lie far
+to the right. There are thus only coordinate poles, with no ambiguity
+from mixed hyperplanes or the order of residues.
+
+A summand survives exactly when, for every $1\le i\le n-2$,
+\[
+ w(i)>w(i+1)\quad\hbox{or}\quad w(i+1)=w(i)+1.
+\]
+Indeed, its required $z_i$ pole must come from an inverted simple-root
+zeta factor or from a positive simple image with rational denominator
+$z_i$. Consequently the ascending runs of $w(1),\ldots,w(n-1)$ are
+consecutive-value intervals, arranged in decreasing order of their values.
+
+If $w(n)=n-k$, the values above and below it give two ordered
+compositions $C\models k$ and $C'\models m-k$. Read the runs on each
+side from the values farthest from the distinguished value toward those
+nearest to it; the final parts are adjacent in value to that missing
+value. An empty side contributes one. The roots joining position $n$
+to the first $n-1$ positions are inverted exactly for positions
+$1,\ldots,k$, so their ratios telescope to
+\[
+ \prod_{i=1}^{k}\frac{\lambda(x-i)}{\lambda(x-i+1)}
+ =\frac{\lambda(x-k)}{\lambda(x)}.
+\]
+For the roots entirely inside the first $m$ positions, the regularized
+product over all pairs is $1/v_m$, by grouping them by their heights.
+Removing the inversions internal to an ascending run of length $a$
+multiplies this by $v_a$. The residue of each remaining simple-root
+zeta pole is one. Thus the internal factor is
+\[
+ \frac{\prod_{a\in C}v_a\prod_{b\in C'}v_b}{v_m}.
+\]
+At a boundary between runs of lengths $a,b$, the rational denominator
+is $-(a+b)$: the preimage index difference is $-(a+b-1)$ and the
+subtraction of $\rho$ supplies the last $-1$. The two boundaries
+involving the distinguished value give, when present,
+\[
+ k-x-d(C),\qquad x-k-1-d(C').
+\]
+Multiplication by $v_m\lambda(x)$ leaves precisely the $(C,C')$
+summand of \eqref{eq:additive}. Summing proves the formula initially
+in a right half-plane and then by meromorphic continuation.
+\end{proof}
+
+For illustration,
+\[
+ B_1(u)=\frac1{u-1},\qquad
+ B_2(u)=\frac{\lambda(2)}{u-2}-\frac1{2(u-1)},
+\]
+\begin{align*}
+ Z_{2,K}(x)&=\frac{\lambda(x)}{x-2}-\frac{\lambda(x-1)}x,\\
+ Z_{3,K}(x)&=\left(\frac{\lambda(2)}{x-3}-\frac1{2(x-2)}\right)\lambda(x)
+ -\frac{\lambda(x-1)}{x(x-3)}
+ -\left(\frac{\lambda(2)}x-\frac1{2(x-1)}\right)\lambda(x-2).
+\end{align*}
+In particular the middle term at rank three has a minus sign.
+
+\section{The canonical half, forced zeros, and the central square}\label{sec:half}
+
+Set $m=n-1$ and define
+\begin{equation}\label{eq:half}
+ H_{n,K}(x)=\sum_{2k<m}S_{n,k}(x)
+       +\frac12\mathbf1_{2\mid m}S_{n,m/2}(x),\qquad
+ D_n(x)=\prod_{j=0}^{n}(x-j),
+\end{equation}
+\[
+ E_{n,K}(x)=D_n(x)H_{n,K}(x),\qquad
+ F_{n,K}(x)=D_n(x)Z_{n,K}(x).
+\]
+Every summand has only simple poles: those of its left $B$ factor
+are at integers at most $k-1$, those of $\lambda(x-k)$ are at $k,k+1$,
+and those of its right $B$ factor are at integers at least $k+2$.
+These sets are disjoint. Thus $E_{n,K}$ and $F_{n,K}$ are entire.
+Reflection of \eqref{eq:additive} gives
+\begin{equation}\label{eq:reflection}
+ Z_{n,K}(n-x)=Z_{n,K}(x),\qquad
+ F_{n,K}(x)=E_{n,K}(x)+(-1)^{n+1}E_{n,K}(n-x).
+\end{equation}
+
+\begin{lemma}\label{lem:forced}
+$Z_{n,K}$ is holomorphic at every integer $1\le j<n$. Consequently
+$F_{n,K}$ has a zero at each of $1,\ldots,n-1$.
+\end{lemma}
+\begin{proof}
+The sum of residues at $x=j$ of the terms with $k<j$ is
+\begin{equation}\label{eq:residue}
+ R_{j,n}=
+ \sum_{d=1}^{j}a_{j,d}B_{n-j}(1-d)
+ =-\sum_{d=1}^{j}\sum_{e=1}^{n-j}
+                \frac{a_{j,d}a_{n-j,e}}{d+e-1}.
+\end{equation}
+The term $k=j-1$ uses the pole of $\lambda$ at one and gives the
+$d=1$ summand. For $k\le j-2$, take the pole of the right $B$ factor
+and use $v_{d-1}\lambda(d)=v_d$, with $d=j-k$, to obtain the displayed
+$d$ summand. Reflection shows that the terms with $k\ge j$ contribute
+$-R_{n-j,n}$. The double sum is symmetric in the two sides, so the
+residues cancel. Since all candidate poles were simple, the claim follows.
+\end{proof}
+
+\begin{lemma}\label{lem:centralsquare}
+For $n=2r$,
+\begin{equation}\label{eq:centralsquare}
+ E_{2r,K}(r)=(-1)^{r+1}(r!)^2
+   \int_0^1\left(\sum_{d=1}^{r}a_{r,d}t^{d-1}\right)^2dt\ne0.
+\end{equation}
+\end{lemma}
+\begin{proof}
+At even rank the half contains exactly the terms $k<r$. Equation
+\eqref{eq:residue} gives
+\[
+ \Res_{x=r}H_{2r,K}(x)
+ =-\sum_{d,e=1}^{r}\frac{a_{r,d}a_{r,e}}{d+e-1}
+ =-\int_0^1\left(\sum_{d=1}^{r}a_{r,d}t^{d-1}\right)^2dt<0.
+\]
+The polynomial is nonzero because $a_{r,r}=v_r>0$.
+Multiply by $D_{2r}'(r)=(-1)^r(r!)^2$.
+\end{proof}
+
+For later use, clearing each denominator separately gives
+\begin{equation}\label{eq:polynomialhalf}
+ E_{n,K}(x)=\sum_{k=0}^{\lfloor m/2\rfloor}P_{n,k,K}(x)X_K(x-k).
+\end{equation}
+The $k=0$, $b$ contribution to $P_{n,0,K}$ is
+\[
+ a_{m,b}\prod_{\substack{0\le j\le n\\j\notin\{0,1,1+b\}}}(x-j).
+\]
+For $k\ge1$, the $a,b$ contribution to $P_{n,k,K}$ is
+\[
+ -\eta_k a_{k,a}a_{m-k,b}
+ \prod_{\substack{0\le j\le n\\
+ j\notin\{k-a,k,k+1,k+1+b\}}}(x-j),
+ \qquad
+ \eta_k=\begin{cases}1/2,&2k=m,\\1,&2k<m.\end{cases}
+\]
+The excluded indices are distinct. Hence
+\[
+ \deg P_{n,0,K}\le n-2,\qquad
+ [x^{n-2}]P_{n,0,K}=\sum_{b=1}^{m}a_{m,b},\qquad
+ \deg P_{n,k,K}\le n-3\quad(k\ge1).
+\]
+The leading coefficient is proved positive in every comparison branch
+or explicitly checked in every contour branch below.
+
+\section{A direct zero allowance for reflected halves}\label{quad:blaschke}
+
+The next lemma avoids any need to extend a product factorization of a
+Weng half from $\mathbb Q$ to another number field.
+
+\begin{lemma}[Finite Blaschke comparison]\label{quad:reflectionlemma}
+Let $n\ge2$, $c=n/2$, and $0\le h\le\lfloor(n-1)/2\rfloor$.
+Let $X$ be real entire, satisfy $X(1-x)=X(x)$, be nonzero on
+$\operatorname{Re}x\ge1$, and satisfy
+\eqref{quad:shiftbound} and the limiting conclusion of
+\eqref{quad:realasymptotic} for every integer $1\le b\le n-1$.
+Let $P_0,\ldots,P_h$ be real polynomials with
+\[
+ \deg P_0=d,\quad [x^d]P_0=p\ne0,\qquad
+ \deg P_k\le d-1\quad(k\ge1).
+\]
+For $d=0$, the last condition means $P_k=0$ for $k\ge1$.
+Define
+\[
+ E(x)=\sum_{k=0}^{h}P_k(x)X(x-k),\qquad E^\#(x)=E(n-x).
+\]
+Let $N_+(f)$ denote the number of zeros of $f$, with multiplicity, in
+$\operatorname{Re}x>c$. Then $N_+(E)$ is finite and, for every
+$|\omega|=1$,
+\begin{equation}
+ N_+(E+\omega E^\#)\le N_+(E).
+ \label{quad:allowance}
+\end{equation}
+The function on the left is not identically zero. More precisely,
+$N_+(E-\tau E^\#)=N_+(E)$ whenever $|\tau|<1$.
+\end{lemma}
+\begin{proof}
+Uniformly in $\operatorname{Re}x\ge c$, the shifted-factor inequality
+gives
+\begin{equation}
+ \frac{E(x)}{X(x)}
+ =P_0(x)+\sum_{k=1}^{h}P_k(x)\frac{X(x-k)}{X(x)}
+ =p x^d+O(|x|^{d-1}).
+ \label{quad:leading}
+\end{equation}
+If $d=0$ this is exact. Thus $E$ has no zeros in the closed half-plane
+outside a sufficiently large disk.
+
+Using the functional equation of $X$,
+\[
+ \frac{E^\#(x)}{X(x)}
+ =\sum_{k=0}^{h}P_k(n-x)
+       \frac{X(x-(n-k-1))}{X(x)}.
+\]
+Every shift $n-k-1$ lies between $1$ and $n-1$, so its quotient has
+modulus at most one on $\operatorname{Re}x\ge c$. The degree gap and
+\eqref{quad:leading} imply
+\begin{equation}
+ R(x):=\frac{E^\#(x)}{E(x)}
+ \quad\text{satisfies}\quad
+ |R(x)|\le1+O(1/|x|)
+ \label{quad:cap}
+\end{equation}
+uniformly in the closed half-plane outside a sufficiently large disk.
+
+List the zeros of $E$ in the open half-plane as
+$a_1,\ldots,a_N$, with multiplicities, and form
+\[
+ B(x)=\prod_{\nu=1}^{N}
+       \frac{x-a_\nu}{x-(n-\overline{a_\nu})},
+ \qquad Q(x)=B(x)R(x).
+\]
+The poles of $B$ lie strictly to the left of the boundary. We have
+$|B|=1$ on the line, $|B|\le1$ in the right half-plane, and
+$B(x)=1+O(1/|x|)$ uniformly there at infinity. Its zeros cancel every
+pole of $R$, hence $Q$ is holomorphic in the open half-plane.
+
+At a boundary point $x_0=c+it$, reality gives
+$E(n-x_0)=\overline{E(x_0)}$. If $E$ vanishes there, $E^\#$ vanishes
+with the same multiplicity, and their ratio has a removable singularity.
+After these removals, $Q$ extends holomorphically across the boundary
+and has modulus one on it. Equation \eqref{quad:cap}, followed by the
+maximum-modulus principle on expanding right half-disks, proves
+\[
+ |Q(x)|\le1\qquad(\operatorname{Re}x>c).
+\]
+
+Fix $|\tau|<1$. On a sufficiently large right half-disk centered at
+$c$, we have $|B|>|\tau Q|$ on its straight edge, and also on its
+semicircular cap because $B$ tends uniformly to one there. Rouch\'e's
+theorem gives exactly $N$ zeros of $B-\tau Q$. The same argument holds
+for every sufficiently large radius, so this is the count throughout
+the right half-plane. But
+\[
+ B-\tau Q=\frac{B}{E}(E-\tau E^\#),
+\]
+and $B/E$ is holomorphic and nonvanishing in that open half-plane.
+Therefore $N_+(E-\tau E^\#)=N$.
+
+Finally take $\tau=-t\omega$, $0<t<1$, and let $t\uparrow1$. The
+limiting function is not identically zero: along the positive real axis,
+the limiting hypothesis for the shifted quotients and
+\eqref{quad:leading} give $E^\#(t)/E(t)\to0$. Hurwitz's theorem, on
+small disjoint disks about any finite collection of zeros in the open
+half-plane, yields \eqref{quad:allowance}.
+\end{proof}
+
+For the canonical end-parabolic half, the polynomial construction gives
+\[
+ E_{n,K}(x)=
+ \sum_{k=0}^{\lfloor(n-1)/2\rfloor}P_{n,k,K}(x)X_K(x-k),
+ \qquad
+ [x^{n-2}]P_{n,0,K}=\sum_{b=1}^{n-1}a^K_{n-1,b}.
+\]
+Each interior polynomial has degree at most $n-3$. Thus the lemma
+applies whenever the displayed leading coefficient is nonzero.
+Every positive comparison certificate with error less than one proves
+that this coefficient is positive; the contour certificates explicitly
+check the same condition in their exterior-radius calculation.
+Together with the forced internal polynomial zeros, the sufficient
+condition for RH is consequently
+\begin{equation}
+ N_+(E_{n,K})\le\left\lfloor\frac{n-1}{2}\right\rfloor.
+ \label{quad:counttarget}
+\end{equation}
+Equality is then forced by \eqref{quad:allowance}.
+
+\begin{lemma}[Variable even-rank comparison lines]\label{quad:variablelines}
+Let $n=2r\ge4$ and $0<\delta<1$. If the positive comparison errors
+are less than one on both lines $\operatorname{Re}x=r\pm\delta$,
+then $N_+(E_{2r,K})=r-1$, and the half has no zero on
+$\operatorname{Re}x=r$.
+\end{lemma}
+\begin{proof}
+The shifted-factor bounds remain valid on the left line: the largest
+half-shift is $r-1$, whose threshold is $r/2$, whereas
+$r-\delta>r-1\ge r/2$. Also $r-\delta>1$, so $X_K$ is zero-free
+throughout the comparison half-planes. The model
+\[
+ A_{2r,K}(x)=v_{K,2r-1}X_K(x)\prod_{j=2}^{2r-1}(x-j)
+\]
+has respectively $r$ and $r-1$ zeros to the right of the two lines.
+Rouch\'e's theorem gives the same counts for $E_{2r,K}$; its closing
+semicircles are justified by the endpoint limit and degree gap as in
+the fixed-displacement comparison. Thus there is exactly one zero in
+the intervening strip. At the real left endpoint the sign of the
+model, and hence of the half, is $(-1)^r$. The central square identity
+has sign $(-1)^{r+1}$. The unique strip zero therefore belongs to
+$(r-\delta,r)$, proving the assertion.
+\end{proof}
+
+The finite certificates may therefore choose the most effective
+rational $\delta\in(0,1)$ for each even rank and field. The uniform
+analytic tail continues to use $\delta=1/4$ with its previously stated
+explicit constants. Odd-rank finite comparisons use the central line.
+
+\section{A comparison criterion uniform in height}\label{sec:comparison}
+
+Fix the field again, suppress its index in $v,a,B$, and use the model
+\begin{equation}\label{eq:model}
+ A_{n,K}(x)=v_{n-1}X_K(x)\prod_{a=2}^{n-1}(x-a).
+\end{equation}
+For a real $\sigma$ avoiding the relevant integer poles, define
+\[
+ C_\sigma(p,q)=\max\left(1,\frac{|\sigma-p|}{|\sigma-q|}\right).
+\]
+Then $|(x-p)/(x-q)|\le C_\sigma(p,q)$ on $\Rea x=\sigma$.
+Let $T_{j,d}$ be nonnegative upper bounds for $|a_{j,d}|/v_j$, and write
+$r_K(i,j)=v_iv_j/v_{i+j}$. For $m=n-1$, set
+\begingroup\small
+\begin{align}
+ \mathcal E_{n,K}(\sigma;T)={}&
+ \sum_{d<m}T_{m,d}C_\sigma(n,d+1)\nonumber\\
+ &+\sum_{k=1}^{\lfloor m/2\rfloor}
+ \frac{\eta_k r_K(k,m-k)C_\sigma(1,k+1)}{|\sigma-k|}
+ \left(\sum_{a=1}^{k}T_{k,a}C_\sigma(0,k-a)\right)
+ \left(\sum_{b=1}^{m-k}T_{m-k,b}C_\sigma(n,k+1+b)\right).
+ \label{eq:error}
+\end{align}
+\endgroup
+The shorter notation $\mathcal E_n$ below denotes this same expression.
+
+\begin{lemma}\label{lem:error}
+On every line used below,
+\[
+ \left|\frac{E_{n,K}(x)}{A_{n,K}(x)}-1\right|
+ \le\mathcal E_{n,K}(\sigma;T)\qquad(\Rea x=\sigma).
+\]
+The permitted lines are the central line in odd rank $n\ge3$,
+the two lines $n/2\pm\delta$ with $0<\delta<1$ in even rank $n\ge4$,
+and the two lines $n/2\pm1/4$ in odd rank.
+\end{lemma}
+\begin{proof}
+The $k=0$ contribution divided by the model is
+$(x-n)B_m(x-1)/v_m$. Its $d=m$ term is one. The other terms give
+the first line of \eqref{eq:error}. For $k\ge1$, expansion of the two
+$B$ factors bounds the absolute contribution indexed by $a,b$ by
+\[
+ r_K(k,m-k)T_{k,a}T_{m-k,b}
+ \left|\frac{X_K(x-k)}{X_K(x)}\right|
+ \left|\frac{x-n}{x-k-1-b}\right|
+ \left|\frac{x}{x-k+a}\right|
+ \left|\frac{x-1}{x-k-1}\right|\frac1{|x-k|}.
+\]
+Apply Lemma~\ref{quad:shift} and the vertical-line bounds. The shifted
+comparison applies because $k\le(n-1)/2$ and all listed lines satisfy
+$\sigma\ge(k+1)/2$. In the even case $n=2r\ge4$, for instance,
+$r-\delta>r-1\ge r/2\ge(k+1)/2$.
+\end{proof}
+
+\begin{lemma}\label{lem:rouche}
+For odd $n\ge3$, if $\mathcal E_{n,K}(n/2;T)<1$, then
+\[
+ \Nplus(E_{n,K})=b_n:=\left\lfloor\frac{n-1}{2}\right\rfloor,
+\]
+and the leading coefficient of $P_{n,0,K}$ is positive.
+For even $n\ge4$, the same conclusion holds if both comparisons at
+$n/2\pm\delta$ are less than one for any $0<\delta<1$.
+In odd rank it also holds if both comparisons at $n/2\pm1/4$ are less
+than one. In all cases $E_{n,K}$ has no zero on the central line.
+\end{lemma}
+\begin{proof}
+The endpoint part of the error is at least
+$\sum_{d<m}|a_{m,d}|/v_m$. Thus strict comparison proves
+$\sum_d a_{m,d}>0$, the required leading coefficient.
+To apply Rouch\'e in the unbounded half-plane, close the vertical line
+by a large right semicircle. Uniformly on its cap, the endpoint ratio
+tends to $v_m^{-1}\sum_d a_{m,d}$; every interior relative term is
+$O(1/|x|)$ by Lemma~\ref{quad:shift}. The endpoint limit differs from
+one by at most $\sum_{d<m}T_{m,d}<1$. Hence the comparison holds on all
+sufficiently large closing caps.
+
+The zeros of $X_K$ lie to the left of every comparison line. The model
+count is consequently its count of integer polynomial factors. For
+$n=2r+1$, the central line, or either displaced line, leaves exactly
+$r=b_n$ such zeros on the right. The two-line version also excludes all
+zeros in the intervening strip.
+
+For $n=2r$, the lines $r-\delta$ and $r+\delta$ give respectively $r$
+and $r-1$ zeros of $E_{n,K}$ on the right. Exactly one zero therefore
+lies in the strip between them. Since $X_K(x)>0$ for real $x>1$,
+strict comparison at the real point $r-\delta$ gives
+$\operatorname{sgn}E_{2r,K}(r-\delta)=(-1)^r$.
+Equation~\eqref{eq:centralsquare} gives the opposite sign at $r$.
+The intermediate value theorem places the unique strip zero in
+$(r-\delta,r)$. Thus precisely $r-1=b_n$ zeros lie to the right of
+$r$, and none lies on its vertical line.
+\end{proof}
+
+Whenever the leading coefficient is nonzero, Lemma~\ref{quad:reflectionlemma}
+and Lemma~\ref{lem:forced} give the useful implication
+\begin{equation}\label{eq:suffices}
+ \Nplus(E_{n,K})\le b_n\quad\Longrightarrow\quad
+ Z_{n,K}\text{ satisfies RH}.
+\end{equation}
+Indeed, exactly $b_n$ forced integers $1\le j<n$ are to the right of
+$n/2$. They exhaust the reflected-sum allowance. A zero of $Z_{n,K}$
+at a forced integer would add multiplicity and is excluded in the same
+way. Reflection excludes zeros on the left.
+
+\section{Comparison across Galois base fields}\label{quad:galois}
+
+\begin{lemma}\label{quad:thetaincreasing}
+Suppose $K/\mathbb Q$ is Galois, or more generally that
+$\zeta_K(s)/\zeta(s)$ is entire. Then
+\[
+ \Theta_K(s)=\frac{\lambda_K(s)}{\Lambda_{\mathbb Q}(s)}
+\]
+is entire of order at most one, real, symmetric under $s\mapsto1-s$,
+and has all its zeros in $0<\operatorname{Re}s<1$. It satisfies
+$\Theta_K(1)=1$ and is nondecreasing on the real interval $[1,\infty)$.
+\end{lemma}
+\begin{proof}
+Entireness of $\zeta_K/\zeta$ for Galois extensions is the
+Aramata--Brauer theorem; see \cite{Brauer1973}.
+Since $X_K/X_{\mathbb Q}=\Theta_K$, the nontrivial denominator zeros
+are cancelled with multiplicity, and there are no other denominator
+zeros. Thus $\Theta_K$ is entire. Its order is at most one because
+the Nevanlinna characteristic of the quotient is bounded by the sum of
+the characteristics of numerator and reciprocal denominator.
+Reality, symmetry, normalization at one, and the zero strip follow
+from the corresponding properties of the completed zetas.
+
+The centered Hadamard product has no linear exponential factor.
+Taking real logarithmic derivatives for $\sigma\ge1$ gives the
+absolutely convergent sum
+\[
+ \frac{\Theta_K'(\sigma)}{\Theta_K(\sigma)}
+ =\sum_{\rho}
+      \frac{\sigma-\operatorname{Re}\rho}{|\sigma-\rho|^2}\ge0.
+\]
+Here zeros are counted with multiplicity; $\Theta_K$ is positive for
+$\sigma\ge1$. This proves the claim.
+\end{proof}
+
+Write $r_K(i,j)=v_{K,i}v_{K,j}/v_{K,i+j}$. Direct cancellation gives
+\begin{equation}
+ \frac{r_K(i,j)}{r_{\mathbb Q}(i,j)}
+ =
+ \frac{\prod_{h=2}^{i}\Theta_K(h)}
+      {\prod_{h=j+1}^{i+j}\Theta_K(h)}
+ \le1.
+ \label{quad:rcomparison}
+\end{equation}
+For example, pair numerator index $h$ with denominator index $j+h$;
+the factor at $j+1$ remains in the denominator. All comparisons follow
+from Lemma~\ref{quad:thetaincreasing} and $\Theta_K\ge1$.
+
+The positive recurrence
+\[
+ L^K_{j,j}=1,\qquad
+ L^K_{j,d}=r_K(d,j-d)
+       \sum_{b=1}^{j-d}\frac{L^K_{j-d,b}}{d+b}
+\]
+is increasing in its $r$ inputs. Induction therefore proves
+$L^K_{j,d}\le L^{\mathbb Q}_{j,d}$. The positive Rouch\'e error
+expression has the same monotonicity. Hence the rational-field
+positive-majorant certificates of Appendix~\ref{app:rational} for $29\le n\le127$, and the uniform
+analytic bound for $n\ge128$, apply to every such $K$.
+
+\begin{corollary}\label{quad:galoiscor}
+For every Galois number field $K/\mathbb Q$ and every $n\ge29$, the
+end-parabolic group-period zeta $Z_{n,K}$ satisfies RH. The same
+conclusion holds for any number field for which $\zeta_K/\zeta$ is
+entire.
+\end{corollary}
+\begin{proof}
+The transferred comparison bounds give the canonical half-count,
+including the even-rank central sign argument. They also certify the
+nonzero leading coefficient required by Lemma~\ref{quad:reflectionlemma}.
+The forced-zero argument then proves RH.
+\end{proof}
+
+\section{An effective quadratic-discriminant tail}\label{quad:disctail}
+
+Fix quadratic parity $a\in\{0,1\}$ and write $q=|D|$.
+For $j\ge1$, define
+\[
+ G_a(j)=\prod_{h=2}^{j}
+       \frac{\Gamma((h+a)/2)}{\Gamma((1+a)/2)},\qquad G_a(1)=1.
+\]
+If $i\le j$ and $m=i+j$, \eqref{quad:explicitkernel} gives
+\begin{equation}
+ \frac{r_K(i,j)}{r_{\mathbb Q}(i,j)}
+ =
+ L(1,\chi)\left(\frac{\pi}{q}\right)^{ij/2}
+ \frac{G_a(i)G_a(j)}{G_a(m)}
+ \frac{\prod_{h=2}^{i}L(h,\chi)}
+      {\prod_{h=j+1}^{m}L(h,\chi)}.
+ \label{quad:rsplit}
+\end{equation}
+The exponent $-ij/2$ follows by summing $(h-1)/2$ over the three
+products; the powers of $L(1,\chi)$ leave exactly one factor.
+
+For real $h>1$, Euler products give
+\[
+ \frac{\zeta(2h)}{\zeta(h)}\le L(h,\chi)\le\zeta(h).
+\]
+Ramar\'e's explicit bound \cite[Corollary 1, p.~248]{Ramare2001},
+valid for every primitive nonprincipal character, gives
+\begin{equation}
+ 0<L(1,\chi)\le U_a(q):=\frac12\log q
+                        +a\left(\frac52-\log6\right).
+ \label{quad:ramare}
+\end{equation}
+No asymptotic conductor proviso or unproved hypothesis is used.
+
+Set, for $i\le j$,
+\[
+ H(i,j)=
+ \left(\prod_{h=2}^{i}\zeta(h)\right)
+ \left(\prod_{h=j+1}^{i+j}\frac{\zeta(h)}{\zeta(2h)}\right),
+\]
+and extend symmetrically the bound
+\begin{equation}
+ \mathcal R_{a,q}(i,j)=r_{\mathbb Q}(i,j)
+ \min\left\{1,
+ U_a(q)\left(\frac{\pi}{q}\right)^{ij/2}
+ \frac{G_a(i)G_a(j)}{G_a(i+j)}H(i,j)\right\}.
+ \label{quad:renvelope}
+\end{equation}
+Then $r_K(i,j)\le\mathcal R_{a,q}(i,j)$.
+
+The dependence on $q$ is monotone in the required direction. For
+$t=ij/2\ge1/2$,
+\[
+ \frac{d}{dq}\bigl(U_a(q)q^{-t}\bigr)
+ =q^{-t-1}\left(\frac12-tU_a(q)\right)<0
+ \qquad(q\ge8).
+\]
+Indeed, $U_a(q)\ge\frac12\log8>1$. Thus the positive coefficient
+recurrence and all its comparison errors, evaluated at a cutoff $q_0$,
+bound the errors simultaneously for every field with $q\ge q_0$.
+
+\subsection{A rank-three auxiliary comparison}
+
+Put $v=\lambda_K(2)$. The rank-three cleared half is
+\[
+ E_{3,K}(x)=
+ \left(v(x-2)-\frac12(x-3)\right)X_K(x)
+ -\frac12X_K(x-1).
+\]
+On $\operatorname{Re}x=1$, the functional equation and reality give
+$|X_K(x-1)/X_K(x)|=1$. Hence, for
+$A(x)=v(x-2)X_K(x)$,
+\begin{equation}
+ \left|\frac{E_{3,K}(x)}{A(x)}-1\right|
+ \le\frac{3}{2v}.
+ \label{quad:rankthree}
+\end{equation}
+If $3/(2v)<1$, Rouch\'e's theorem, closed by large right semicircles,
+gives exactly one zero of $E_{3,K}$ in $\operatorname{Re}x>1$.
+Thus its count in $\operatorname{Re}x>3/2$ is at most one, which is
+enough for \eqref{quad:counttarget}. This argument uses no information
+about $L(1/2,\chi)$.
+
+The untruncated discriminant bounds in \eqref{quad:renvelope} simplify
+for $(i,j)=(1,1)$ to
+\begin{equation}
+ r_K(1,1)=\frac1{\lambda_K(2)}
+ \le
+ \begin{cases}
+ 90U_0(q)/(\pi^2\sqrt q),&a=0,\\
+ 180U_1(q)/(\pi^3\sqrt q),&a=1.
+ \end{cases}
+ \label{quad:r11}
+\end{equation}
+
+\subsection{Executed envelope certificates}
+
+The program \texttt{quadratic\_discriminant\_tail.py} evaluates
+\eqref{quad:renvelope}, the positive row recurrence, and the exact
+comparison errors with 256-bit Arb balls. It certifies all ranks
+$3,\ldots,28$ for the cutoffs
+\[
+ q_0=4096\quad(a=0),\qquad q_0=2048\quad(a=1).
+\]
+Rank three uses \eqref{quad:rankthree}; odd ranks at least five use the
+critical line; even ranks use $n/2\pm1/4$. Every bound is strictly less
+than one. The largest values are the rank-three bounds,
+$0.88885467415426765\ldots$ and $0.86984215181013487\ldots$,
+respectively. The proof uses the saved ball enclosures, not these
+displayed decimal abbreviations.
+
+Therefore every real quadratic field with $D\ge4096$ and every
+imaginary quadratic field with $|D|\ge2048$ satisfies the required
+half-count in ranks $3,\ldots,28$. Monotonicity in $q$ proves the full
+infinite discriminant ranges from the two finite envelope evaluations.
+Together with Corollary~\ref{quad:galoiscor} and rank two, the remaining
+verification consists of finitely many fundamental discriminants and
+ranks $3,\ldots,28$.
+
+\section{The finite quadratic fields and their certificates}\label{sec:finite}
+
+The finite set consists of fundamental discriminants
+\[
+ \mathscr D=
+ \{D:1<D<4096,\ D\text{ fundamental}\}
+ \ \cup\
+ \{D:-2048<D<0,\ D\text{ fundamental}\}.
+\]
+There are 1247 positive and 626 negative discriminants, hence 1873 fields.
+For each field the required ranks are $3,\ldots,28$, yielding
+$1873\cdot26=48698$ field/rank pairs.
+
+The exact enumeration uses the usual alternatives: $D$ is squarefree
+and $D\equiv1\pmod4$, or $D=4d$ with $d$ squarefree and
+$d\equiv2,3\pmod4$; $D=1$ is excluded. Squarefreeness is checked by
+integer factorization. For the resulting modulus $q=|D|$, the verifier
+constructs the primitive quadratic character and checks that it is
+real, nonprincipal, primitive, of conductor $q$, of order two, and of
+parity $0$ for $D>0$ or $1$ for $D<0$. These properties uniquely select
+$\chi_D$ for a fundamental discriminant.
+
+\subsection{Real comparison certificates}
+
+The residue-normalized values \eqref{quad:explicitkernel} for
+$2\le j\le27$ are enclosed with 256-bit real balls. The value
+$L(1,\chi)$ is computed by the native FLINT routine \cite{FLINT} and certified
+positive. A fast first pass encloses each higher value using
+\[
+ L(j,\chi)=\sum_{m=1}^{128}\frac{\chi(m)}{m^j}+\varepsilon_j,
+ \qquad
+ |\varepsilon_j|\le\frac{128^{1-j}}{j-1}.
+\]
+This is the absolute integral-tail bound; it uses no assumption on
+character cancellation. Any field with unsuccessful first-pass
+comparisons is recomputed with native Arb $L$-values at every integer
+before deciding which contour certificates remain necessary.
+
+The exact signed recurrence \eqref{eq:Brecurrence} supplies $a_{j,d}$,
+and the positive recurrence supplies $L_{j,d}$. The error
+\eqref{eq:error} is first tested with $T=L$. If needed, it is tested
+with $T_{j,d}=|a_{j,d}|/v_j$, so cancellation is retained inside each
+grouped coefficient before absolute values are taken. Rank three uses
+\eqref{quad:rankthree}. Odd ranks at least five use their central line.
+For each even rank the verifier successively tries
+\[
+ \delta\in\left\{\frac14,\frac12,\frac34\right\}
+\]
+and accepts only if both displaced comparisons are strictly below one.
+Lemma~\ref{lem:rouche} covers every one of these choices.
+
+The final comparison pass leaves \ContourCases{} field/rank pairs across
+\ContourFields{} fields for contour verification. The other
+\ComparisonCases{} pairs have successful comparison certificates.
+The largest absolute discriminant among the contour tasks is 313.
+The required contour tasks are distributed as follows.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Rank $n$&Number of field/rank pairs&Required zero count $b_n$\\\midrule
+3&48&1\\
+4&99&1\\
+5&46&2\\
+6&24&2\\
+7&11&3\\
+8&7&3\\
+9&3&4\\
+10&2&4\\\bottomrule
+\end{tabular}
+\end{center}
+There are no remaining contour tasks in ranks $11,\ldots,28$.
+
+\subsection{Rigorous evaluation near the removable point}\label{quad:Leval}
+
+For a primitive nonprincipal quadratic character modulo $q$, put
+$A(t)=\sum_{m\le t}\chi(m)$. Periodicity and zero mean give
+$|A(t)|\le q$. Partial summation therefore yields
+\[
+ L(s,\chi)=s\int_1^\infty A(t)t^{-s-1}\,dt,\qquad
+ |L(s,\chi)|\le\frac{q|s|}{\operatorname{Re}s}
+ \quad(\operatorname{Re}s>0).
+\]
+On $|s-1|=1/2$ this is at most $3q$. If
+$L(1+u,\chi)=\sum_{\nu\ge0}c_\nu u^\nu$, Cauchy's estimate gives
+$|c_\nu|\le3q\,2^\nu$. Thus for $|u|\le r<1/2$,
+\begin{equation}
+ \left|L(1+u,\chi)-\sum_{\nu=0}^{N-1}c_\nu u^\nu\right|
+ \le\frac{3q(2r)^N}{1-2r}.
+ \label{quad:taylorremainder}
+\end{equation}
+The evaluator uses certified Taylor coefficients at the exact point
+one, with $N=64$, whenever the argument ball has $r<1/8$, and adds
+the rigorous remainder \eqref{quad:taylorremainder} to both real and
+imaginary interval radii. Outside this neighborhood it uses native
+FLINT Dirichlet $L$ evaluation. An interval containing one that cannot
+yet use this Taylor enclosure is left uncertified and is subdivided
+by the contour verifier. Consequently no removable-pole problem is
+handled by sampling or by ignoring an indeterminate interval.
+
+\subsection{Exterior bounds and contour counts}
+
+Write $z=x-n/2$ and
+$\widetilde P_{n,k,K}(z)=P_{n,k,K}(z+n/2)$. Then
+\[
+ J_{n,K}(z):=\frac{E_{n,K}(z+n/2)}{X_K(z+n/2)}
+ =\widetilde P_{n,0,K}(z)+
+ \sum_{k\ge1}\widetilde P_{n,k,K}(z)
+       \frac{X_K(z+n/2-k)}{X_K(z+n/2)}.
+\]
+This function is holomorphic on $\Rea z\ge0$ and has exactly the zeros
+of $E_{n,K}$ there. Let $d=n-2$ and
+$c_{n,K}=[z^d]\widetilde P_{n,0,K}$. The verifier certifies
+$c_{n,K}>0$ and chooses a power of two $R$ such that
+\begin{equation}\label{eq:exterior}
+ c_{n,K}R^d>
+ \sum_{j<d}\left(
+ |[z^j]\widetilde P_{n,0,K}|+
+ \sum_{k\ge1}|[z^j]\widetilde P_{n,k,K}|
+ \right)R^j.
+\end{equation}
+The shifted-factor inequality then excludes every zero in
+$\Rea z\ge0$, $|z|\ge R$. Division by the leading power of the radius
+shows that the exclusion persists at every larger radius.
+The polynomials are divided by the positive number $c_{n,K}$ for
+better interval conditioning, which does not change their zeros.
+
+The remaining zeros lie in the rectangle
+$0\le\Rea z\le R$, $|\operatorname{Im}z|\le R$.
+Its boundary is subdivided adaptively. For each segment, the verifier
+forms the exact axis-aligned real/imaginary box between its endpoints
+and encloses the image of the entire box by complex ball arithmetic.
+It accepts the segment only if this image box excludes zero and the
+argument of the endpoint ratio is enclosed in $(-3\pi/4,3\pi/4)$.
+Otherwise it bisects the segment; failure to certify a segment or
+stagnation of a midpoint makes the program fail.
+
+A convex image rectangle excluding zero lies in an open half-plane.
+The continuous argument increment of the image path therefore agrees
+with the principal argument of its endpoint ratio. Summing these
+interval increments gives a rigorous argument-principle count, without
+assuming that samples control what happens between them.
+
+Conjugation symmetry permits a shorter computation. The verifier uses
+the upper outer boundary
+\[
+ R\longrightarrow R+iR\longrightarrow iR\longrightarrow0.
+\]
+The lower boundary is its reversed complex conjugate. Since $J_{n,K}$
+is real, both contribute the same argument increment, so the full
+winding number is the upper increment divided by $\pi$. The summed
+ball must contain a unique integer, and that integer is required to
+be $b_n=\lfloor(n-1)/2\rfloor$. The boundary image enclosures also
+certify the absence of zeros on the central line in this rectangle;
+\eqref{eq:exterior} handles the remaining part of the line.
+
+\subsection{Stable evaluation of the shifted quotient}
+
+The contour code evaluates the shifted quotient through gamma ratios,
+rather than through two separately large completed factors. Set
+$\mathcal Z(s)=(s-1)\zeta(s)$, continued at one. For $s=x-k$,
+\begin{equation}\label{eq:quotientevaluation}
+ \frac{X_K(s)}{X_K(x)}
+ =\left(\frac{\sqrt q}{2^a\pi}\right)^{-k}
+  \frac{\mathcal Z(s)L(s,\chi)}{\mathcal Z(x)L(x,\chi)}
+ \begin{cases}
+ \displaystyle\frac{s}{x}\,(s/2)_{k/2}^{-2},&a=0,\\[2mm]
+ \displaystyle(s+1)_k^{-1},&a=1.
+ \end{cases}
+\end{equation}
+Here $(u)_v=\Gamma(u+v)/\Gamma(u)$. Formula
+\eqref{eq:quotientevaluation} follows directly from
+\eqref{quad:explicitkernel}, using the gamma duplication formula in the
+imaginary quadratic case. Every gamma argument used has positive real
+part. The denominator lies in the zero-free region $\Rea x>1$.
+If an interval evaluation cannot certify a nonzero denominator, its
+segment is subdivided.
+
+At one, the Riemann zeta contribution is evaluated by
+\[
+ \mathcal Z(s)=1+(s-1)\zeta_{\mathrm{def}}(s),\qquad
+ \zeta_{\mathrm{def}}(s)=\zeta(s)-\frac1{s-1},
+\]
+using FLINT's deflated routine. The Dirichlet factor is handled by the
+Taylor enclosure in Section~\ref{quad:Leval}. These formulas remove
+apparent singularities before interval evaluation.
+
+\begin{proposition}[Finite certificate assertion]\label{prop:finite}
+For every $D\in\mathscr D$ and every $3\le n\le28$, the canonical
+half has positive leading coefficient and
+$\Nplus(E_{n,K})\le b_n$.
+\end{proposition}
+\begin{proof}
+\ifCertificatesComplete
+All \ComparisonCases{} accepted comparison pairs satisfy the strict
+inequalities required by Lemma~\ref{lem:rouche} or
+\eqref{quad:rankthree}. All \ContourCases{} remaining pairs have
+successful exterior and contour certificates, with the required integer
+winding count. The coverage audit checks the exact list $\mathscr D$,
+all 26 ranks for every field, uniqueness of certificate keys, and that
+no failed comparison pair lacks a successful contour certificate.
+The complete interval outputs and the audit result accompany the
+manuscript. Each certificate proves the stated count and leading
+coefficient condition by the preceding arguments.
+\else
+\textbf{This is the pending finite assertion.} The comparison pass and
+its list of \ContourCases{} contour tasks are recorded, but this
+proposition is not yet asserted as verified. It becomes established
+only when all required contour outputs have succeeded and the complete
+coverage audit has passed. No numerical samples or incomplete task list
+can substitute for that check.
+\fi
+\end{proof}
+
+\section{Quadratic completion and inherited inputs}
+
+In rank two, $E_{2,K}(x)=X_K(x)$ and
+$F_{2,K}(x)=X_K(x)-X_K(x-1)$. Lemma~\ref{quad:shift} excludes zeros
+of $F_{2,K}$ in $\Rea x>1$; reflection excludes zeros in $\Rea x<1$.
+This proves rank-two RH over every number field.
+
+For every Galois field, the monotonicity in
+Section~\ref{quad:galois}, the comparison criterion, and the complete
+rational-field majorant proof in Appendix~\ref{app:rational} give
+RH for all $n\ge29$. This proves Theorem~\ref{thm:galois}.
+For quadratic fields in ranks $3,\ldots,28$, the discriminant envelope
+settles all real $D\ge4096$ and imaginary $|D|\ge2048$.
+\ifCertificatesComplete
+Proposition~\ref{prop:finite} settles every remaining field/rank pair.
+The leading coefficient is positive in every branch, so the direct
+Blaschke comparison applies throughout. The forced zeros exhaust its
+allowance by \eqref{eq:suffices}, proving
+Theorem~\ref{thm:quadratic}.\hfill$\square$
+\else
+Theorem~\ref{thm:quadratic} is consequently reduced to the finite
+certificate assertion in Proposition~\ref{prop:finite}. Completion of
+that assertion remains pending under the verification flag of this draft.
+\fi
+
+\paragraph{Reproduction.}
+The supplied archive contains the source programs and complete outputs.
+It uses Python 3.11 or later and \texttt{python-flint==0.9.0}; the rational
+base certificate uses only Python's standard library. The recorded run
+used Python 3.12.16 and FLINT 3.6.0. To regenerate every numerical
+certificate and the complete coverage check, run
+\begin{quote}\ttfamily
+python verify\_quadratic.py --workers 4
+\end{quote}
+The same driver with \texttt{--audit-saved} checks the supplied enclosures
+and their exact coverage without regenerating the computations. The
+archive's README identifies all programs and data files. The saved
+comparison bounds use outward upper endpoints so that serialization
+preserves every strict inequality accepted by the verifier. Run without
+Python's optimization flag, because assertions are part of the
+certificates. The symbolic proof, effective infinite tails, interval
+bounds, and exact winding assertions are all necessary components;
+floating-point root approximations are not used as proof inputs.
+
+\paragraph{What the results assert.}
+The conclusion is the location of every zero of the specified
+end-parabolic group-period zeta. No statement about simplicity of all
+critical-line zeros is needed or asserted. The bounds do not assume the
+Riemann hypothesis for a Dedekind zeta or for a Dirichlet $L$-function.
+The Galois theorem provides a uniform rank threshold independent of
+the field degree and discriminant; the remaining quadratic argument
+also controls every smaller rank uniformly outside explicit finite
+ranges of discriminants.
+
+\section{Inheritance through Galois extensions}\label{sec:relative}
+
+The comparison with $\mathbb Q$ has a relative form. This is the step
+that controls the unbounded degrees of the multiquadratic family.
+
+\begin{lemma}[Relative positive comparison]\label{lem:relative}
+Let $K/F$ be a finite Galois extension of number fields. Then
+\[
+ \Theta_{K/F}(s)=\frac{\lambda_K(s)}{\lambda_F(s)}
+\]
+is entire of order at most one, real, symmetric under $s\mapsto1-s$,
+and has all its zeros in $0<\Rea s<1$. It satisfies
+\[
+ \Theta_{K/F}(1)=1,\qquad
+ \Theta_{K/F}(\sigma)\ge1,\quad
+ \Theta_{K/F}'(\sigma)\ge0\quad(\sigma\ge1).
+\]
+Consequently $r_K(i,j)\le r_F(i,j)$ for all positive integers $i,j$.
+The positive coefficient majorants and their Rouch\'e errors over $K$
+are at most the corresponding ones over $F$. A successful rank-three
+auxiliary comparison over $F$ also transfers to $K$.
+\end{lemma}
+\begin{proof}
+The Aramata--Brauer theorem gives entireness of $\zeta_K/\zeta_F$.
+The proof of Lemma~\ref{quad:thetaincreasing} applies with $F$ in place
+of $\mathbb Q$: $\Theta_{K/F}=X_K/X_F$, all denominator zeros cancel,
+and the characteristic bound gives order at most one. The centered
+Hadamard product gives
+\[
+ \frac{\Theta_{K/F}'(\sigma)}{\Theta_{K/F}(\sigma)}
+ =\sum_\rho\frac{\sigma-\Rea\rho}{|\sigma-\rho|^2}\ge0.
+\]
+The real sum converges absolutely and all its terms are positive.
+Normalization at one then gives the stated real-axis inequalities.
+Direct cancellation yields
+\[
+ \frac{r_K(i,j)}{r_F(i,j)}=
+ \frac{\prod_{h=2}^{i}\Theta_{K/F}(h)}
+      {\prod_{h=j+1}^{i+j}\Theta_{K/F}(h)}\le1.
+\]
+Pair index $h$ with $j+h$ and retain the additional denominator at
+$j+1$. The positive recurrence~\eqref{eq:Lpositive} is increasing in
+the split ratios, so induction gives $L^K_{j,d}\le L^F_{j,d}$.
+Every coefficient of the error expression~\eqref{eq:error} is
+nonnegative. Finally $\lambda_K(2)\ge\lambda_F(2)$ transfers
+$3/(2\lambda_F(2))<1$.
+\end{proof}
+
+Only positive comparisons are inherited by this lemma. A grouped
+signed-coefficient comparison or a contour count over a subfield does
+not itself provide a corresponding certificate over its extension.
+
+\section{An exact reduction to degrees four and eight}\label{sec:mqreduction}
+
+For a multiquadratic field $K$, let $\mathcal D(K)$ denote the
+fundamental discriminants of all its quadratic subfields. The
+abelian character factorization, including the conductor-discriminant
+formula, gives
+\begin{equation}\label{eq:mqfactor}
+ \zeta_K(s)=\zeta(s)\prod_{D\in\mathcal D(K)}L(s,\chi_D),\qquad
+ \frac{\lambda_K(s)}{\Lambda_{\mathbb Q}(s)}
+ =\prod_{D\in\mathcal D(K)}
+       \frac{\lambda_{\mathbb Q(\sqrt D)}(s)}{\Lambda_{\mathbb Q}(s)}.
+\end{equation}
+For the character factorization see, for example,
+\cite[Theorem~19.15]{Sutherland2021}. The completion identity follows
+by matching the conductor factors and the real and complex gamma
+factors, and dividing by the residues at one. Empty products give
+$K=\mathbb Q$. In particular, no power of $\Lambda_{\mathbb Q}$ is
+introduced as an additional factor of the Weng zeta itself.
+
+Let $\mathscr B$ consist of those quadratic discriminants in the finite
+set $\mathscr D$ for which the recorded certificate does not use a
+passing positive comparison at every $4\le n\le28$ and a passing
+rank-three auxiliary comparison at $n=3$. The exact extraction gives
+\[
+ |\mathscr B|=138,\qquad \max_{D\in\mathscr B}|D|=721.
+\]
+The other 1735 fields in $\mathscr D$ have the required transferable
+certificates. Their 67\,665 recorded upper endpoints are all strictly
+below one. Outside $\mathscr D$, the positive discriminant envelopes
+already supply the transferable bounds. The quadratic theorem itself
+is established for every member of $\mathscr B$ by the preceding
+grouped comparisons or contour certificates as necessary.
+
+Write a squareclass by its signed squarefree integer representative.
+For a fundamental discriminant $D$, this representative is $D$ if
+$D\equiv1\pmod4$ and $D/4$ otherwise. Multiplication is the exact rule
+\[
+ a*b=\frac{ab}{\gcd(|a|,|b|)^2}.
+\]
+Let $S$ be the 138 squareclasses corresponding to $\mathscr B$.
+A multiquadratic field $K$ corresponds to a finite subspace
+$V\subset\mathbb Q^\times/\mathbb Q^{\times2}$, and its quadratic
+subfields correspond to $V\setminus\{1\}$. If one of them is outside
+$\mathscr B$, Lemma~\ref{lem:relative} supplies every low-rank
+positive comparison over $K$. Thus fresh work is needed only when
+$V\setminus\{1\}\subset S$.
+
+\begin{proposition}[Finite squareclass enumeration]\label{prop:mqspaces}
+The numbers of squareclass spaces $V$ with
+$V\setminus\{1\}\subset S$ are respectively
+\[
+ 138,\quad266,\quad40,\quad0
+\]
+in dimensions one, two, three, and four. There are none in any larger
+dimension.
+\end{proposition}
+\begin{proof}
+The attached integer program starts with $\{1\}$ and constructs every
+extension $U\cup aU$ with $a\in S\setminus U$, retaining it exactly
+when $aU\subset S$. It deduplicates the resulting sets at each step.
+Every subspace of the next dimension is obtained in this way, since it
+contains a codimension-one subspace. The complete lists have the stated
+sizes. An independent enumeration, beginning with pairs of classes,
+gives exactly the same sets, not merely the same counts. Any larger
+subspace would contain a dimension-four subspace, proving the final
+assertion. The source archive digest, the extracted set $\mathscr B$,
+and all enumerated spaces accompany the verifier.
+\end{proof}
+
+Consequently every multiquadratic field of degree at least sixteen
+inherits the required comparisons from a quadratic subfield. The only
+new possible exceptions are 266 biquadratic fields and 40 degree-eight
+fields. This is an exhaustive reduction of unbounded degree, not a
+bounded-discriminant sample.
+
+\section{The multiquadratic finite certificates}\label{sec:mqcertificates}
+
+For each of these 306 fields, the program first checks the exact
+squareclass closure of its complete list $\mathcal D(K)$, reconstructs
+a basis, and checks its degree and signature. The field discriminant
+and ordinary zeta residue are
+\[
+ \Delta_K=\prod_{D\in\mathcal D(K)}|D|,\qquad
+ \kappa_K=\prod_{D\in\mathcal D(K)}L(1,\chi_D).
+\]
+The finite real computation evaluates~\eqref{eq:mqfactor} at integers
+$2\le j\le27$ using 256-bit Arb balls. Each value is independently
+checked for overlap with the direct formula using
+$\Delta_K$, the signature, and $\kappa_K$. The proved product formula
+defines the enclosure used by the coefficient recurrence; the overlap
+check supplies an additional implementation consistency check.
+
+The 7956 field/rank pairs divide as follows:
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Method&Pairs\\\midrule
+Rank-three auxiliary comparison&297\\
+Positive coefficient comparison&7627\\
+Grouped coefficient comparison&9\\
+Contour count required&23\\\bottomrule
+\end{tabular}
+\end{center}
+All forty degree-eight fields pass their comparisons. The remaining
+23 pairs involve the following eleven biquadratic fields. A field is
+identified by its three quadratic-subfield discriminants, avoiding any
+ambiguity between fields of the same absolute discriminant.
+\begin{center}
+\begin{tabular}{rrl}
+\toprule
+$\mathcal D(K)$&$\Delta_K$&Ranks requiring contours\\\midrule
+$\{-24,-3,8\}$&576&3,4\\
+$\{-20,-4,5\}$&400&3,4\\
+$\{-15,-3,5\}$&225&3,4,5\\
+$\{-11,-3,33\}$&1089&4\\
+$\{-8,-4,8\}$&256&3,4,5\\
+$\{-8,-3,24\}$&576&3,4\\
+$\{-7,-4,28\}$&784&3,4\\
+$\{-7,-3,21\}$&441&3,4\\
+$\{-4,-3,12\}$&144&3,4,5\\
+$\{5,8,40\}$&1600&3,4\\
+$\{8,12,24\}$&2304&4\\\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{A degree-independent shifted-quotient evaluator}
+
+Put $d=[K:\mathbb Q]$, let $(r_1,r_2)$ be the signature, and set
+\[
+ A_K=\frac{\sqrt{\Delta_K}}{2^{r_2}\pi^{d/2}},\qquad
+ L_K^*(s)=\prod_{D\in\mathcal D(K)}L(s,\chi_D),\qquad
+ \mathcal Z(s)=(s-1)\zeta(s).
+\]
+Every multiquadratic field is totally real or totally imaginary.
+For $s=x-k$, the exact shifted quotient is
+\begin{equation}\label{eq:mqshift}
+ \frac{X_K(s)}{X_K(x)}
+ =A_K^{-k}\frac{\mathcal Z(s)L_K^*(s)}{\mathcal Z(x)L_K^*(x)}
+ \begin{cases}
+ \displaystyle\frac{s}{x}(s/2)_{k/2}^{-d},&r_2=0,\\[2mm]
+ \displaystyle(s+1)_k^{-1}(s)_k^{-(r_2-1)},&r_1=0.
+ \end{cases}
+\end{equation}
+This follows by cancelling the gamma factors in
+$X_K(s)/X_K(x)$. In the complex case, one gamma quotient cancels the
+factor $s/x$. In the rational case $d=1$, the exponent $d/2$ in $A_K$
+is exactly $1/2$. Every gamma argument used on these contours has
+positive real part.
+
+The exterior radius~\eqref{eq:exterior} is unchanged: it uses the
+general shifted-factor inequality and polynomial coefficients, not a
+quadratic-specific asymptotic. The continuous boundary enclosures,
+deflated Riemann zeta evaluation, quadratic-character Taylor bounds,
+and rigorous argument increments are those already proved in the
+quadratic section, with the product $L_K^*$ in place of one factor.
+The verifier accepts a contour only when the winding interval contains
+the unique integer $b_n=\lfloor(n-1)/2\rfloor$ and the leading
+coefficient is certified positive.
+
+\subsection{The rational base field and complete coverage}
+
+To include the empty multiquadratic extension, the same verifier also
+treats $K=\mathbb Q$ with $\mathcal D(K)=\varnothing$. Its comparisons
+pass in ranks 20 through 28, using grouped coefficients; ranks 3 through
+19 require seventeen contour certificates. Rank two was proved
+analytically, and ranks at least 29 are covered by the Galois theorem.
+
+\ifMultiCertificatesComplete
+All 23 new biquadratic contours and all seventeen rational contours
+have passed. The complete coverage verifier checks every field and
+rank, the exact candidate lists, all strict recorded comparison bounds,
+positive leading coefficients, and a unique certified winding integer
+for every failed comparison. There are no omitted or duplicated keys.
+Together with the quadratic finite calculation, the bounded part of
+the proof comprises 2180 fields and 56\,680 field/rank pairs:
+56\,400 comparison certificates and 280 contour certificates.
+\else
+\textbf{The remaining contour verification is pending in this draft.}
+The multiquadratic theorem is not asserted as established until all
+forty new contour counts and the full coverage audit have passed.
+\fi
+
+\begin{proof}[Proof of Theorem~\ref{thm:multiquadratic}]
+Rank two follows from the shifted-factor comparison over every number
+field. Ranks $n\ge29$ follow from Theorem~\ref{thm:galois}.
+For $3\le n\le28$, Theorem~\ref{thm:quadratic} treats degree two.
+If a higher-degree multiquadratic field has a quadratic subfield
+outside $\mathscr B$, the relative positive comparison supplies the
+required half-plane count. Proposition~\ref{prop:mqspaces} leaves
+exactly the 306 fields treated in this section. The rational field is
+handled by its separate 26-rank certificate set.
+\ifMultiCertificatesComplete
+Every remaining case has the certified bound $\Nplus(E_{n,K})\le b_n$
+and nonzero leading coefficient. The finite Blaschke comparison bounds
+the zeros of $F_{n,K}$ strictly to the right of the center by $b_n$.
+Its forced zeros already exhaust that allowance, with multiplicity,
+so $Z_{n,K}$ has no zero there. Reflection excludes the left half-plane.
+This proves the theorem for every degree and every rank.
+\else
+Completion is conditional on the pending finite verification just
+identified. No claim of a completed all-degree theorem is made by this
+version of the manuscript.
+\fi
+\end{proof}
+
+\paragraph{Reproduction of the extension.}
+The extension archive retains the quadratic source and outputs,
+the exact squareclass enumeration, the multiquadratic comparison and
+contour programs, and independent audit notes. The command
+\texttt{python verify\_multiquadratic.py --audit-saved}
+checks the supplied enclosures and complete coverage; omitting that
+option regenerates the new comparisons and contours and reruns the
+inherited tail certificates. The quadratic driver separately
+regenerates the earlier 1873-field calculation. All drivers reject
+Python's optimization mode, because assertions are part of the checks.
+
+\appendix
+\section{The complete rational-field positive-majorant bound}\label{app:rational}
+
+This appendix supplies the rank threshold used in
+Theorem~\ref{thm:galois}. It is independent of the finite quadratic-field
+verification. Here $K=\mathbb Q$, so
+$\lambda(s)=\Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s)$ and
+$v_j=\prod_{h=2}^{j}\Lambda(h)$. Write $r(i,j)=v_iv_j/v_{i+j}$.
+Define the positive majorants
+\begin{equation}\label{eq:Lpositive}
+ L_{j,j}=1,\qquad
+ L_{j,d}=r(d,j-d)\sum_{b=1}^{j-d}\frac{L_{j-d,b}}{d+b}
+ \quad(d<j),\qquad M_j=\sum_{d=1}^{j}L_{j,d}.
+\end{equation}
+The coefficient recurrence and the triangle inequality show inductively
+that $|a_{j,d}|/v_j\le L_{j,d}$.
+
+\begin{lemma}\label{lem:massbound}
+For $C=2^{37}$, one has
+\[
+ M_j\le C\quad(j\ge1),\qquad
+ M_j-1\le\frac{C(j-1)}{\Lambda(j)}\quad(j\ge32).
+\]
+\end{lemma}
+\begin{proof}
+The integer/rational certificate described below proves $M_j<C$ for
+$1\le j\le31$. For the induction, $\Lambda(s)$ is log-convex on the
+real interval $s>1$: $\log\Gamma(s/2)$ and $\log\zeta(s)$ are convex,
+and the remaining term is linear. The inequalities
+\[
+ \Lambda(16)>7!(7/22)^8>11/21>\Lambda(2)
+\]
+show that $\Lambda$ is increasing from 16 onward and that the right
+endpoint is the larger one on every interval $[2,u]$ with $u\ge16$.
+If $j\ge32$ and $1\le d<\lfloor j/2\rfloor$, then
+\[
+ \frac{r(d+1,j-d-1)}{r(d,j-d)}
+ =\frac{\Lambda(d+1)}{\Lambda(j-d)}\le1.
+\]
+Symmetry consequently gives
+\begin{equation}\label{eq:rsplitQ}
+ r(d,j-d)\le\frac1{\Lambda(j)}\qquad(1\le d<j,\ j\ge32).
+\end{equation}
+Log-convexity of $\Gamma$ gives
+\[
+ \frac{\Gamma((j+1)/2)}{\Gamma(j/2)}\ge\sqrt{(j-1)/2}.
+\]
+The elementary Dirichlet-series tail bound gives
+$\zeta(j)<67/64$ for $j\ge32$. Together with $\pi<22/7$ this implies
+\begin{equation}\label{eq:LambdaGrowth}
+ \frac{\Lambda(j+1)}{\Lambda(j)}
+ >\frac{64}{67}\sqrt{\frac{217}{44}}>2\qquad(j\ge32).
+\end{equation}
+Also $\Lambda(32)>15!(7/22)^{16}>64$. Hence
+$j/\Lambda(j)<1/2$ for every $j\ge32$. Equations
+\eqref{eq:Lpositive} and \eqref{eq:rsplitQ}, with the induction
+hypothesis, yield
+\[
+ M_j\le1+\frac C{\Lambda(j)}\sum_{d=1}^{j-1}\frac1{d+1}
+ \le1+\frac{Cj}{\Lambda(j)}<1+C/2\le C.
+\]
+Using the coarser sum bound $j-1$ gives the second claimed estimate.
+\end{proof}
+
+On $\sigma_\pm=n/2\pm1/4$, every $C_\sigma(p,q)$ occurring in
+\eqref{eq:error} is at most $2n+1$, since its integer arguments lie
+between zero and $n$ and its denominator is at least $1/4$.
+Moreover $1/|\sigma-k|\le4$. For $n-1\ge32$, the positive error
+therefore satisfies
+\begin{equation}\label{eq:Qtailerror}
+ \mathcal E_{n,\mathbb Q}(\sigma_\pm;L)
+ \le\frac{\mathcal B(n)}{\Lambda(n-1)},\qquad
+ \mathcal B(n)=(n-1)\bigl((2n+1)C+2(2n+1)^3C^2\bigr).
+\end{equation}
+For the endpoint use Lemma~\ref{lem:massbound}. For each interior term
+use \eqref{eq:rsplitQ}, the two row bounds $M_k,M_{n-1-k}\le C$,
+and the three $C_\sigma$ factors. There are at most $(n-1)/2$
+interior indices; this and the factor four explain the coefficient two.
+
+The rational certificate proves
+\begin{equation}\label{eq:Q128}
+ \frac{\mathcal B(128)}{\Lambda(127)}<10^{-22},\qquad
+ \Lambda(127)>
+ \frac{126!}{4^{63}63!}\left(\frac7{22}\right)^{63}.
+\end{equation}
+Furthermore
+\[
+ \frac{\mathcal B(n+1)}{\mathcal B(n)}
+ \le\frac n{n-1}\left(\frac{2n+3}{2n+1}\right)^3<2
+ \qquad(n\ge128),
+\]
+whereas the denominator in \eqref{eq:Qtailerror} grows by more than two
+by \eqref{eq:LambdaGrowth}. Thus the two comparison errors are below
+one for every $n\ge128$.
+
+\subsection{Exact-rational verification of the initial constants}
+
+The program \path{weng_tail_rational_certificate.py} uses 160-bit
+outward dyadic intervals, implemented with Python integers and
+fractions. It encloses $\pi$ by Machin's formula
+\[
+ \pi=16\arctan(1/5)-4\arctan(1/239),
+\]
+using 40 terms of each alternating series and its next-term bound.
+For $j\ge3$, it uses
+\[
+ \sum_{a=1}^{64}a^{-j}<\zeta(j)
+ <\sum_{a=1}^{64}a^{-j}+\frac{64^{1-j}}{j-1},
+\]
+and exact factorial formulas for $\Gamma(j/2)$; it uses
+$\Lambda(2)=\pi/6$ directly. Every interval operation is rounded
+outward. The positive recurrence certifies
+\[
+ M_j<2^{37}\quad(1\le j\le31),\qquad
+ M_{16}<68\,380\,320\,434.
+\]
+The latter is the largest initial-row bound. The program also checks
+the elementary rational inequalities used in the induction and the
+strict rank-128 inequality \eqref{eq:Q128}. It requires no numerical
+special-function library.
+
+\subsection{The finite rank interval $29\le n\le127$}
+
+The program \path{weng_certify.py finite_bounds} computes the exact
+positive recurrence \eqref{eq:Lpositive} with 256-bit Arb balls.
+For every $29\le n\le127$, it checks
+\eqref{eq:error} with $T=L$, using $\sigma=n/2$ for odd ranks and
+both $n/2\pm1/4$ for even ranks. Every required bound is certified
+strictly below $403/1000<1$. The full interval output accompanies the
+manuscript. Although the same program also includes ranks $20,\ldots,28$
+using grouped signed coefficients, only its positive-majorant range
+$29,\ldots,127$ is used for Galois-field transfer.
+
+\begin{proposition}\label{prop:rationalpositive}
+The positive-majorant Rouch\'e comparisons required by
+Lemma~\ref{lem:rouche} hold for the rational-field kernel in every
+rank $n\ge29$.
+\end{proposition}
+\begin{proof}
+The finite real-ball certificates settle $29\le n\le127$;
+\eqref{eq:Qtailerror}--\eqref{eq:Q128} and the growth argument settle
+all larger ranks.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{Weng2008}
+L. Weng,
+\emph{Symmetries and the Riemann Hypothesis},
+arXiv:0803.1269 (2008).
+\url{https://arxiv.org/abs/0803.1269}.
+
+\bibitem{Weng2014}
+L. Weng,
+\emph{Distributions of Zeros for Non-Abelian Zeta Functions},
+manuscript, September 3, 2014.
+\url{https://www2.math.kyushu-u.ac.jp/~weng/zetazeros.pdf}.
+
+\bibitem{KKS}
+H. Ki, Y. Komori and M. Suzuki,
+\emph{On the zeros of Weng zeta functions for Chevalley groups},
+arXiv:1011.4583v3 (2018).
+\url{https://arxiv.org/abs/1011.4583}.
+
+\bibitem{WZ}
+L. Weng and D. Zagier,
+\emph{Higher-rank zeta functions and $\mathrm{SL}_n$-zeta functions for curves},
+Proc. Natl. Acad. Sci. USA \textbf{117} (2020), 6279--6281.
+\url{https://www2.math.kyushu-u.ac.jp/~weng/HigherRank.pdf}.
+
+\bibitem{Brauer1973}
+R. Brauer,
+\emph{A note on zeta-functions of algebraic number fields},
+Acta Arithmetica \textbf{24} (1973), 325--327.
+\url{https://doi.org/10.4064/aa-24-3-325-327}.
+
+\bibitem{Ramare2001}
+O. Ramar\'e,
+\emph{Approximate formulae for $L(1,\chi)$},
+Acta Arithmetica \textbf{100} (2001), 245--266.
+\url{https://doi.org/10.4064/aa100-3-2}.
+
+
+\bibitem{Sutherland2021}
+A. V. Sutherland,
+\emph{The analytic class number formula}, MIT 18.785, Lecture 19,
+Fall 2021, especially Theorem 19.15.
+\url{https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_lec19.pdf}.
+
+\bibitem{FLINT}
+The FLINT developers,
+\emph{FLINT documentation: Dirichlet $L$-functions and rigorous complex
+ball arithmetic}.
+\url{https://flintlib.org/doc/acb_dirichlet/index.html} and
+\url{https://flintlib.org/doc/acb_poly/index.html}.
+\end{thebibliography}
+\end{document}

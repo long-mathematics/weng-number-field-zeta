@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "scope": "serialized enclosures, exact metadata, and complete coverage; no numerical rerun",
+  "candidate_fields": 306,
+  "rational_base_fields": 1,
+  "field_rank_pairs": 7982,
+  "comparison_certificates": 7942,
+  "comparison_methods": {
+    "rank_three_line_one": 297,
+    "positive": 7627,
+    "grouped": 18
+  },
+  "strict_comparison_endpoint_checks": 11914,
+  "largest_recorded_comparison_upper_endpoint": "2470975449809030551328701044402450424238174864973148051504760505200932412577984641207128572222281290861/2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "multiquadratic_contour_certificates": 23,
+  "rational_contour_certificates": 17,
+  "accepted_contour_boxes": {
+    "multiquadratic": 17177,
+    "Q": 38967
+  },
+  "maximum_recorded_radius": 64,
+  "maximum_recorded_subdivision_depth": 22,
+  "missing_pairs": 0,
+  "duplicate_keys": 0,
+  "input_sha256": {
+    "multiquadratic_reduction/candidate_spaces.json": "ea5e3fa90ea0de85f32f2fdb5579d34876e142954e37a6ea2b4533919584c24a",
+    "multiquadratic_proof/comparisons/comparisons.jsonl": "603f400bbd9d29f34d2d323f6b755abf2796d259575c4203abd656e681991ac6",
+    "multiquadratic_proof/comparisons/rational_base/comparisons.jsonl": "d7b2c49d9e3234aae8bb03f37a57e6c321863ab356e3bee90bdef940cb1aa7e3",
+    "multiquadratic_proof/contours/multiquadratic_contours.jsonl": "cda072065862e0b79849a35f7d4c6158e4902a7967ecb1bddb08f32d49b31e2f",
+    "multiquadratic_proof/contours/rational_contours.jsonl": "628203a0b0c09dca7f37c99753cfddb07f817864b24eff71db958e6e44adde8c"
+  }
+}

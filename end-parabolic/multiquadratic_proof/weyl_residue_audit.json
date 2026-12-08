@@ -1,0 +1,46 @@
+{
+  "method": "Exact symbolic enumeration of Weyl summands",
+  "sympy_version": "1.14.0",
+  "ranks": [
+    {
+      "rank": 2,
+      "surviving_permutations": 2,
+      "formal_composition_coefficients_match": true,
+      "reflection_coefficients_match": true,
+      "all_internal_residue_identities_match": true,
+      "central_square_checked": true
+    },
+    {
+      "rank": 3,
+      "surviving_permutations": 5,
+      "formal_composition_coefficients_match": true,
+      "reflection_coefficients_match": true,
+      "all_internal_residue_identities_match": true,
+      "central_square_checked": false
+    },
+    {
+      "rank": 4,
+      "surviving_permutations": 12,
+      "formal_composition_coefficients_match": true,
+      "reflection_coefficients_match": true,
+      "all_internal_residue_identities_match": true,
+      "central_square_checked": true
+    },
+    {
+      "rank": 5,
+      "surviving_permutations": 28,
+      "formal_composition_coefficients_match": true,
+      "reflection_coefficients_match": true,
+      "all_internal_residue_identities_match": true,
+      "central_square_checked": false
+    },
+    {
+      "rank": 6,
+      "surviving_permutations": 64,
+      "formal_composition_coefficients_match": true,
+      "reflection_coefficients_match": true,
+      "all_internal_residue_identities_match": true,
+      "central_square_checked": true
+    }
+  ]
+}

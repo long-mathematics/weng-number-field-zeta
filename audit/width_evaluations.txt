@@ -1,0 +1,6 @@
+x = 167/4, F_64 = [-3.1173539978603179367360971383779e-6 +/- 9.45e-39], reflection and both precision records agree
+x = 335/8, F_64 = [3.1577711699207527376125304577070e-6 +/- 1.94e-39], reflection and both precision records agree
+x = 295/4, F_96 = [-3.1174756671007067040487217668706e-6 +/- 4.04e-38], reflection and diagnostic agree
+x = 591/8, F_96 = [3.1576702804775047555266473295464e-6 +/- 3.69e-38], reflection and diagnostic agree
+x = 423/4, F_128 = [-3.1174756671007067040923180222732e-6 +/- 1.75e-39], reflection and diagnostic agree
+x = 847/8, F_128 = [3.1576702804775047554917360685549e-6 +/- 2.36e-38], reflection and diagnostic agree
